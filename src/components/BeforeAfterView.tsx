@@ -85,6 +85,14 @@ export function BeforeAfterView({
     return content.substring(section.start, section.end);
   };
 
+  // Handle inline edits to a section: splice edited text back into the full document
+  const handleSectionEdit = (newSectionText: string, section: Section) => {
+    const prefix = beforeContent.substring(0, section.start);
+    const suffix = beforeContent.substring(section.end);
+    const newFullContent = prefix + newSectionText + suffix;
+    onBeforeChange(newFullContent);
+  };
+
   const renderSectionedContent = (content: string, diff: any[], isPaneEditable: boolean) => {
     if (sections.length === 0 || !showSectionHeaders) {
       // Fallback: render full content without section headers
@@ -156,37 +164,59 @@ export function BeforeAfterView({
 
               {!isCollapsed && (
                 <div className="bg-white">
-                  {showDiff ? (
-                    <div className="font-mono text-sm">
-                      {sectionLines.map((line, lineIndex) => {
-                        const globalLineIndex = content.substring(0, section.start).split('\n').length + lineIndex - 1;
-                        const diffLine = diff[globalLineIndex];
-                        if (!diffLine) return null;
+                          {showDiff ? (
+                    isPaneEditable ? (
+                      <div className="p-4">
+                        <textarea
+                          value={sectionContent}
+                          onChange={(e) => handleSectionEdit(e.target.value, section)}
+                          className="w-full p-2 font-mono text-sm text-stone-900 bg-white resize-none focus:outline-none border border-stone-200 rounded"
+                          spellCheck={false}
+                        />
+                      </div>
+                    ) : (
+                      <div className="font-mono text-sm">
+                        {sectionLines.map((line, lineIndex) => {
+                          const globalLineIndex = content.substring(0, section.start).split('\n').length + lineIndex - 1;
+                          const diffLine = diff[globalLineIndex];
+                          if (!diffLine) return null;
 
-                        return (
-                          <div
-                            key={lineIndex}
-                            className={`px-4 py-0.5 ${
-                              diffLine.type === 'removed' || diffLine.type === 'added'
-                                ? diffLine.type === 'removed'
-                                  ? 'bg-red-50/50'
-                                  : 'bg-green-50/50'
-                                : diffLine.type === 'changed'
-                                ? isPaneEditable
-                                  ? 'bg-amber-50/50'
-                                  : 'bg-blue-50/50'
-                                : ''
-                            }`}
-                          >
-                            <span className="whitespace-pre-wrap">{diffLine.content || ' '}</span>
-                          </div>
-                        );
-                      })}
-                    </div>
+                          return (
+                            <div
+                              key={lineIndex}
+                              className={`px-4 py-0.5 ${
+                                diffLine.type === 'removed' || diffLine.type === 'added'
+                                  ? diffLine.type === 'removed'
+                                    ? 'bg-red-50/50'
+                                    : 'bg-green-50/50'
+                                  : diffLine.type === 'changed'
+                                  ? isPaneEditable
+                                    ? 'bg-amber-50/50'
+                                    : 'bg-blue-50/50'
+                                  : ''
+                              }`}
+                            >
+                              <span className="whitespace-pre-wrap">{diffLine.content || ' '}</span>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    )
                   ) : (
-                    <div className="p-4 font-mono text-sm text-stone-900 whitespace-pre-wrap">
-                      {sectionContent}
-                    </div>
+                    isPaneEditable ? (
+                      <div className="p-4">
+                        <textarea
+                          value={sectionContent}
+                          onChange={(e) => handleSectionEdit(e.target.value, section)}
+                          className="w-full p-2 font-mono text-sm text-stone-900 bg-white resize-none focus:outline-none border border-stone-200 rounded"
+                          spellCheck={false}
+                        />
+                      </div>
+                    ) : (
+                      <div className="p-4 font-mono text-sm text-stone-900 whitespace-pre-wrap">
+                        {sectionContent}
+                      </div>
+                    )
                   )}
                 </div>
               )}

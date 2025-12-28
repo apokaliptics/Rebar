@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback } from 'react';
+import { useState, useRef, useCallback, useEffect } from 'react';
 import { Resizable } from 're-resizable';
 import { TopBar } from './components/TopBar';
 import { StructureMap } from './components/StructureMap';
@@ -69,6 +69,7 @@ function App() {
   const [structureTree, setStructureTree] = useState<StructureNode[]>([]);
   
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const debounceRef = useRef<number | null>(null);
 
   const [transformations, setTransformations] = useState<Transformation[]>([]);
 
@@ -90,6 +91,31 @@ function App() {
     setTransformations(result.transformations);
     
     setIsAnalyzing(false);
+  }, []);
+
+  // Handle content changes coming from editors/imports and avoid stale structure indices
+  const handleContentChange = useCallback((newContent: string) => {
+    setDocumentContent(newContent);
+
+    // If we had previous structure information, clear it to avoid index desync
+    if (structureTree.length > 0) {
+      setStructureTree([]);
+    }
+
+    // Debounce re-analysis to avoid thrashing while the user types
+    if (debounceRef.current) {
+      clearTimeout(debounceRef.current);
+    }
+    debounceRef.current = window.setTimeout(() => {
+      runMLAnalysis(newContent);
+    }, 800) as unknown as number;
+  }, [runMLAnalysis, structureTree.length]);
+
+  // Cleanup debounce on unmount
+  useEffect(() => {
+    return () => {
+      if (debounceRef.current) clearTimeout(debounceRef.current);
+    };
   }, []);
 
   // Run initial analysis on mount and when content changes significantly
@@ -153,8 +179,9 @@ function App() {
     const reader = new FileReader();
     reader.onload = (e) => {
       const text = e.target?.result as string;
-      setDocumentContent(text);
-      // Auto-analyze on import
+      // Use content change handler to keep consistency and debounce behavior
+      handleContentChange(text);
+      // Run immediate analysis for imported files
       runMLAnalysis(text);
     };
     reader.readAsText(file);
@@ -249,7 +276,7 @@ function App() {
         <BeforeAfterView
           beforeContent={documentContent}
           afterContent={transformedContent}
-          onBeforeChange={setDocumentContent}
+          onBeforeChange={handleContentChange}
           selectedNodeId={selectedNodeId}
           hoveredNodeId={hoveredNodeId}
           sections={sections}
