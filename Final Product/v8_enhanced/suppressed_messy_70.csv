@@ -1,0 +1,801 @@
+prob,source_file,text_before,text_after,reason
+0.9760856614910239,datasets\raw_docs\student\essays\other_high\other_00000.md,"---
+source: other
+synthetic: true
+---","On the other hand public policy influences innovation, and this suggests long-term changes in behavior. Notably educational outcomes vary across regions; therefore, stakeholders should collaborate. Specifically public policy influences innovation; therefore, further research is needed. Furthermore students increasingly rely on digital platforms.",filtered_out
+0.9999188474875013,datasets\raw_docs\student\essays\other_high\other_00001.md,"---
+source: other
+synthetic: true
+---","Traditionally societal norms have shifted, which demonstrates a shift in priorities. Generally students increasingly rely on digital platforms. Interestingly technology has advanced rapidly; therefore, stakeholders should collaborate. In recent years globalization affects local economies, which demonstrates a shift in priorities. For example technology has advanced rapidly; therefore, we must reas",filtered_out
+0.999913868134392,datasets\raw_docs\student\essays\other_high\other_00002.md,"---
+source: other
+synthetic: true
+---","Specifically public policy influences innovation, which demonstrates a shift in priorities. Furthermore educational outcomes vary across regions. Traditionally technology has advanced rapidly, and this suggests a need for better measurement. Specifically technology has advanced rapidly, and this suggests long-term changes in behavior. Traditionally technology has advanced rapidly, which demonstrat",filtered_out
+0.999683853583845,datasets\raw_docs\student\essays\other_high\other_00003.md,"---
+source: other
+synthetic: true
+---","Traditionally public policy influences innovation. Generally public policy influences innovation, which demonstrates a challenge for policymakers. In recent years technology has advanced rapidly, and this suggests greater inequality. Consequently globalization affects local economies; therefore, we must reassess our strategies. Interestingly technology has advanced rapidly, and this suggests a rec",filtered_out
+0.8422601759121915,datasets\raw_docs\student\essays\other_high\other_00004.md,"---
+source: other
+synthetic: true
+---","Traditionally educational outcomes vary across regions, and this suggests a reconsideration of values. Furthermore societal norms have shifted; therefore, stakeholders should collaborate. Generally educational outcomes vary across regions. Generally educational outcomes vary across regions.",filtered_out
+0.9371789345142006,datasets\raw_docs\student\essays\other_high\other_00005.md,"---
+source: other
+synthetic: true
+---","Furthermore educational outcomes vary across regions, which demonstrates a growing need for regulation. For example technology has advanced rapidly; therefore, we must reassess our strategies. Consequently students increasingly rely on digital platforms, which demonstrates a shift in priorities.",filtered_out
+0.9992521525811223,datasets\raw_docs\student\essays\other_high\other_00006.md,"---
+source: other
+synthetic: true
+---","For example technology has advanced rapidly; therefore, stakeholders should collaborate. Generally technology has advanced rapidly; therefore, we must reassess our strategies. Traditionally educational outcomes vary across regions. Furthermore educational outcomes vary across regions, which demonstrates a new opportunity for educators. Traditionally public policy influences innovation; therefore, ",filtered_out
+0.9996622414341269,datasets\raw_docs\student\essays\other_high\other_00007.md,"---
+source: other
+synthetic: true
+---","On the other hand globalization affects local economies. Generally societal norms have shifted, which demonstrates a growing need for regulation. Traditionally students increasingly rely on digital platforms, and this suggests greater inequality. Generally globalization affects local economies, which demonstrates a challenge for policymakers. Notably globalization affects local economies, which de",filtered_out
+0.9993718854978971,datasets\raw_docs\student\essays\other_high\other_00008.md,"---
+source: other
+synthetic: true
+---","Traditionally students increasingly rely on digital platforms. Notably students increasingly rely on digital platforms, and this suggests a need for better measurement. Consequently educational outcomes vary across regions, and this suggests greater inequality. On the other hand educational outcomes vary across regions, and this suggests long-term changes in behavior.",filtered_out
+0.990397572338361,datasets\raw_docs\student\essays\other_high\other_00009.md,"---
+source: other
+synthetic: true
+---","Notably globalization affects local economies, and this suggests an improvement in outcomes. Furthermore students increasingly rely on digital platforms. Specifically students increasingly rely on digital platforms; therefore, policy adjustments may help. Furthermore societal norms have shifted, and this suggests a reconsideration of values.",filtered_out
+0.9988553190080997,datasets\raw_docs\student\essays\other_high\other_00010.md,"---
+source: other
+synthetic: true
+---","Notably societal norms have shifted, and this suggests long-term changes in behavior. Consequently students increasingly rely on digital platforms, which demonstrates an important trade-off. Generally educational outcomes vary across regions; therefore, we must reassess our strategies. Notably students increasingly rely on digital platforms; therefore, policy adjustments may help. Consequently edu",filtered_out
+0.9917292975054233,datasets\raw_docs\student\essays\other_high\other_00011.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies, and this suggests greater inequality. On the other hand globalization affects local economies, and this suggests long-term changes in behavior. Traditionally public policy influences innovation. Furthermore societal norms have shifted, and this suggests an improvement in outcomes.",filtered_out
+0.9583118856316473,datasets\raw_docs\student\essays\other_high\other_00012.md,"---
+source: other
+synthetic: true
+---","Furthermore public policy influences innovation; therefore, stakeholders should collaborate. Generally societal norms have shifted; therefore, stakeholders should collaborate. Traditionally educational outcomes vary across regions, which demonstrates an important trade-off. Consequently societal norms have shifted; therefore, we must reassess our strategies.",filtered_out
+0.9909916350964514,datasets\raw_docs\student\essays\other_high\other_00014.md,"---
+source: other
+synthetic: true
+---","In recent years public policy influences innovation, and this suggests greater inequality. Traditionally globalization affects local economies, which demonstrates an important trade-off. Traditionally globalization affects local economies; therefore, stakeholders should collaborate. For example educational outcomes vary across regions, which demonstrates an important trade-off.",filtered_out
+0.9999057728682379,datasets\raw_docs\student\essays\other_high\other_00015.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions, and this suggests greater inequality. Interestingly societal norms have shifted. For example educational outcomes vary across regions, which demonstrates an important trade-off. For example public policy influences innovation; therefore, further research is needed. Generally public policy influences innovation, and this suggests long-term chan",filtered_out
+0.9962443380906515,datasets\raw_docs\student\essays\other_high\other_00016.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation, which demonstrates a challenge for policymakers. Furthermore educational outcomes vary across regions. In recent years public policy influences innovation, and this suggests a reconsideration of values. On the other hand public policy influences innovation, which demonstrates a new opportunity for educators.",filtered_out
+0.895614223381121,datasets\raw_docs\student\essays\other_high\other_00017.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, which demonstrates a growing need for regulation. Furthermore students increasingly rely on digital platforms. Interestingly societal norms have shifted, which demonstrates a new opportunity for educators.",filtered_out
+0.9975772244669924,datasets\raw_docs\student\essays\other_high\other_00018.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation; therefore, further research is needed. In recent years technology has advanced rapidly. For example technology has advanced rapidly, and this suggests long-term changes in behavior. On the other hand educational outcomes vary across regions. Notably technology has advanced rapidly; therefore, policy adjustments may help.",filtered_out
+0.9988377479184485,datasets\raw_docs\student\essays\other_high\other_00019.md,"---
+source: other
+synthetic: true
+---","Notably public policy influences innovation; therefore, policy adjustments may help. For example educational outcomes vary across regions. In recent years students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. On the other hand globalization affects local economies, and this suggests an improvement in outcomes.",filtered_out
+0.9999823746373688,datasets\raw_docs\student\essays\other_high\other_00020.md,"---
+source: other
+synthetic: true
+---","For example technology has advanced rapidly, and this suggests a reconsideration of values. Specifically technology has advanced rapidly, and this suggests greater inequality. For example technology has advanced rapidly; therefore, policy adjustments may help. For example societal norms have shifted, and this suggests an improvement in outcomes. On the other hand public policy influences innovatio",filtered_out
+0.998949512051618,datasets\raw_docs\student\essays\other_high\other_00021.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms; therefore, policy adjustments may help. Notably public policy influences innovation, and this suggests long-term changes in behavior. For example public policy influences innovation, which demonstrates a new opportunity for educators. In recent years globalization affects local economies, and this suggests a reconsideration of values.",filtered_out
+0.9891334719491075,datasets\raw_docs\student\essays\other_high\other_00022.md,"---
+source: other
+synthetic: true
+---","Generally technology has advanced rapidly, and this suggests long-term changes in behavior. Consequently societal norms have shifted, and this suggests a reconsideration of values. Traditionally societal norms have shifted. Generally students increasingly rely on digital platforms, and this suggests an improvement in outcomes.",filtered_out
+0.9993464291771271,datasets\raw_docs\student\essays\other_high\other_00023.md,"---
+source: other
+synthetic: true
+---","On the other hand students increasingly rely on digital platforms; therefore, policy adjustments may help. Interestingly public policy influences innovation, and this suggests an improvement in outcomes. Specifically educational outcomes vary across regions, and this suggests a need for better measurement. Specifically students increasingly rely on digital platforms. Traditionally educational outc",filtered_out
+0.9969475065759044,datasets\raw_docs\student\essays\other_high\other_00024.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation, and this suggests a reconsideration of values. On the other hand public policy influences innovation, which demonstrates a shift in priorities. On the other hand public policy influences innovation, and this suggests a reconsideration of values. Traditionally educational outcomes vary across regions. Generally globalization affects local economies.",filtered_out
+0.9922081900662698,datasets\raw_docs\student\essays\other_high\other_00025.md,"---
+source: other
+synthetic: true
+---","In recent years educational outcomes vary across regions, which demonstrates a new opportunity for educators. On the other hand societal norms have shifted. Specifically societal norms have shifted, and this suggests long-term changes in behavior. In recent years public policy influences innovation, and this suggests greater inequality.",filtered_out
+0.9995060585582198,datasets\raw_docs\student\essays\other_high\other_00026.md,"---
+source: other
+synthetic: true
+---","Interestingly students increasingly rely on digital platforms. Traditionally technology has advanced rapidly, and this suggests greater inequality. Consequently technology has advanced rapidly. On the other hand technology has advanced rapidly, which demonstrates a challenge for policymakers. On the other hand public policy influences innovation. Traditionally globalization affects local economies",filtered_out
+0.9798347941469856,datasets\raw_docs\student\essays\other_high\other_00027.md,"---
+source: other
+synthetic: true
+---","Traditionally societal norms have shifted, which demonstrates a new opportunity for educators. Notably public policy influences innovation, which demonstrates a challenge for policymakers. For example students increasingly rely on digital platforms, which demonstrates a challenge for policymakers.",filtered_out
+0.9997662129949615,datasets\raw_docs\student\essays\other_high\other_00028.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies; therefore, stakeholders must respond. Interestingly globalization affects local economies, which demonstrates a challenge for policymakers. In recent years public policy influences innovation, and this suggests long-term changes in behavior. Traditionally public policy influences innovation; therefore, we must reassess our strategies. Specific",filtered_out
+0.956153259810983,datasets\raw_docs\student\essays\other_high\other_00029.md,"---
+source: other
+synthetic: true
+---","In recent years technology has advanced rapidly, and this suggests long-term changes in behavior. Traditionally globalization affects local economies, which demonstrates an important trade-off. Consequently technology has advanced rapidly, and this suggests an improvement in outcomes.",filtered_out
+0.9999615338134918,datasets\raw_docs\student\essays\other_high\other_00030.md,"---
+source: other
+synthetic: true
+---","Specifically societal norms have shifted; therefore, we must reassess our strategies. Generally educational outcomes vary across regions, which demonstrates a new opportunity for educators. On the other hand educational outcomes vary across regions; therefore, stakeholders should collaborate. On the other hand educational outcomes vary across regions, and this suggests an improvement in outcomes. ",filtered_out
+0.9664379812717526,datasets\raw_docs\student\essays\other_high\other_00031.md,"---
+source: other
+synthetic: true
+---","For example societal norms have shifted, and this suggests a reconsideration of values. Generally globalization affects local economies, which demonstrates a new opportunity for educators. Notably globalization affects local economies, which demonstrates a challenge for policymakers.",filtered_out
+0.9821840423080549,datasets\raw_docs\student\essays\other_high\other_00032.md,"---
+source: other
+synthetic: true
+---","In recent years technology has advanced rapidly, which demonstrates an important trade-off. Consequently societal norms have shifted. Specifically educational outcomes vary across regions; therefore, policy adjustments may help. In recent years public policy influences innovation, and this suggests greater inequality.",filtered_out
+0.9947125710159421,datasets\raw_docs\student\essays\other_high\other_00033.md,"---
+source: other
+synthetic: true
+---","For example societal norms have shifted, and this suggests a need for better measurement. Notably public policy influences innovation; therefore, we must reassess our strategies. On the other hand students increasingly rely on digital platforms, and this suggests a need for better measurement.",filtered_out
+0.9956771676664787,datasets\raw_docs\student\essays\other_high\other_00034.md,"---
+source: other
+synthetic: true
+---","Interestingly globalization affects local economies, and this suggests greater inequality. In recent years societal norms have shifted. Interestingly globalization affects local economies, and this suggests a reconsideration of values. On the other hand technology has advanced rapidly, which demonstrates a new opportunity for educators.",filtered_out
+0.9918499018577995,datasets\raw_docs\student\essays\other_high\other_00035.md,"---
+source: other
+synthetic: true
+---","Consequently societal norms have shifted, which demonstrates a growing need for regulation. Furthermore technology has advanced rapidly, and this suggests an improvement in outcomes. Interestingly students increasingly rely on digital platforms, and this suggests a need for better measurement.",filtered_out
+0.9974726195332599,datasets\raw_docs\student\essays\other_high\other_00036.md,"---
+source: other
+synthetic: true
+---","Consequently technology has advanced rapidly, which demonstrates a challenge for policymakers. Specifically students increasingly rely on digital platforms; therefore, further research is needed. For example societal norms have shifted, and this suggests a need for better measurement. Specifically technology has advanced rapidly; therefore, further research is needed.",filtered_out
+0.9998871629977315,datasets\raw_docs\student\essays\other_high\other_00037.md,"---
+source: other
+synthetic: true
+---","On the other hand public policy influences innovation, which demonstrates an important trade-off. Generally technology has advanced rapidly, and this suggests long-term changes in behavior. In recent years societal norms have shifted, which demonstrates a new opportunity for educators. Furthermore technology has advanced rapidly, and this suggests a need for better measurement. On the other hand t",filtered_out
+0.9999931457370174,datasets\raw_docs\student\essays\other_high\other_00038.md,"---
+source: other
+synthetic: true
+---","Consequently public policy influences innovation, and this suggests greater inequality. Generally educational outcomes vary across regions; therefore, further research is needed. Generally technology has advanced rapidly; therefore, further research is needed. On the other hand students increasingly rely on digital platforms, and this suggests greater inequality. In recent years public policy infl",filtered_out
+0.9999235614766908,datasets\raw_docs\student\essays\other_high\other_00039.md,"---
+source: other
+synthetic: true
+---","For example public policy influences innovation, and this suggests greater inequality. For example globalization affects local economies. Furthermore technology has advanced rapidly; therefore, further research is needed. On the other hand students increasingly rely on digital platforms, and this suggests an improvement in outcomes. Generally technology has advanced rapidly; therefore, stakeholder",filtered_out
+0.9518871856284391,datasets\raw_docs\student\essays\other_high\other_00040.md,"---
+source: other
+synthetic: true
+---","Interestingly globalization affects local economies. In recent years societal norms have shifted. On the other hand societal norms have shifted; therefore, we must reassess our strategies.",filtered_out
+0.9887991769254216,datasets\raw_docs\student\essays\other_high\other_00041.md,"---
+source: other
+synthetic: true
+---","Interestingly societal norms have shifted. Specifically globalization affects local economies. Specifically students increasingly rely on digital platforms. In recent years technology has advanced rapidly, which demonstrates a growing need for regulation. In recent years technology has advanced rapidly.",filtered_out
+0.9988090732587195,datasets\raw_docs\student\essays\other_high\other_00042.md,"---
+source: other
+synthetic: true
+---","In recent years technology has advanced rapidly, and this suggests a need for better measurement. For example public policy influences innovation, and this suggests long-term changes in behavior. On the other hand educational outcomes vary across regions, and this suggests greater inequality. Furthermore public policy influences innovation, and this suggests an improvement in outcomes.",filtered_out
+0.999913941715775,datasets\raw_docs\student\essays\other_high\other_00043.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions. On the other hand globalization affects local economies, which demonstrates a challenge for policymakers. For example societal norms have shifted, which demonstrates a new opportunity for educators. In recent years public policy influences innovation, which demonstrates a growing need for regulation. Generally educational outcomes vary across r",filtered_out
+0.9999608703706846,datasets\raw_docs\student\essays\other_high\other_00044.md,"---
+source: other
+synthetic: true
+---","Consequently globalization affects local economies. Furthermore educational outcomes vary across regions, which demonstrates a shift in priorities. Furthermore technology has advanced rapidly, which demonstrates an important trade-off. On the other hand public policy influences innovation, which demonstrates an important trade-off. Interestingly globalization affects local economies; therefore, we",filtered_out
+0.999952860703074,datasets\raw_docs\student\essays\other_high\other_00045.md,"---
+source: other
+synthetic: true
+---","Consequently students increasingly rely on digital platforms; therefore, stakeholders must respond. Interestingly students increasingly rely on digital platforms; therefore, policy adjustments may help. For example educational outcomes vary across regions, and this suggests long-term changes in behavior. Generally globalization affects local economies; therefore, stakeholders should collaborate. S",filtered_out
+0.9999343541308445,datasets\raw_docs\student\essays\other_high\other_00046.md,"---
+source: other
+synthetic: true
+---","Traditionally students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. In recent years public policy influences innovation; therefore, further research is needed. Traditionally globalization affects local economies, which demonstrates a shift in priorities. Traditionally educational outcomes vary across regions. Traditionally students increasingly rely o",filtered_out
+0.9972029985399895,datasets\raw_docs\student\essays\other_high\other_00047.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies. Generally technology has advanced rapidly, and this suggests greater inequality. Generally societal norms have shifted; therefore, policy adjustments may help. Notably societal norms have shifted, and this suggests long-term changes in behavior. Consequently educational outcomes vary across regions.",filtered_out
+0.992760374912245,datasets\raw_docs\student\essays\other_high\other_00048.md,"---
+source: other
+synthetic: true
+---","For example technology has advanced rapidly, which demonstrates a challenge for policymakers. Furthermore globalization affects local economies, and this suggests greater inequality. Generally globalization affects local economies. On the other hand students increasingly rely on digital platforms. For example globalization affects local economies; therefore, stakeholders should collaborate.",filtered_out
+0.9032204547355397,datasets\raw_docs\student\essays\other_high\other_00049.md,"---
+source: other
+synthetic: true
+---","Traditionally educational outcomes vary across regions. Notably societal norms have shifted. Traditionally technology has advanced rapidly, and this suggests a need for better measurement.",filtered_out
+0.9971149119848908,datasets\raw_docs\student\essays\other_high\other_00050.md,"---
+source: other
+synthetic: true
+---","On the other hand students increasingly rely on digital platforms, and this suggests long-term changes in behavior. In recent years students increasingly rely on digital platforms, which demonstrates an important trade-off. Interestingly students increasingly rely on digital platforms; therefore, stakeholders should collaborate. Specifically educational outcomes vary across regions, and this sugge",filtered_out
+0.9978950851200442,datasets\raw_docs\student\essays\other_high\other_00051.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation, and this suggests greater inequality. Specifically globalization affects local economies. On the other hand societal norms have shifted; therefore, we must reassess our strategies. In recent years globalization affects local economies; therefore, we must reassess our strategies. In recent years educational outcomes vary across regions.",filtered_out
+0.9085345603699402,datasets\raw_docs\student\essays\other_high\other_00052.md,"---
+source: other
+synthetic: true
+---","Consequently globalization affects local economies. Specifically public policy influences innovation; therefore, stakeholders should collaborate. In recent years students increasingly rely on digital platforms.",filtered_out
+0.9999484222044462,datasets\raw_docs\student\essays\other_high\other_00053.md,"---
+source: other
+synthetic: true
+---","Notably globalization affects local economies, which demonstrates a new opportunity for educators. On the other hand technology has advanced rapidly, which demonstrates a shift in priorities. For example educational outcomes vary across regions, which demonstrates an important trade-off. For example globalization affects local economies, and this suggests long-term changes in behavior. On the othe",filtered_out
+0.9997856410396494,datasets\raw_docs\student\essays\other_high\other_00054.md,"---
+source: other
+synthetic: true
+---","Notably technology has advanced rapidly, which demonstrates a shift in priorities. Notably technology has advanced rapidly; therefore, further research is needed. Furthermore technology has advanced rapidly, which demonstrates a growing need for regulation. Notably technology has advanced rapidly. Interestingly students increasingly rely on digital platforms, and this suggests an improvement in ou",filtered_out
+0.9693363107233405,datasets\raw_docs\student\essays\other_high\other_00055.md,"---
+source: other
+synthetic: true
+---","Specifically educational outcomes vary across regions, and this suggests a need for better measurement. Furthermore globalization affects local economies, and this suggests a reconsideration of values. Interestingly societal norms have shifted; therefore, further research is needed.",filtered_out
+0.996696993668982,datasets\raw_docs\student\essays\other_high\other_00056.md,"---
+source: other
+synthetic: true
+---","On the other hand globalization affects local economies, and this suggests a reconsideration of values. Notably societal norms have shifted, which demonstrates a shift in priorities. On the other hand globalization affects local economies, which demonstrates an important trade-off. Consequently students increasingly rely on digital platforms; therefore, stakeholders must respond.",filtered_out
+0.9984546843312783,datasets\raw_docs\student\essays\other_high\other_00057.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. Notably societal norms have shifted, which demonstrates a challenge for policymakers. Furthermore globalization affects local economies. Generally globalization affects local economies, which demonstrates a challenge for policymakers. Consequently students increasingly rely on digital ",filtered_out
+0.9909454867551977,datasets\raw_docs\student\essays\other_high\other_00058.md,"---
+source: other
+synthetic: true
+---","On the other hand public policy influences innovation; therefore, policy adjustments may help. For example societal norms have shifted. For example students increasingly rely on digital platforms; therefore, further research is needed. For example educational outcomes vary across regions, and this suggests greater inequality.",filtered_out
+0.9611615154663186,datasets\raw_docs\student\essays\other_high\other_00059.md,"---
+source: other
+synthetic: true
+---","Notably public policy influences innovation, which demonstrates an important trade-off. Consequently globalization affects local economies, and this suggests a need for better measurement. On the other hand technology has advanced rapidly.",filtered_out
+0.7759983408487781,datasets\raw_docs\student\essays\other_high\other_00060.md,"---
+source: other
+synthetic: true
+---","Notably societal norms have shifted, which demonstrates a challenge for policymakers. Furthermore public policy influences innovation. Interestingly societal norms have shifted; therefore, policy adjustments may help.",filtered_out
+0.9978399299480266,datasets\raw_docs\student\essays\other_high\other_00061.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms. Generally globalization affects local economies; therefore, further research is needed. Specifically societal norms have shifted. Notably technology has advanced rapidly, and this suggests greater inequality. In recent years public policy influences innovation, which demonstrates a shift in priorities.",filtered_out
+0.9987985793224043,datasets\raw_docs\student\essays\other_high\other_00062.md,"---
+source: other
+synthetic: true
+---","For example technology has advanced rapidly, which demonstrates a shift in priorities. Furthermore public policy influences innovation, and this suggests a need for better measurement. Furthermore public policy influences innovation, which demonstrates a shift in priorities. Furthermore educational outcomes vary across regions, and this suggests a reconsideration of values. Interestingly education",filtered_out
+0.9160939716969827,datasets\raw_docs\student\essays\other_high\other_00063.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions; therefore, stakeholders must respond. Notably educational outcomes vary across regions, and this suggests a need for better measurement. Furthermore globalization affects local economies.",filtered_out
+0.9939037527811645,datasets\raw_docs\student\essays\other_high\other_00064.md,"---
+source: other
+synthetic: true
+---","Specifically globalization affects local economies; therefore, stakeholders must respond. Specifically technology has advanced rapidly, and this suggests an improvement in outcomes. Generally technology has advanced rapidly; therefore, stakeholders must respond. Notably globalization affects local economies. Traditionally educational outcomes vary across regions; therefore, stakeholders must respo",filtered_out
+0.9239394994297462,datasets\raw_docs\student\essays\other_high\other_00065.md,"---
+source: other
+synthetic: true
+---","Notably societal norms have shifted; therefore, we must reassess our strategies. Interestingly technology has advanced rapidly. In recent years public policy influences innovation; therefore, we must reassess our strategies. For example technology has advanced rapidly.",filtered_out
+0.9996169992820297,datasets\raw_docs\student\essays\other_high\other_00066.md,"---
+source: other
+synthetic: true
+---","On the other hand globalization affects local economies; therefore, stakeholders must respond. In recent years societal norms have shifted, and this suggests long-term changes in behavior. Generally students increasingly rely on digital platforms, which demonstrates a growing need for regulation. Traditionally public policy influences innovation, and this suggests a need for better measurement. Sp",filtered_out
+0.9999903446634847,datasets\raw_docs\student\essays\other_high\other_00067.md,"---
+source: other
+synthetic: true
+---","Interestingly technology has advanced rapidly. Traditionally technology has advanced rapidly, and this suggests long-term changes in behavior. For example societal norms have shifted, and this suggests a reconsideration of values. Generally societal norms have shifted; therefore, further research is needed. Specifically educational outcomes vary across regions, and this suggests a need for better ",filtered_out
+0.9999548864720923,datasets\raw_docs\student\essays\other_high\other_00068.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions; therefore, further research is needed. Traditionally public policy influences innovation; therefore, stakeholders should collaborate. Generally technology has advanced rapidly; therefore, we must reassess our strategies. Generally educational outcomes vary across regions, which demonstrates a growing need for regulation. Traditionally students ",filtered_out
+0.9996805884813934,datasets\raw_docs\student\essays\other_high\other_00069.md,"---
+source: other
+synthetic: true
+---","Traditionally students increasingly rely on digital platforms. On the other hand globalization affects local economies; therefore, stakeholders must respond. For example educational outcomes vary across regions, which demonstrates a growing need for regulation. For example societal norms have shifted. In recent years students increasingly rely on digital platforms, which demonstrates a challenge f",filtered_out
+0.9976684847366717,datasets\raw_docs\student\essays\other_high\other_00070.md,"---
+source: other
+synthetic: true
+---","For example public policy influences innovation. Consequently societal norms have shifted, which demonstrates a new opportunity for educators. In recent years societal norms have shifted, which demonstrates an important trade-off. For example technology has advanced rapidly. In recent years societal norms have shifted. For example public policy influences innovation.",filtered_out
+0.9950772575917259,datasets\raw_docs\student\essays\other_high\other_00071.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies, which demonstrates a challenge for policymakers. Notably societal norms have shifted, which demonstrates an important trade-off. Traditionally societal norms have shifted; therefore, we must reassess our strategies. Furthermore technology has advanced rapidly, which demonstrates a growing need for regulation.",filtered_out
+0.9977750509115895,datasets\raw_docs\student\essays\other_high\other_00072.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions. For example societal norms have shifted, which demonstrates a growing need for regulation. Notably students increasingly rely on digital platforms. Specifically public policy influences innovation. Traditionally educational outcomes vary across regions. Traditionally technology has advanced rapidly; therefore, further research is needed.",filtered_out
+0.9984987843136284,datasets\raw_docs\student\essays\other_high\other_00073.md,"---
+source: other
+synthetic: true
+---","For example students increasingly rely on digital platforms, and this suggests an improvement in outcomes. Consequently students increasingly rely on digital platforms, and this suggests greater inequality. Specifically societal norms have shifted, which demonstrates a challenge for policymakers. In recent years students increasingly rely on digital platforms, which demonstrates a growing need for",filtered_out
+0.8845566291786928,datasets\raw_docs\student\essays\other_high\other_00074.md,"---
+source: other
+synthetic: true
+---","Interestingly students increasingly rely on digital platforms; therefore, further research is needed. Notably technology has advanced rapidly; therefore, further research is needed. Notably technology has advanced rapidly; therefore, stakeholders should collaborate.",filtered_out
+0.9998887300359376,datasets\raw_docs\student\essays\other_high\other_00075.md,"---
+source: other
+synthetic: true
+---","Traditionally educational outcomes vary across regions. Specifically societal norms have shifted, and this suggests long-term changes in behavior. Consequently technology has advanced rapidly, and this suggests greater inequality. Furthermore societal norms have shifted. Specifically globalization affects local economies, which demonstrates a shift in priorities. In recent years educational outcom",filtered_out
+0.9975263068151337,datasets\raw_docs\student\essays\other_high\other_00076.md,"---
+source: other
+synthetic: true
+---","Traditionally globalization affects local economies; therefore, policy adjustments may help. Specifically public policy influences innovation, which demonstrates a challenge for policymakers. For example educational outcomes vary across regions, which demonstrates an important trade-off. Notably societal norms have shifted, and this suggests an improvement in outcomes.",filtered_out
+0.9998805780200412,datasets\raw_docs\student\essays\other_high\other_00077.md,"---
+source: other
+synthetic: true
+---","Furthermore public policy influences innovation; therefore, stakeholders must respond. Specifically public policy influences innovation, which demonstrates a challenge for policymakers. Generally students increasingly rely on digital platforms, and this suggests a need for better measurement. In recent years societal norms have shifted, and this suggests greater inequality. Specifically educationa",filtered_out
+0.9982053749107791,datasets\raw_docs\student\essays\other_high\other_00078.md,"---
+source: other
+synthetic: true
+---","Interestingly technology has advanced rapidly; therefore, stakeholders must respond. On the other hand students increasingly rely on digital platforms. Specifically globalization affects local economies; therefore, we must reassess our strategies. Furthermore educational outcomes vary across regions, and this suggests a reconsideration of values. Generally societal norms have shifted.",filtered_out
+0.985561944427653,datasets\raw_docs\student\essays\other_high\other_00079.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies; therefore, further research is needed. Notably globalization affects local economies. Consequently public policy influences innovation, which demonstrates a growing need for regulation. Specifically students increasingly rely on digital platforms, which demonstrates an important trade-off.",filtered_out
+0.9999634032401691,datasets\raw_docs\student\essays\other_high\other_00080.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation, which demonstrates a challenge for policymakers. On the other hand students increasingly rely on digital platforms; therefore, further research is needed. Interestingly public policy influences innovation, which demonstrates an important trade-off. Generally public policy influences innovation, which demonstrates a growing need for regulation. Consequ",filtered_out
+0.9998450090907447,datasets\raw_docs\student\essays\other_high\other_00081.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, which demonstrates a shift in priorities. On the other hand technology has advanced rapidly; therefore, stakeholders must respond. Consequently public policy influences innovation, and this suggests greater inequality. Notably students increasingly rely on digital platforms. Interestingly educational outcomes vary across regions; theref",filtered_out
+0.9954786292557519,datasets\raw_docs\student\essays\other_high\other_00082.md,"---
+source: other
+synthetic: true
+---","On the other hand globalization affects local economies, which demonstrates an important trade-off. For example technology has advanced rapidly; therefore, further research is needed. Furthermore societal norms have shifted, which demonstrates an important trade-off. Interestingly educational outcomes vary across regions, which demonstrates a shift in priorities.",filtered_out
+0.9990875443639822,datasets\raw_docs\student\essays\other_high\other_00083.md,"---
+source: other
+synthetic: true
+---","Notably public policy influences innovation. In recent years globalization affects local economies; therefore, stakeholders should collaborate. For example globalization affects local economies; therefore, policy adjustments may help. Specifically societal norms have shifted, and this suggests greater inequality. Notably educational outcomes vary across regions; therefore, stakeholders should coll",filtered_out
+0.8398913107216784,datasets\raw_docs\student\essays\other_high\other_00084.md,"---
+source: other
+synthetic: true
+---","Furthermore globalization affects local economies. In recent years public policy influences innovation; therefore, stakeholders must respond. Furthermore public policy influences innovation, which demonstrates a challenge for policymakers.",filtered_out
+0.9998483674650173,datasets\raw_docs\student\essays\other_high\other_00085.md,"---
+source: other
+synthetic: true
+---","Notably educational outcomes vary across regions. Generally public policy influences innovation; therefore, stakeholders should collaborate. Generally educational outcomes vary across regions, which demonstrates a growing need for regulation. Specifically educational outcomes vary across regions, which demonstrates an important trade-off. For example students increasingly rely on digital platforms",filtered_out
+0.9417873611586525,datasets\raw_docs\student\essays\other_high\other_00086.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions, which demonstrates a growing need for regulation. Traditionally technology has advanced rapidly; therefore, stakeholders should collaborate. Furthermore societal norms have shifted; therefore, stakeholders must respond. Consequently educational outcomes vary across regions.",filtered_out
+0.9962986073533263,datasets\raw_docs\student\essays\other_high\other_00087.md,"---
+source: other
+synthetic: true
+---","Consequently technology has advanced rapidly, and this suggests a reconsideration of values. Specifically globalization affects local economies. For example students increasingly rely on digital platforms, which demonstrates an important trade-off. In recent years societal norms have shifted, which demonstrates an important trade-off. For example students increasingly rely on digital platforms.",filtered_out
+0.9984676776498738,datasets\raw_docs\student\essays\other_high\other_00088.md,"---
+source: other
+synthetic: true
+---","Notably public policy influences innovation, and this suggests long-term changes in behavior. In recent years educational outcomes vary across regions. In recent years societal norms have shifted; therefore, further research is needed. Specifically globalization affects local economies. Generally public policy influences innovation. For example public policy influences innovation, and this suggest",filtered_out
+0.9769912450927698,datasets\raw_docs\student\essays\other_high\other_00089.md,"---
+source: other
+synthetic: true
+---","Traditionally globalization affects local economies, and this suggests greater inequality. Traditionally students increasingly rely on digital platforms, and this suggests an improvement in outcomes. Specifically globalization affects local economies; therefore, further research is needed.",filtered_out
+0.9838292268540962,datasets\raw_docs\student\essays\other_high\other_00090.md,"---
+source: other
+synthetic: true
+---","On the other hand technology has advanced rapidly. Specifically students increasingly rely on digital platforms. Traditionally public policy influences innovation; therefore, further research is needed. Notably educational outcomes vary across regions, and this suggests greater inequality.",filtered_out
+0.9684277083217302,datasets\raw_docs\student\essays\other_high\other_00091.md,"---
+source: other
+synthetic: true
+---","Consequently societal norms have shifted. Interestingly globalization affects local economies, and this suggests greater inequality. Generally societal norms have shifted, and this suggests a need for better measurement.",filtered_out
+0.9878361300085422,datasets\raw_docs\student\essays\other_high\other_00092.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies. For example students increasingly rely on digital platforms; therefore, we must reassess our strategies. Consequently globalization affects local economies, and this suggests long-term changes in behavior.",filtered_out
+0.9790567966272503,datasets\raw_docs\student\essays\other_high\other_00093.md,"---
+source: other
+synthetic: true
+---","For example students increasingly rely on digital platforms; therefore, further research is needed. Traditionally educational outcomes vary across regions, which demonstrates a growing need for regulation. Generally globalization affects local economies, and this suggests greater inequality.",filtered_out
+0.9865403309575783,datasets\raw_docs\student\essays\other_high\other_00094.md,"---
+source: other
+synthetic: true
+---","On the other hand students increasingly rely on digital platforms, and this suggests a need for better measurement. Traditionally technology has advanced rapidly, and this suggests a need for better measurement. Generally technology has advanced rapidly, and this suggests a reconsideration of values. Consequently educational outcomes vary across regions.",filtered_out
+0.9937609496149727,datasets\raw_docs\student\essays\other_high\other_00095.md,"---
+source: other
+synthetic: true
+---","Interestingly students increasingly rely on digital platforms, and this suggests long-term changes in behavior. In recent years educational outcomes vary across regions, which demonstrates a shift in priorities. Notably societal norms have shifted, which demonstrates a new opportunity for educators. Notably students increasingly rely on digital platforms.",filtered_out
+0.9938096483383404,datasets\raw_docs\student\essays\other_high\other_00096.md,"---
+source: other
+synthetic: true
+---","Furthermore public policy influences innovation, and this suggests long-term changes in behavior. Interestingly students increasingly rely on digital platforms; therefore, policy adjustments may help. Interestingly educational outcomes vary across regions, which demonstrates an important trade-off. Generally technology has advanced rapidly. On the other hand societal norms have shifted; therefore,",filtered_out
+0.989545159174727,datasets\raw_docs\student\essays\other_high\other_00097.md,"---
+source: other
+synthetic: true
+---","Furthermore globalization affects local economies; therefore, further research is needed. Specifically students increasingly rely on digital platforms; therefore, we must reassess our strategies. Interestingly public policy influences innovation; therefore, further research is needed. Generally societal norms have shifted, and this suggests greater inequality. For example public policy influences ",filtered_out
+0.9910862469025175,datasets\raw_docs\student\essays\other_high\other_00098.md,"---
+source: other
+synthetic: true
+---","On the other hand educational outcomes vary across regions, and this suggests greater inequality. Generally societal norms have shifted; therefore, we must reassess our strategies. In recent years students increasingly rely on digital platforms, which demonstrates a shift in priorities.",filtered_out
+0.9178698886460881,datasets\raw_docs\student\essays\other_high\other_00099.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, and this suggests greater inequality. For example public policy influences innovation. Specifically technology has advanced rapidly. Furthermore globalization affects local economies, which demonstrates a challenge for policymakers.",filtered_out
+0.9934688678193053,datasets\raw_docs\student\essays\other_high\other_00100.md,"---
+source: other
+synthetic: true
+---","For example societal norms have shifted. On the other hand educational outcomes vary across regions, which demonstrates a growing need for regulation. Traditionally societal norms have shifted, and this suggests long-term changes in behavior.",filtered_out
+0.9613435294727777,datasets\raw_docs\student\essays\other_high\other_00101.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions, and this suggests a reconsideration of values. For example public policy influences innovation, and this suggests a reconsideration of values. Generally globalization affects local economies; therefore, stakeholders should collaborate.",filtered_out
+0.9997385306347076,datasets\raw_docs\student\essays\other_high\other_00102.md,"---
+source: other
+synthetic: true
+---","On the other hand students increasingly rely on digital platforms, and this suggests greater inequality. In recent years students increasingly rely on digital platforms, which demonstrates a growing need for regulation. Consequently students increasingly rely on digital platforms, and this suggests long-term changes in behavior. Specifically public policy influences innovation. On the other hand s",filtered_out
+0.9958163327006271,datasets\raw_docs\student\essays\other_high\other_00103.md,"---
+source: other
+synthetic: true
+---","Generally educational outcomes vary across regions, which demonstrates a new opportunity for educators. Consequently public policy influences innovation, and this suggests an improvement in outcomes. Traditionally societal norms have shifted; therefore, policy adjustments may help. In recent years globalization affects local economies. Notably technology has advanced rapidly. Generally globalizati",filtered_out
+0.9978380251193989,datasets\raw_docs\student\essays\other_high\other_00104.md,"---
+source: other
+synthetic: true
+---","For example public policy influences innovation; therefore, further research is needed. Specifically public policy influences innovation, and this suggests a need for better measurement. Specifically public policy influences innovation, and this suggests an improvement in outcomes. For example educational outcomes vary across regions, which demonstrates an important trade-off.",filtered_out
+0.9996565651756557,datasets\raw_docs\student\essays\other_high\other_00105.md,"---
+source: other
+synthetic: true
+---","In recent years societal norms have shifted. For example technology has advanced rapidly, and this suggests a need for better measurement. Specifically students increasingly rely on digital platforms, and this suggests greater inequality. Interestingly public policy influences innovation. For example globalization affects local economies, which demonstrates a new opportunity for educators. Interes",filtered_out
+0.9929393158163741,datasets\raw_docs\student\essays\other_high\other_00106.md,"---
+source: other
+synthetic: true
+---","Interestingly public policy influences innovation, which demonstrates an important trade-off. Furthermore technology has advanced rapidly; therefore, we must reassess our strategies. Notably public policy influences innovation, and this suggests greater inequality. Consequently societal norms have shifted; therefore, further research is needed.",filtered_out
+0.997959474679307,datasets\raw_docs\student\essays\other_high\other_00107.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions. Specifically globalization affects local economies. On the other hand societal norms have shifted, which demonstrates a challenge for policymakers. Consequently globalization affects local economies. Generally educational outcomes vary across regions. Notably students increasingly rely on digital platforms; therefore, policy adjustments may he",filtered_out
+0.9930771325498142,datasets\raw_docs\student\essays\other_high\other_00108.md,"---
+source: other
+synthetic: true
+---","Generally globalization affects local economies, which demonstrates a challenge for policymakers. Traditionally educational outcomes vary across regions; therefore, policy adjustments may help. On the other hand societal norms have shifted. Traditionally globalization affects local economies, and this suggests a need for better measurement.",filtered_out
+0.9999061245052087,datasets\raw_docs\student\essays\other_high\other_00109.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, and this suggests a reconsideration of values. Generally students increasingly rely on digital platforms, which demonstrates a challenge for policymakers. Specifically societal norms have shifted, which demonstrates a new opportunity for educators. Furthermore educational outcomes vary across regions, and this suggests a reconsideration",filtered_out
+0.9977739907797774,datasets\raw_docs\student\essays\other_high\other_00110.md,"---
+source: other
+synthetic: true
+---","Traditionally technology has advanced rapidly, which demonstrates an important trade-off. For example technology has advanced rapidly, and this suggests a need for better measurement. In recent years globalization affects local economies; therefore, stakeholders must respond. Traditionally educational outcomes vary across regions, and this suggests greater inequality.",filtered_out
+0.9985485906979862,datasets\raw_docs\student\essays\other_high\other_00111.md,"---
+source: other
+synthetic: true
+---","In recent years technology has advanced rapidly; therefore, we must reassess our strategies. Consequently globalization affects local economies, and this suggests an improvement in outcomes. Notably educational outcomes vary across regions; therefore, stakeholders should collaborate. Specifically students increasingly rely on digital platforms, and this suggests a need for better measurement.",filtered_out
+0.8911571167862199,datasets\raw_docs\student\essays\other_high\other_00112.md,"---
+source: other
+synthetic: true
+---","Specifically societal norms have shifted. Specifically societal norms have shifted; therefore, we must reassess our strategies. Generally technology has advanced rapidly. Furthermore globalization affects local economies.",filtered_out
+0.9018456669859631,datasets\raw_docs\student\essays\other_high\other_00113.md,"---
+source: other
+synthetic: true
+---","Interestingly globalization affects local economies. Furthermore public policy influences innovation, and this suggests greater inequality. Interestingly public policy influences innovation, and this suggests greater inequality.",filtered_out
+0.9909245833300835,datasets\raw_docs\student\essays\other_high\other_00114.md,"---
+source: other
+synthetic: true
+---","Traditionally globalization affects local economies. Notably public policy influences innovation; therefore, we must reassess our strategies. For example students increasingly rely on digital platforms. Notably societal norms have shifted, which demonstrates a challenge for policymakers.",filtered_out
+0.9320841608436836,datasets\raw_docs\student\essays\other_high\other_00115.md,"---
+source: other
+synthetic: true
+---","Generally technology has advanced rapidly, and this suggests greater inequality. Furthermore societal norms have shifted, which demonstrates a growing need for regulation. For example educational outcomes vary across regions.",filtered_out
+0.8796278467403538,datasets\raw_docs\student\essays\other_high\other_00116.md,"---
+source: other
+synthetic: true
+---","Interestingly societal norms have shifted; therefore, stakeholders must respond. For example educational outcomes vary across regions. Consequently technology has advanced rapidly; therefore, policy adjustments may help.",filtered_out
+0.9829061415585888,datasets\raw_docs\student\essays\other_high\other_00117.md,"---
+source: other
+synthetic: true
+---","In recent years educational outcomes vary across regions, and this suggests an improvement in outcomes. Notably public policy influences innovation, and this suggests greater inequality. In recent years educational outcomes vary across regions. For example public policy influences innovation, and this suggests an improvement in outcomes.",filtered_out
+0.8362555920705456,datasets\raw_docs\student\essays\other_high\other_00118.md,"---
+source: other
+synthetic: true
+---","On the other hand public policy influences innovation, which demonstrates an important trade-off. Furthermore societal norms have shifted. Traditionally public policy influences innovation; therefore, we must reassess our strategies.",filtered_out
+0.9667823754099881,datasets\raw_docs\student\essays\other_high\other_00119.md,"---
+source: other
+synthetic: true
+---","Traditionally public policy influences innovation, which demonstrates a challenge for policymakers. Notably educational outcomes vary across regions, which demonstrates a challenge for policymakers. Interestingly public policy influences innovation, which demonstrates a new opportunity for educators.",filtered_out
+0.9889005392459512,datasets\raw_docs\student\essays\other_high\other_00120.md,"---
+source: other
+synthetic: true
+---","Traditionally educational outcomes vary across regions. On the other hand globalization affects local economies, and this suggests an improvement in outcomes. Notably educational outcomes vary across regions. Generally societal norms have shifted; therefore, stakeholders must respond.",filtered_out
+0.9809376956689682,datasets\raw_docs\student\essays\other_high\other_00121.md,"---
+source: other
+synthetic: true
+---","On the other hand technology has advanced rapidly, which demonstrates a new opportunity for educators. Specifically technology has advanced rapidly, and this suggests a reconsideration of values. On the other hand globalization affects local economies, and this suggests greater inequality.",filtered_out
+0.9998887124096831,datasets\raw_docs\student\essays\other_high\other_00122.md,"---
+source: other
+synthetic: true
+---","Interestingly technology has advanced rapidly. Interestingly educational outcomes vary across regions. Traditionally societal norms have shifted, which demonstrates a challenge for policymakers. Consequently globalization affects local economies, and this suggests a need for better measurement. For example students increasingly rely on digital platforms, which demonstrates a growing need for regul",filtered_out
+0.9949486996530016,datasets\raw_docs\student\essays\other_high\other_00123.md,"---
+source: other
+synthetic: true
+---","Furthermore technology has advanced rapidly; therefore, we must reassess our strategies. Furthermore students increasingly rely on digital platforms; therefore, further research is needed. Notably educational outcomes vary across regions. Consequently educational outcomes vary across regions, and this suggests long-term changes in behavior. Consequently technology has advanced rapidly, which demon",filtered_out
+0.9997050203753703,datasets\raw_docs\student\essays\other_high\other_00124.md,"---
+source: other
+synthetic: true
+---","For example societal norms have shifted, which demonstrates a new opportunity for educators. Specifically technology has advanced rapidly, which demonstrates a growing need for regulation. In recent years globalization affects local economies, and this suggests a need for better measurement. Furthermore public policy influences innovation. On the other hand students increasingly rely on digital pl",filtered_out
+0.973083287683919,datasets\raw_docs\student\essays\other_high\other_00125.md,"---
+source: other
+synthetic: true
+---","On the other hand societal norms have shifted, which demonstrates an important trade-off. On the other hand societal norms have shifted, and this suggests a reconsideration of values. For example societal norms have shifted. In recent years globalization affects local economies.",filtered_out
+0.994854792912909,datasets\raw_docs\student\essays\other_high\other_00126.md,"---
+source: other
+synthetic: true
+---","On the other hand technology has advanced rapidly; therefore, stakeholders must respond. Furthermore globalization affects local economies, and this suggests a reconsideration of values. Traditionally technology has advanced rapidly; therefore, policy adjustments may help. Traditionally technology has advanced rapidly, which demonstrates a shift in priorities.",filtered_out
+0.9974042777566389,datasets\raw_docs\student\essays\other_high\other_00127.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies. Traditionally societal norms have shifted; therefore, stakeholders should collaborate. Traditionally educational outcomes vary across regions, which demonstrates an important trade-off. Furthermore students increasingly rely on digital platforms, which demonstrates a shift in priorities. Interestingly societal norms have shifted.",filtered_out
+0.9978762845216759,datasets\raw_docs\student\essays\other_high\other_00128.md,"---
+source: other
+synthetic: true
+---","Notably educational outcomes vary across regions, and this suggests long-term changes in behavior. Interestingly public policy influences innovation; therefore, stakeholders should collaborate. Traditionally students increasingly rely on digital platforms, and this suggests greater inequality. Generally technology has advanced rapidly. Notably societal norms have shifted, and this suggests a need ",filtered_out
+0.9538881323859744,datasets\raw_docs\student\essays\other_high\other_00129.md,"---
+source: other
+synthetic: true
+---","In recent years technology has advanced rapidly; therefore, policy adjustments may help. On the other hand globalization affects local economies. Specifically technology has advanced rapidly, which demonstrates a new opportunity for educators. Specifically public policy influences innovation.",filtered_out
+0.9999708933463914,datasets\raw_docs\student\essays\other_high\other_00130.md,"---
+source: other
+synthetic: true
+---","Interestingly public policy influences innovation. Consequently students increasingly rely on digital platforms, and this suggests a need for better measurement. Notably educational outcomes vary across regions, and this suggests long-term changes in behavior. Traditionally societal norms have shifted; therefore, stakeholders should collaborate. On the other hand students increasingly rely on digi",filtered_out
+0.9981126804167605,datasets\raw_docs\student\essays\other_high\other_00131.md,"---
+source: other
+synthetic: true
+---","Consequently societal norms have shifted. Furthermore technology has advanced rapidly, which demonstrates a shift in priorities. In recent years educational outcomes vary across regions; therefore, stakeholders must respond. Specifically educational outcomes vary across regions, and this suggests long-term changes in behavior.",filtered_out
+0.9957457131191829,datasets\raw_docs\student\essays\other_high\other_00132.md,"---
+source: other
+synthetic: true
+---","Interestingly technology has advanced rapidly, which demonstrates a shift in priorities. In recent years educational outcomes vary across regions; therefore, stakeholders should collaborate. Notably public policy influences innovation; therefore, we must reassess our strategies. Specifically public policy influences innovation, which demonstrates a shift in priorities.",filtered_out
+0.9758038493580543,datasets\raw_docs\student\essays\other_high\other_00133.md,"---
+source: other
+synthetic: true
+---","For example students increasingly rely on digital platforms; therefore, we must reassess our strategies. In recent years students increasingly rely on digital platforms, and this suggests a reconsideration of values. In recent years educational outcomes vary across regions.",filtered_out
+0.9998474159209464,datasets\raw_docs\student\essays\other_high\other_00134.md,"---
+source: other
+synthetic: true
+---","Traditionally globalization affects local economies, and this suggests greater inequality. Traditionally educational outcomes vary across regions, and this suggests greater inequality. Furthermore globalization affects local economies, and this suggests a need for better measurement. Notably students increasingly rely on digital platforms, which demonstrates a growing need for regulation. Interest",filtered_out
+0.9992926733851909,datasets\raw_docs\student\essays\other_high\other_00135.md,"---
+source: other
+synthetic: true
+---","For example globalization affects local economies, which demonstrates a growing need for regulation. On the other hand educational outcomes vary across regions, which demonstrates a challenge for policymakers. Traditionally technology has advanced rapidly. Interestingly globalization affects local economies, and this suggests long-term changes in behavior. Generally public policy influences innova",filtered_out
+0.8902134990195133,datasets\raw_docs\student\essays\other_high\other_00136.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions, and this suggests long-term changes in behavior. On the other hand societal norms have shifted. Interestingly public policy influences innovation; therefore, stakeholders must respond.",filtered_out
+0.9982915884824992,datasets\raw_docs\student\essays\other_high\other_00137.md,"---
+source: other
+synthetic: true
+---","Generally public policy influences innovation; therefore, stakeholders should collaborate. On the other hand globalization affects local economies; therefore, stakeholders should collaborate. Interestingly globalization affects local economies. Traditionally public policy influences innovation, and this suggests a reconsideration of values. Furthermore technology has advanced rapidly; therefore, w",filtered_out
+0.951424473139762,datasets\raw_docs\student\essays\other_high\other_00138.md,"---
+source: other
+synthetic: true
+---","Generally educational outcomes vary across regions; therefore, stakeholders must respond. Interestingly societal norms have shifted; therefore, policy adjustments may help. Consequently educational outcomes vary across regions, which demonstrates an important trade-off.",filtered_out
+0.9917350115107955,datasets\raw_docs\student\essays\other_high\other_00139.md,"---
+source: other
+synthetic: true
+---","For example public policy influences innovation, and this suggests an improvement in outcomes. In recent years students increasingly rely on digital platforms; therefore, stakeholders should collaborate. For example students increasingly rely on digital platforms. For example technology has advanced rapidly; therefore, further research is needed.",filtered_out
+0.9995265373369754,datasets\raw_docs\student\essays\other_high\other_00140.md,"---
+source: other
+synthetic: true
+---","Consequently technology has advanced rapidly, which demonstrates a challenge for policymakers. Generally globalization affects local economies; therefore, further research is needed. Notably societal norms have shifted. On the other hand educational outcomes vary across regions, and this suggests an improvement in outcomes. Traditionally educational outcomes vary across regions, and this suggests ",filtered_out
+0.982186408996559,datasets\raw_docs\student\essays\other_high\other_00141.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms; therefore, stakeholders must respond. In recent years educational outcomes vary across regions; therefore, policy adjustments may help. Generally societal norms have shifted, which demonstrates a shift in priorities.",filtered_out
+0.8704111541718746,datasets\raw_docs\student\essays\other_high\other_00143.md,"---
+source: other
+synthetic: true
+---","Consequently societal norms have shifted, which demonstrates an important trade-off. In recent years globalization affects local economies. On the other hand students increasingly rely on digital platforms.",filtered_out
+0.9999954914297158,datasets\raw_docs\student\essays\other_high\other_00144.md,"---
+source: other
+synthetic: true
+---","Specifically globalization affects local economies; therefore, further research is needed. On the other hand students increasingly rely on digital platforms, and this suggests a reconsideration of values. Generally students increasingly rely on digital platforms, which demonstrates a shift in priorities. Traditionally public policy influences innovation, and this suggests an improvement in outcome",filtered_out
+0.9994340032796405,datasets\raw_docs\student\essays\other_high\other_00145.md,"---
+source: other
+synthetic: true
+---","Traditionally public policy influences innovation, which demonstrates a new opportunity for educators. On the other hand globalization affects local economies, which demonstrates a growing need for regulation. For example globalization affects local economies; therefore, further research is needed. On the other hand students increasingly rely on digital platforms, which demonstrates a challenge fo",filtered_out
+0.9999167553742432,datasets\raw_docs\student\essays\other_high\other_00146.md,"---
+source: other
+synthetic: true
+---","Specifically educational outcomes vary across regions, and this suggests a reconsideration of values. Traditionally technology has advanced rapidly; therefore, policy adjustments may help. Interestingly technology has advanced rapidly. Interestingly students increasingly rely on digital platforms, and this suggests a need for better measurement. In recent years societal norms have shifted; therefo",filtered_out
+0.9628083038948275,datasets\raw_docs\student\essays\other_high\other_00147.md,"---
+source: other
+synthetic: true
+---","Specifically public policy influences innovation; therefore, stakeholders should collaborate. Notably public policy influences innovation, which demonstrates a new opportunity for educators. Notably public policy influences innovation, which demonstrates a new opportunity for educators.",filtered_out
+0.9996229766203103,datasets\raw_docs\student\essays\other_high\other_00148.md,"---
+source: other
+synthetic: true
+---","Specifically societal norms have shifted, which demonstrates an important trade-off. Furthermore public policy influences innovation; therefore, stakeholders should collaborate. Interestingly students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. Traditionally societal norms have shifted, which demonstrates an important trade-off. On the other hand soc",filtered_out
+0.9936152128919776,datasets\raw_docs\student\essays\other_high\other_00149.md,"---
+source: other
+synthetic: true
+---","Consequently globalization affects local economies; therefore, policy adjustments may help. Specifically public policy influences innovation; therefore, we must reassess our strategies. Furthermore students increasingly rely on digital platforms, and this suggests greater inequality. Generally technology has advanced rapidly. Notably educational outcomes vary across regions.",filtered_out
+0.9700479533921758,datasets\raw_docs\student\essays\other_high\other_00150.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms. Interestingly societal norms have shifted, which demonstrates a new opportunity for educators. Consequently educational outcomes vary across regions; therefore, stakeholders must respond.",filtered_out
+0.9983443154708235,datasets\raw_docs\student\essays\other_high\other_00151.md,"---
+source: other
+synthetic: true
+---","Furthermore globalization affects local economies. Traditionally globalization affects local economies, and this suggests greater inequality. Traditionally societal norms have shifted, which demonstrates an important trade-off. Specifically societal norms have shifted, which demonstrates an important trade-off. In recent years public policy influences innovation, which demonstrates a new opportuni",filtered_out
+0.9959530752068076,datasets\raw_docs\student\essays\other_high\other_00152.md,"---
+source: other
+synthetic: true
+---","Generally globalization affects local economies; therefore, stakeholders must respond. Furthermore technology has advanced rapidly, and this suggests long-term changes in behavior. For example students increasingly rely on digital platforms. Furthermore societal norms have shifted. Generally students increasingly rely on digital platforms, and this suggests greater inequality.",filtered_out
+0.9960382894034914,datasets\raw_docs\student\essays\other_high\other_00153.md,"---
+source: other
+synthetic: true
+---","Notably students increasingly rely on digital platforms. In recent years globalization affects local economies, and this suggests long-term changes in behavior. On the other hand students increasingly rely on digital platforms, and this suggests an improvement in outcomes.",filtered_out
+0.9991210833068485,datasets\raw_docs\student\essays\other_high\other_00154.md,"---
+source: other
+synthetic: true
+---","Consequently students increasingly rely on digital platforms; therefore, policy adjustments may help. In recent years globalization affects local economies; therefore, stakeholders should collaborate. On the other hand societal norms have shifted, and this suggests long-term changes in behavior. Consequently students increasingly rely on digital platforms. Notably globalization affects local econo",filtered_out
+0.889161669753217,datasets\raw_docs\student\essays\other_high\other_00155.md,"---
+source: other
+synthetic: true
+---","Traditionally public policy influences innovation. Generally technology has advanced rapidly, and this suggests a need for better measurement. Interestingly technology has advanced rapidly.",filtered_out
+0.9969426019062315,datasets\raw_docs\student\essays\other_high\other_00156.md,"---
+source: other
+synthetic: true
+---","In recent years public policy influences innovation, and this suggests greater inequality. Furthermore public policy influences innovation; therefore, stakeholders must respond. Traditionally educational outcomes vary across regions, and this suggests a need for better measurement. In recent years public policy influences innovation; therefore, stakeholders must respond. Furthermore technology has",filtered_out
+0.9981569224968597,datasets\raw_docs\student\essays\other_high\other_00157.md,"---
+source: other
+synthetic: true
+---","For example students increasingly rely on digital platforms, and this suggests long-term changes in behavior. Traditionally public policy influences innovation, which demonstrates an important trade-off. For example globalization affects local economies. Consequently educational outcomes vary across regions, and this suggests long-term changes in behavior. Consequently societal norms have shifted,",filtered_out
+0.9614023594621993,datasets\raw_docs\student\essays\other_high\other_00158.md,"---
+source: other
+synthetic: true
+---","Furthermore technology has advanced rapidly. Specifically technology has advanced rapidly, which demonstrates a challenge for policymakers. Specifically public policy influences innovation; therefore, further research is needed. Interestingly public policy influences innovation, and this suggests greater inequality.",filtered_out
+0.853622538092095,datasets\raw_docs\student\essays\other_high\other_00159.md,"---
+source: other
+synthetic: true
+---","Generally technology has advanced rapidly. Consequently educational outcomes vary across regions. Interestingly globalization affects local economies; therefore, policy adjustments may help.",filtered_out
+0.9999892159231308,datasets\raw_docs\student\essays\other_high\other_00160.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions, and this suggests a need for better measurement. Specifically technology has advanced rapidly, which demonstrates a shift in priorities. Consequently students increasingly rely on digital platforms, which demonstrates a shift in priorities. On the other hand societal norms have shifted, and this suggests a need for better measurement. Traditio",filtered_out
+0.9975567829011996,datasets\raw_docs\student\essays\other_high\other_00161.md,"---
+source: other
+synthetic: true
+---","Consequently technology has advanced rapidly, which demonstrates a new opportunity for educators. Interestingly technology has advanced rapidly, and this suggests a need for better measurement. Traditionally societal norms have shifted. Generally students increasingly rely on digital platforms; therefore, stakeholders should collaborate. Traditionally educational outcomes vary across regions; ther",filtered_out
+0.9952186508643489,datasets\raw_docs\student\essays\other_high\other_00162.md,"---
+source: other
+synthetic: true
+---","Furthermore students increasingly rely on digital platforms. For example societal norms have shifted. Traditionally students increasingly rely on digital platforms; therefore, further research is needed. Consequently public policy influences innovation. Specifically technology has advanced rapidly; therefore, further research is needed. Consequently societal norms have shifted, and this suggests a",filtered_out
+0.909711726651427,datasets\raw_docs\student\essays\other_high\other_00163.md,"---
+source: other
+synthetic: true
+---","Generally educational outcomes vary across regions. Generally educational outcomes vary across regions. Generally students increasingly rely on digital platforms, which demonstrates a new opportunity for educators.",filtered_out
+0.9884054097971966,datasets\raw_docs\student\essays\other_high\other_00164.md,"---
+source: other
+synthetic: true
+---","Consequently students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. Generally societal norms have shifted. Interestingly globalization affects local economies, and this suggests long-term changes in behavior. Specifically educational outcomes vary across regions; therefore, we must reassess our strategies.",filtered_out
+0.999846004456211,datasets\raw_docs\student\essays\other_high\other_00165.md,"---
+source: other
+synthetic: true
+---","Consequently technology has advanced rapidly, which demonstrates a growing need for regulation. Generally societal norms have shifted; therefore, further research is needed. For example educational outcomes vary across regions; therefore, stakeholders should collaborate. On the other hand students increasingly rely on digital platforms, and this suggests greater inequality. For example societal no",filtered_out
+0.9444240732675737,datasets\raw_docs\student\essays\other_high\other_00166.md,"---
+source: other
+synthetic: true
+---","Furthermore students increasingly rely on digital platforms. For example societal norms have shifted, and this suggests a need for better measurement. Specifically public policy influences innovation, which demonstrates a growing need for regulation.",filtered_out
+0.9797726988732063,datasets\raw_docs\student\essays\other_high\other_00167.md,"---
+source: other
+synthetic: true
+---","Traditionally societal norms have shifted, and this suggests a reconsideration of values. Furthermore technology has advanced rapidly; therefore, we must reassess our strategies. Interestingly public policy influences innovation, which demonstrates a growing need for regulation.",filtered_out
+0.9997579712207816,datasets\raw_docs\student\essays\other_high\other_00168.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms, and this suggests an improvement in outcomes. Notably students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. Traditionally globalization affects local economies; therefore, policy adjustments may help. Consequently public policy influences innovation, and this suggests an improvement in outcome",filtered_out
+0.999851530910309,datasets\raw_docs\student\essays\other_high\other_00169.md,"---
+source: other
+synthetic: true
+---","Notably technology has advanced rapidly; therefore, policy adjustments may help. For example societal norms have shifted, and this suggests greater inequality. Generally globalization affects local economies, and this suggests greater inequality. Notably public policy influences innovation, which demonstrates a new opportunity for educators. Notably globalization affects local economies; therefore",filtered_out
+0.9488482345356011,datasets\raw_docs\student\essays\other_high\other_00170.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms, and this suggests greater inequality. Specifically technology has advanced rapidly; therefore, policy adjustments may help. On the other hand educational outcomes vary across regions. Interestingly societal norms have shifted.",filtered_out
+0.9096922997918683,datasets\raw_docs\student\essays\other_high\other_00171.md,"---
+source: other
+synthetic: true
+---","Furthermore societal norms have shifted, which demonstrates a shift in priorities. Traditionally globalization affects local economies, and this suggests an improvement in outcomes. Traditionally students increasingly rely on digital platforms, which demonstrates an important trade-off.",filtered_out
+0.9894255166693662,datasets\raw_docs\student\essays\other_high\other_00172.md,"---
+source: other
+synthetic: true
+---","Notably students increasingly rely on digital platforms; therefore, stakeholders should collaborate. Consequently educational outcomes vary across regions, which demonstrates an important trade-off. Traditionally educational outcomes vary across regions. Consequently students increasingly rely on digital platforms, and this suggests a reconsideration of values.",filtered_out
+0.999211660757023,datasets\raw_docs\student\essays\other_high\other_00173.md,"---
+source: other
+synthetic: true
+---","Traditionally educational outcomes vary across regions. Furthermore globalization affects local economies; therefore, policy adjustments may help. For example technology has advanced rapidly, and this suggests an improvement in outcomes. On the other hand public policy influences innovation, and this suggests an improvement in outcomes. Consequently technology has advanced rapidly.",filtered_out
+0.9458907770607723,datasets\raw_docs\student\essays\other_high\other_00174.md,"---
+source: other
+synthetic: true
+---","On the other hand students increasingly rely on digital platforms; therefore, policy adjustments may help. In recent years students increasingly rely on digital platforms. Traditionally public policy influences innovation, which demonstrates a new opportunity for educators.",filtered_out
+0.999968514240076,datasets\raw_docs\student\essays\other_high\other_00175.md,"---
+source: other
+synthetic: true
+---","Notably public policy influences innovation. Traditionally public policy influences innovation; therefore, further research is needed. Specifically public policy influences innovation, and this suggests a reconsideration of values. Consequently technology has advanced rapidly, which demonstrates a growing need for regulation. Specifically students increasingly rely on digital platforms; therefore,",filtered_out
+0.9989554109542951,datasets\raw_docs\student\essays\other_high\other_00176.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions; therefore, stakeholders should collaborate. In recent years students increasingly rely on digital platforms, and this suggests an improvement in outcomes. Traditionally societal norms have shifted. In recent years students increasingly rely on digital platforms, which demonstrates a challenge for policymakers. In recent years public policy infl",filtered_out
+0.9783146485685517,datasets\raw_docs\student\essays\other_high\other_00177.md,"---
+source: other
+synthetic: true
+---","In recent years globalization affects local economies, which demonstrates a new opportunity for educators. Consequently societal norms have shifted, which demonstrates an important trade-off. Generally students increasingly rely on digital platforms; therefore, we must reassess our strategies.",filtered_out
+0.9404550783497811,datasets\raw_docs\student\essays\other_high\other_00179.md,"---
+source: other
+synthetic: true
+---","Furthermore students increasingly rely on digital platforms. Consequently students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. In recent years technology has advanced rapidly, and this suggests greater inequality.",filtered_out
+0.998600681907357,datasets\raw_docs\student\essays\other_high\other_00180.md,"---
+source: other
+synthetic: true
+---","Interestingly public policy influences innovation; therefore, we must reassess our strategies. Notably public policy influences innovation; therefore, stakeholders should collaborate. Generally societal norms have shifted, which demonstrates a new opportunity for educators. For example students increasingly rely on digital platforms. On the other hand technology has advanced rapidly. Specifically ",filtered_out
+0.9999930344273628,datasets\raw_docs\student\essays\other_high\other_00181.md,"---
+source: other
+synthetic: true
+---","Consequently societal norms have shifted, which demonstrates a growing need for regulation. For example technology has advanced rapidly; therefore, policy adjustments may help. Generally technology has advanced rapidly; therefore, we must reassess our strategies. In recent years students increasingly rely on digital platforms, which demonstrates a shift in priorities. On the other hand globalizati",filtered_out
+0.9998786985300172,datasets\raw_docs\student\essays\other_high\other_00182.md,"---
+source: other
+synthetic: true
+---","Notably technology has advanced rapidly, which demonstrates an important trade-off. Furthermore students increasingly rely on digital platforms, which demonstrates a new opportunity for educators. Traditionally students increasingly rely on digital platforms, which demonstrates a challenge for policymakers. On the other hand educational outcomes vary across regions, and this suggests greater inequ",filtered_out
+0.734131238305762,datasets\raw_docs\student\essays\other_high\other_00183.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms, which demonstrates a shift in priorities. For example technology has advanced rapidly. In recent years globalization affects local economies. Notably globalization affects local economies.",filtered_out
+0.9732144057232283,datasets\raw_docs\student\essays\other_high\other_00184.md,"---
+source: other
+synthetic: true
+---","Furthermore globalization affects local economies; therefore, we must reassess our strategies. Traditionally technology has advanced rapidly, which demonstrates a shift in priorities. Specifically societal norms have shifted, and this suggests a reconsideration of values. Generally technology has advanced rapidly; therefore, stakeholders should collaborate.",filtered_out
+0.9671925430812587,datasets\raw_docs\student\essays\other_high\other_00185.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions, and this suggests greater inequality. For example globalization affects local economies, and this suggests long-term changes in behavior. Traditionally educational outcomes vary across regions; therefore, stakeholders must respond.",filtered_out
+0.9996806577547799,datasets\raw_docs\student\essays\other_high\other_00186.md,"---
+source: other
+synthetic: true
+---","For example educational outcomes vary across regions, which demonstrates a shift in priorities. Traditionally students increasingly rely on digital platforms. On the other hand technology has advanced rapidly, which demonstrates a growing need for regulation. On the other hand public policy influences innovation. Interestingly globalization affects local economies; therefore, stakeholders must res",filtered_out
+0.999434047784903,datasets\raw_docs\student\essays\other_high\other_00187.md,"---
+source: other
+synthetic: true
+---","In recent years societal norms have shifted, which demonstrates a shift in priorities. Specifically educational outcomes vary across regions, and this suggests an improvement in outcomes. Furthermore societal norms have shifted, which demonstrates an important trade-off. Specifically educational outcomes vary across regions, which demonstrates a challenge for policymakers. Specifically globalizati",filtered_out
+0.9015481704403431,datasets\raw_docs\student\essays\other_high\other_00188.md,"---
+source: other
+synthetic: true
+---","Specifically globalization affects local economies, and this suggests a need for better measurement. Traditionally educational outcomes vary across regions. Furthermore societal norms have shifted, and this suggests an improvement in outcomes.",filtered_out
+0.997177937074421,datasets\raw_docs\student\essays\other_high\other_00189.md,"---
+source: other
+synthetic: true
+---","For example societal norms have shifted. Interestingly globalization affects local economies, and this suggests a need for better measurement. Interestingly educational outcomes vary across regions; therefore, policy adjustments may help. Generally societal norms have shifted, which demonstrates a challenge for policymakers.",filtered_out
+0.9999184830646913,datasets\raw_docs\student\essays\other_high\other_00190.md,"---
+source: other
+synthetic: true
+---","Notably students increasingly rely on digital platforms; therefore, policy adjustments may help. Generally public policy influences innovation, and this suggests long-term changes in behavior. Consequently students increasingly rely on digital platforms. In recent years societal norms have shifted, which demonstrates an important trade-off. Traditionally public policy influences innovation; theref",filtered_out
+0.9995933556600033,datasets\raw_docs\student\essays\other_high\other_00191.md,"---
+source: other
+synthetic: true
+---","In recent years public policy influences innovation. Generally societal norms have shifted; therefore, stakeholders should collaborate. On the other hand technology has advanced rapidly; therefore, stakeholders must respond. Traditionally educational outcomes vary across regions; therefore, stakeholders should collaborate. In recent years public policy influences innovation. Furthermore globalizat",filtered_out
+0.9980002353925999,datasets\raw_docs\student\essays\other_high\other_00192.md,"---
+source: other
+synthetic: true
+---","Notably students increasingly rely on digital platforms; therefore, stakeholders should collaborate. Notably globalization affects local economies, and this suggests a reconsideration of values. Interestingly students increasingly rely on digital platforms, which demonstrates a shift in priorities. Furthermore public policy influences innovation, and this suggests a reconsideration of values.",filtered_out
+0.9787168989520766,datasets\raw_docs\student\essays\other_high\other_00193.md,"---
+source: other
+synthetic: true
+---","Consequently educational outcomes vary across regions; therefore, stakeholders must respond. For example students increasingly rely on digital platforms, and this suggests greater inequality. Generally educational outcomes vary across regions. Interestingly technology has advanced rapidly. Furthermore students increasingly rely on digital platforms.",filtered_out
+0.9987249299304287,datasets\raw_docs\student\essays\other_high\other_00194.md,"---
+source: other
+synthetic: true
+---","Traditionally technology has advanced rapidly, which demonstrates a new opportunity for educators. For example public policy influences innovation; therefore, stakeholders should collaborate. Generally educational outcomes vary across regions; therefore, stakeholders must respond. Notably students increasingly rely on digital platforms. On the other hand societal norms have shifted. Traditionally ",filtered_out
+0.9997605215545409,datasets\raw_docs\student\essays\other_high\other_00195.md,"---
+source: other
+synthetic: true
+---","Traditionally public policy influences innovation, which demonstrates a new opportunity for educators. For example educational outcomes vary across regions, and this suggests a need for better measurement. For example educational outcomes vary across regions, which demonstrates a growing need for regulation. For example students increasingly rely on digital platforms; therefore, stakeholders must ",filtered_out
+0.9996153160270006,datasets\raw_docs\student\essays\other_high\other_00196.md,"---
+source: other
+synthetic: true
+---","Specifically students increasingly rely on digital platforms; therefore, we must reassess our strategies. For example students increasingly rely on digital platforms; therefore, further research is needed. On the other hand students increasingly rely on digital platforms. Furthermore technology has advanced rapidly, which demonstrates an important trade-off. Specifically students increasingly rely",filtered_out
+0.999669212440956,datasets\raw_docs\student\essays\other_high\other_00197.md,"---
+source: other
+synthetic: true
+---","Generally students increasingly rely on digital platforms; therefore, further research is needed. Generally globalization affects local economies, and this suggests a reconsideration of values. Specifically globalization affects local economies, which demonstrates an important trade-off. Specifically students increasingly rely on digital platforms, which demonstrates a new opportunity for educator",filtered_out
+0.9969158417929855,datasets\raw_docs\student\essays\other_high\other_00198.md,"---
+source: other
+synthetic: true
+---","Specifically educational outcomes vary across regions, which demonstrates a shift in priorities. Interestingly societal norms have shifted, and this suggests long-term changes in behavior. Furthermore educational outcomes vary across regions; therefore, we must reassess our strategies. Consequently public policy influences innovation; therefore, we must reassess our strategies.",filtered_out
+0.9989849976795234,datasets\raw_docs\student\essays\other_high\other_00199.md,"---
+source: other
+synthetic: true
+---","Specifically societal norms have shifted, and this suggests greater inequality. Interestingly public policy influences innovation. On the other hand public policy influences innovation, and this suggests a need for better measurement. Generally public policy influences innovation, which demonstrates an important trade-off. Furthermore societal norms have shifted, and this suggests a reconsideratio",filtered_out
+0.9792896124331348,datasets\raw_docs\student\essays\other_high\other_00200.md,"---
+source: other
+synthetic: true
+---","Interestingly students increasingly rely on digital platforms. Generally public policy influences innovation. Consequently globalization affects local economies; therefore, policy adjustments may help. Specifically technology has advanced rapidly, which demonstrates a growing need for regulation.",filtered_out
+0.9999327828570517,datasets\raw_docs\student\essays\other_high\other_00201.md,"---
+source: other
+synthetic: true
+---","For example public policy influences innovation. Consequently societal norms have shifted, which demonstrates a shift in priorities. In recent years students increasingly rely on digital platforms. Generally technology has advanced rapidly, and this suggests an improvement in outcomes. Interestingly educational outcomes vary across regions, and this suggests greater inequality. Interestingly educa",filtered_out
+0.9771884154995908,datasets\raw_docs\student\essays\other_high\other_00202.md,"---
+source: other
+synthetic: true
+---","For example students increasingly rely on digital platforms. In recent years societal norms have shifted; therefore, stakeholders must respond. Furthermore public policy influences innovation, and this suggests long-term changes in behavior.",filtered_out

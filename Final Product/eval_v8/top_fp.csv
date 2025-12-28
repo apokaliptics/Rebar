@@ -1,0 +1,51 @@
+prob_split,source_file,text_before,text_after,true,pred
+0.9999949309042162,datasets\raw_docs\student\essays\bawe_high\bawe_0255c.md,"Knill, Christoph, and Lehmkuhl, Dirk, 'How Europe Matters: Different Mechanisms of Europeanization', European Integration, Online Papers (EIOP), Vol.3, No.","7(1999),",0,1
+0.9976541310143764,datasets\raw_docs\student\essays\bawe_high\bawe_0194i.md,"Gerritsen A A M, de Vet H C W, Scholten R J P M et al., Splinting versus surgery in the treatment of carpal tunnel syndrome, a randomised controlled trial.",J Am Med Ass.,0,1
+0.9972785380632107,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,'Samuel Warren: A Victorian Law and Literature Practitioner'.,12,0,1
+0.9953198248273172,datasets\raw_docs\student\essays\bawe_high\bawe_6111c.md,"(1989), ""Agriculture and Trade Regulation: Selected Issues in the Application of U.S.","Antidumping and Countervailing Duty Laws"",",0,1
+0.9951665215318848,datasets\raw_docs\student\essays\bawe_high\bawe_0312e.md,"Phillips, O.Hood & Jackson, Paul & Leopold, Patricia.",2001.,0,1
+0.989958655029671,datasets\raw_docs\student\essays\bawe_high\bawe_3147c.md,"Crane, T (1991) All The Difference in the World.",In,0,1
+0.9898285515716694,datasets\raw_docs\student\essays\bawe_high\bawe_6111c.md,"(1981), ""Agricultural Export Dumping: The Case of Mexican Winter Vegetables in the U.S.","Market"",",0,1
+0.9895143569740741,datasets\raw_docs\student\essays\bawe_high\bawe_0340b.md,"Bhimani, A., Datar, S.M., Foster, G., Horngren, C.T.",(2002).,0,1
+0.9870800883096157,datasets\raw_docs\student\essays\bawe_high\bawe_0031c.md,"Rosenzweig, M.R., Breedlove, S.M., & Watson, N.V.",(2004).,0,1
+0.9860444087053938,datasets\raw_docs\student\essays\bawe_high\bawe_3109a.md,"Rimmer,D: Revenue and Tax - Revenue Management and Tax Solutions.",Available at:,0,1
+0.9834899861702808,datasets\raw_docs\student\essays\bawe_high\bawe_6111c.md,World Trade Organisation Panel ruling on the U.S.,"practice of zeroing, retrieved from",0,1
+0.9815209888683862,datasets\raw_docs\student\essays\bawe_high\bawe_0399c.md,"Crain, B (1989)""Comment: Is Managed Money the Root of All Evil?"" In Dorn, J & Niskanen, W.",(Eds),0,1
+0.9695616159461659,datasets\raw_docs\student\essays\bawe_high\bawe_3109a.md,Londoners Forum: Local Government Revenue.,Available at:,0,1
+0.9685764389736026,datasets\raw_docs\student\essays\bawe_high\bawe_6108i.md,"Stallman, Richard M, 'Free Software, Free Society: Selected Essays of Richard M.",Stallman' 2002,0,1
+0.963463993442301,datasets\raw_docs\student\essays\bawe_high\bawe_0320i.md,"Lessen, SAM, Theo, V, Doreleijers, AH, van Dijk, Me and Hartman, CA (2000) Girls in detention: what are their characteristics?","A project to explore and document the character of this target group and the significant ways in which it differs from one consisting of boys"",",0,1
+0.9620235083686658,datasets\raw_docs\student\essays\bawe_high\bawe_3109a.md,No author: GFOA studies state and local government revenue collection (1997).,Available at:,0,1
+0.9574900248880649,datasets\raw_docs\student\essays\bawe_high\bawe_0255c.md,"Skogstad, Grace, 'Legitimacy and/or Policy Effectiveness?","Network Governance and GMO Regulation in the EU',",0,1
+0.9488050449084113,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,"'Show-Trials: Character, Conviction and the Law in Victorian Fiction'.",11,0,1
+0.9428690241075651,datasets\raw_docs\student\essays\bawe_high\bawe_3109a.md,FE Report (no author): Revenue collection below target in first 2 months (2006).,Available at:,0,1
+0.9368514536396998,datasets\raw_docs\student\essays\bawe_high\bawe_6014b.md,"Vreyson, M.J.B., Saleh, K.M., Ali, M.Y., Abdulla, A.M., Zhu, Z.R., Juma, K.G., Dyck, V.A., Msangi, A.R., Mkonyi, P.A., and Feldmann, H.U.",(2000).,0,1
+0.9357792045321652,datasets\raw_docs\student\essays\bawe_high\bawe_3109a.md,No author: Spending Public Money (2002).,Available at:,0,1
+0.932445604712468,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,'Runic Wisdom in Njal's Saga and Nordic Mythology - Roots of an Oral Legal Tradition in Northern Europe'.,3,0,1
+0.9140553036767193,datasets\raw_docs\student\essays\bawe_high\bawe_0281a.md,"McAslan, Erika (2002) 'Social Capital and Development', in Vandana Desai and Robert B.","Potter, eds.,",0,1
+0.9104519994320012,datasets\raw_docs\student\essays\bawe_high\bawe_6014b.md,"Mumcuoglu, K.Y., Ingber, A., Gilead, L., Stressman, J., Friedmann, R., Schulman, H., Bichucher, H., Ioffe-Uspensky, I., Miller, J., Galun, R., and Raz, I.",(1999).,0,1
+0.9066067721481654,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,'Law and Literature at Century's End'.,9,0,1
+0.9016985201230315,datasets\raw_docs\student\essays\bawe_high\bawe_0399c.md,"(1976) ""The Euro Currency Market."" In Shonfield, A.",(Ed) 1959-1971,0,1
+0.8966536576661664,datasets\raw_docs\education\lesson_plans\DE HSGQG-2024.md,"PART 3: For questions 1-10, write the correct form of each bracketed word in the numbered space provided.",**(1.0 pt.)**,0,1
+0.8876243774197071,datasets\raw_docs\student\essays\bawe_high\bawe_3022e.md,"Haywood, L., Kew, F., Bramham, P., Spink, J., Capenhurst, J.","and Henry, I.",0,1
+0.8857917104413213,datasets\raw_docs\education\lesson_plans\DE HSGQG-2024.md,"Unlike other charities, VSO sends people, not money, to the country in need.","It has been described as an organization that cares about the unequal distribution of material goods and opportunities in the world and, as former VSO director Neil McIntosh says, “VSO means caring ab",0,1
+0.8799234666504631,datasets\raw_docs\student\essays\bawe_high\bawe_0255c.md,"Marks, Gary, et al, 'European Integration from the 1980s: State Centric v.","Multi-Level Governance',",0,1
+0.8691548892164941,datasets\raw_docs\student\essays\bawe_high\bawe_3115a.md,"Taneko Suzuki, (1981) Fish and krill protein - processing technology.",Applied science publishers,0,1
+0.8546325448937424,datasets\raw_docs\student\essays\bawe_high\bawe_3022d.md,(1994) Disney's Business History: A Reinterpretation.,"In Smoodin,",0,1
+0.851279158360685,datasets\raw_docs\education\lesson_plans\DE HSGQG-2024.md,"PART 1: For questions 1-10, choose the correct answer A, B, C, or D to each of the following questions and write your answers in the corresponding numbered boxes provided.",(1.0 pt.),0,1
+0.8413000654653893,datasets\raw_docs\student\essays\bawe_high\bawe_6131s.md,(1996) Biodiversity: population versus ecosystem stability.,Ecology 77:350-363,0,1
+0.8320598285359624,datasets\raw_docs\student\essays\bawe_high\bawe_0261e.md,"Merridale C., ""War, death and remembrance in Soviet Russia"" in Winter J.","and Sivan E., (ed)",0,1
+0.8267709105086251,datasets\raw_docs\student\essays\bawe_high\bawe_0399c.md,"(1989) ""Should Floating Continue?"" In Dorn, J & Niskanen, W.",(Eds),0,1
+0.8227324391228646,datasets\raw_docs\student\essays\bawe_high\bawe_3013f.md,Business Students Handbook: Learning skills for study and employment.,2,0,1
+0.8171833575958692,datasets\raw_docs\student\essays\bawe_high\bawe_6131s.md,(1999) Species Coexistence: ecological and evolutionary perspectives.,Blackwell Science: Oxford,0,1
+0.7921999013687444,datasets\raw_docs\student\essays\bawe_high\bawe_0281a.md,"Bourdieu, Pierre (1986) 'The Forms of Capital', in John G.","Richardson, eds.,",0,1
+0.7856742209765725,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,'From the Old Law Courts to the New'.,8,0,1
+0.7828211043169615,datasets\raw_docs\student\essays\bawe_high\bawe_6131s.md,"(2001) The influence of species diversity on ecosystem productivity: how, where and why?",Oikos 93:514-526,0,1
+0.7581744847524958,datasets\raw_docs\student\essays\bawe_high\bawe_6014b.md,"Pyle, R.M., Bentzien, M., and Opler, P.A.",(1981).,0,1
+0.7581424706879104,datasets\raw_docs\student\essays\bawe_high\bawe_6131s.md,(2001) Intraspecific aggregation alters competitive interactions in experimental plant communities.,Ecology 82:319-327,0,1
+0.7574745225138434,datasets\raw_docs\student\essays\bawe_high\bawe_3030a.md,"Halsey, K., Nedford, N., Atkinson, M., White, R.","and Kinder, K.",0,1
+0.7566614921293598,datasets\raw_docs\student\essays\bawe_high\bawe_0312h.md,'Literature Studies in Law Schools'.,3,0,1
+0.7126294100368393,datasets\raw_docs\student\essays\bawe_high\bawe_3013f.md,Hospitality Management and Organisational Behaviour.,(4,0,1
+0.6922149833973785,datasets\raw_docs\student\essays\Task 2 20_7_2024.md,"Task 2: As housing is a basic need for people, the government should provide free housing for everyone who cannot afford it.",To what extent do you agree or disagree?,0,1
+0.6687018711254852,datasets\raw_docs\student\essays\bawe_high\bawe_6014b.md,"New, T.R., Pyle, R.M., Thomas, J.A., Thomas, C.D., and Hammond, P.C.",(1995).,0,1
+0.6117883426256581,datasets\raw_docs\student\essays\bawe_high\bawe_3013f.md,Interpersonal Skills at Work.,2,0,1
+0.5943186067899986,datasets\raw_docs\education\lesson_plans\DE HSGQG-2024.md,***You will hear five short extracts in which people are talking about special relationships.,You will hear the recording TWICE.***,0,1

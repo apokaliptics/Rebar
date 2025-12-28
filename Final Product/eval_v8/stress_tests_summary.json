@@ -1,0 +1,14 @@
+{
+  "messy_essays": {
+    "n": 914,
+    "frac_orig": 1.0,
+    "frac_filtered": 1.0,
+    "avg_prob_split": 0.9983378483918751
+  },
+  "ocr_synth": {
+    "n": 846,
+    "frac_orig": 1.0,
+    "frac_filtered": 0.9940898345153665,
+    "avg_prob_split": 0.9974584062049672
+  }
+}

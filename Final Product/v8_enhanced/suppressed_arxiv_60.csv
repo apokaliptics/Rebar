@@ -1,0 +1,1377 @@
+prob,source_file,text_before,text_after,reason
+0.994477470486315,datasets\arxiv_md\paper_00001.md,"---
+title: ""Optimizing Decoding Paths in Masked Diffusion Models by Quantifying Uncertainty""
+authors: ""Ziyu Chen, Xinbei Jiang, Peng Sun, Tao Lin""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.21336v1""
+pdf: ""https://arxiv.org/pdf/2512.21336v1""
+---",## Abstract,filtered_out
+0.9960058484984553,datasets\arxiv_md\paper_00002.md,"---
+title: ""C2LLM Technical Report: A New Frontier in Code Retrieval via Adaptive Cross-Attention Pooling""
+authors: ""Jin Qin, Zihan Liao, Ziyin Zhang, Hang Yu, Peng Di, Rui Wang""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.21332v1""
+pdf: ""https://arxiv.org/pdf/2512.21332v1""
+---",## Abstract,filtered_out
+0.9896606783351143,datasets\arxiv_md\paper_00003.md,"---
+title: ""Measuring all the noises of LLM Evals""
+authors: ""Sida Wang""
+categories: ""cs.LG, cs.AI, cs.CL, stat.ML""
+source: ""http://arxiv.org/abs/2512.21326v1""
+pdf: ""https://arxiv.org/pdf/2512.21326v1""
+---",## Abstract,filtered_out
+0.995466593109806,datasets\arxiv_md\paper_00004.md,"---
+title: ""Scaling Laws for Economic Productivity: Experimental Evidence in LLM-Assisted Consulting, Data Analyst, and Management Tasks""
+authors: ""Ali Merali""
+categories: ""econ.GN, cs.AI, cs.HC""
+source: ""http://arxiv.org/abs/2512.21316v1""
+pdf: ""https://arxiv.org/pdf/2512.21316v1""
+---",## Abstract,filtered_out
+0.9943429156882995,datasets\arxiv_md\paper_00005.md,"---
+title: ""Model Merging via Multi-Teacher Knowledge Distillation""
+authors: ""Seyed Arshan Dalili, Mehrdad Mahdavi""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.21288v1""
+pdf: ""https://arxiv.org/pdf/2512.21288v1""
+---",## Abstract,filtered_out
+0.9949721676296658,datasets\arxiv_md\paper_00006.md,"---
+title: ""SMART SLM: Structured Memory and Reasoning Transformer, A Small Language Model for Accurate Document Assistance""
+authors: ""Divij Dudeja, Mayukha Pal""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.21280v1""
+pdf: ""https://arxiv.org/pdf/2512.21280v1""
+---",## Abstract,filtered_out
+0.9948827643202139,datasets\arxiv_md\paper_00007.md,"---
+title: ""Learning Factors in AI-Augmented Education: A Comparative Study of Middle and High School Students""
+authors: ""Gaia Ebli, Bianca Raimondi, Maurizio Gabbrielli""
+categories: ""cs.HC, cs.AI""
+source: ""http://arxiv.org/abs/2512.21246v1""
+pdf: ""https://arxiv.org/pdf/2512.21246v1""
+---",## Abstract,filtered_out
+0.9942470863738577,datasets\arxiv_md\paper_00008.md,"---
+title: ""LookPlanGraph: Embodied Instruction Following Method with VLM Graph Augmentation""
+authors: ""Anatoly O. Onishchenko, Alexey K. Kovalev, Aleksandr I. Panov""
+categories: ""cs.RO, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.21243v1""
+pdf: ""https://arxiv.org/pdf/2512.21243v1""
+---",## Abstract,filtered_out
+0.9960181148407247,datasets\arxiv_md\paper_00009.md,"---
+title: ""Improving the Convergence Rate of Ray Search Optimization for Query-Efficient Hard-Label Attacks""
+authors: ""Xinjie Xu, Shuyu Cheng, Dongwei Xu, Qi Xuan, Chen Ma""
+categories: ""cs.LG, cs.AI, cs.CR, cs.CV""
+source: ""http://arxiv.org/abs/2512.21241v1""
+pdf: ""https://arxiv.org/pdf/2512.21241v1""
+---",## Abstract,filtered_out
+0.9970974474015682,datasets\arxiv_md\paper_00010.md,"---
+title: ""Casting a SPELL: Sentence Pairing Exploration for LLM Limitation-breaking""
+authors: ""Yifan Huang, Xiaojun Jia, Wenbo Guo, Yuqiang Sun, Yihao Huang, Chong Wang, Yang Liu""
+categories: ""cs.CR, cs.AI, cs.SE""
+source: ""http://arxiv.org/abs/2512.21236v1""
+pdf: ""https://arxiv.org/pdf/2512.21236v1""
+---",## Abstract,filtered_out
+0.9969110193353488,datasets\arxiv_md\paper_00011.md,"---
+title: ""PhononBench:A Large-Scale Phonon-Based Benchmark for Dynamical Stability in Crystal Generation""
+authors: ""Xiao-Qi Han, Ze-Feng Gao, Peng-Jie Guo, Zhong-Yi Lu""
+categories: ""cond-mat.mtrl-sci, cs.AI""
+source: ""http://arxiv.org/abs/2512.21227v1""
+pdf: ""https://arxiv.org/pdf/2512.21227v1""
+---",## Abstract,filtered_out
+0.9960077506197728,datasets\arxiv_md\paper_00012.md,"---
+title: ""Leveraging Lightweight Entity Extraction for Scalable Event-Based Image Retrieval""
+authors: ""Dao Sy Duy Minh, Huynh Trung Kiet, Nguyen Lam Phu Quy, Phu-Hoa Pham, Tran Chi Nguyen""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.21221v1""
+pdf: ""https://arxiv.org/pdf/2512.21221v1""
+---",## Abstract,filtered_out
+0.9982319098475858,datasets\arxiv_md\paper_00013.md,"---
+title: ""RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic""
+authors: ""Le Wang, Zonghao Ying, Xiao Yang, Quanchen Zou, Zhenfei Yin, Tianlin Li, Jian Yang, Yaodong Yang, Aishan Liu, Xianglong Liu""
+categories: ""cs.AI, cs.CV, cs.RO""
+source: ""http://arxiv.org/abs/2512.21220v1""
+pdf: ""https://arxiv.org/pdf/2512.21220v1""
+---",## Abstract,filtered_out
+0.9996694355457114,datasets\arxiv_md\paper_00014.md,"---
+title: ""SpidR-Adapt: A Universal Speech Representation Model for Few-Shot Adaptation""
+authors: ""Mahi Luthra, Jiayi Shen, Maxime Poli, Angelo Ortiz, Yosuke Higuchi, Youssef Benchekroun, Martin Gleize, Charles-Eric Saint-James, Dongyan Lin, Phillip Rust, Angel Villar, Surya Parimi, Vanessa Stark, Rashel Moritz, Juan Pino, Yann LeCun, Emmanuel Dupoux""
+categories: ""cs.CL, cs.AI""
+source: ""http://ar",## Abstract,filtered_out
+0.998703427135211,datasets\arxiv_md\paper_00015.md,"---
+title: ""Schrödinger's Navigator: Imagining an Ensemble of Futures for Zero-Shot Object Navigation""
+authors: ""Yu He, Da Huang, Zhenyang Liu, Zixiao Gu, Qiang Sun, Guangnan Ye, Yanwei Fu""
+categories: ""cs.RO, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.21201v1""
+pdf: ""https://arxiv.org/pdf/2512.21201v1""
+---",## Abstract,filtered_out
+0.9936877870249007,datasets\arxiv_md\paper_00016.md,"---
+title: ""BALLAST: Bandit-Assisted Learning for Latency-Aware Stable Timeouts in Raft""
+authors: ""Qizhi Wang""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.21165v1""
+pdf: ""https://arxiv.org/pdf/2512.21165v1""
+---",## Abstract,filtered_out
+0.9957312682459608,datasets\arxiv_md\paper_00017.md,"---
+title: ""MODE: Multi-Objective Adaptive Coreset Selection""
+authors: ""Tanmoy Mukherjee, Pierre Marquis, Zied Bouraoui""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.21152v1""
+pdf: ""https://arxiv.org/pdf/2512.21152v1""
+---",## Abstract,filtered_out
+0.9972012171969813,datasets\arxiv_md\paper_00018.md,"---
+title: ""TGC-Net: A Structure-Aware and Semantically-Aligned Framework for Text-Guided Medical Image Segmentation""
+authors: ""Gaoren Lin, Huangxuan Zhao, Yuan Xiong, Lefei Zhang, Bo Du, Wentao Zhu""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.21135v1""
+pdf: ""https://arxiv.org/pdf/2512.21135v1""
+---",## Abstract,filtered_out
+0.9966092022312003,datasets\arxiv_md\paper_00019.md,"---
+title: ""AutoBaxBuilder: Bootstrapping Code Security Benchmarking""
+authors: ""Tobias von Arx, Niels Mündler, Mark Vero, Maximilian Baader, Martin Vechev""
+categories: ""cs.CR, cs.AI, cs.LG, cs.PL""
+source: ""http://arxiv.org/abs/2512.21132v1""
+pdf: ""https://arxiv.org/pdf/2512.21132v1""
+---",## Abstract,filtered_out
+0.9978500271547858,datasets\arxiv_md\paper_00020.md,"---
+title: ""A Real-World Evaluation of LLM Medication Safety Reviews in NHS Primary Care""
+authors: ""Oliver Normand, Esther Borsi, Mitch Fruin, Lauren E Walker, Jamie Heagerty, Chris C. Holmes, Anthony J Avery, Iain E Buchan, Harry Coppock""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.21127v1""
+pdf: ""https://arxiv.org/pdf/2512.21127v1""
+---",## Abstract,filtered_out
+0.9971740980946331,datasets\arxiv_md\paper_00021.md,"---
+title: ""STLDM: Spatio-Temporal Latent Diffusion Model for Precipitation Nowcasting""
+authors: ""Shi Quan Foo, Chi-Ho Wong, Zhihan Gao, Dit-Yan Yeung, Ka-Hing Wong, Wai-Kin Wong""
+categories: ""cs.LG, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.21118v1""
+pdf: ""https://arxiv.org/pdf/2512.21118v1""
+---",## Abstract,filtered_out
+0.9945947673929486,datasets\arxiv_md\paper_00022.md,"---
+title: ""Beyond Context: Large Language Models Failure to Grasp Users Intent""
+authors: ""Ahmed M. Hussain, Salahuddin Salahuddin, Panos Papadimitratos""
+categories: ""cs.AI, cs.CL, cs.CR, cs.CY""
+source: ""http://arxiv.org/abs/2512.21110v1""
+pdf: ""https://arxiv.org/pdf/2512.21110v1""
+---",## Abstract,filtered_out
+0.9949946691489108,datasets\arxiv_md\paper_00023.md,"---
+title: ""Semi-Supervised Learning for Large Language Models Safety and Content Moderation""
+authors: ""Eduard Stefan Dinuta, Iustin Sirbu, Traian Rebedea""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.21107v1""
+pdf: ""https://arxiv.org/pdf/2512.21107v1""
+---",## Abstract,filtered_out
+0.9963749526860124,datasets\arxiv_md\paper_00024.md,"---
+title: ""Semantic Refinement with LLMs for Graph Representations""
+authors: ""Safal Thapaliya, Zehong Wang, Jiazheng Li, Ziming Li, Yanfang Ye, Chuxu Zhang""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.21106v1""
+pdf: ""https://arxiv.org/pdf/2512.21106v1""
+---",## Abstract,filtered_out
+0.9958226572335973,datasets\arxiv_md\paper_00025.md,"---
+title: ""TexAvatars : Hybrid Texel-3D Representations for Stable Rigging of Photorealistic Gaussian Head Avatars""
+authors: ""Jaeseong Lee, Junyeong Ahn, Taewoong Kang, Jaegul Choo""
+categories: ""cs.GR, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.21099v1""
+pdf: ""https://arxiv.org/pdf/2512.21099v1""
+---",## Abstract,filtered_out
+0.9915321902542736,datasets\arxiv_md\paper_00026.md,"---
+title: ""LLM Personas as a Substitute for Field Experiments in Method Benchmarking""
+authors: ""Enoch Hyunwook Kang""
+categories: ""cs.AI, cs.LG, econ.EM""
+source: ""http://arxiv.org/abs/2512.21080v1""
+pdf: ""https://arxiv.org/pdf/2512.21080v1""
+---",## Abstract,filtered_out
+0.9942336843464461,datasets\arxiv_md\paper_00027.md,"---
+title: ""Understanding Scaling Laws in Deep Neural Networks via Feature Learning Dynamics""
+authors: ""Zihan Yao, Ruoyu Wu, Tianxiang Gao""
+categories: ""cs.LG, cs.AI, math.PR, stat.ML""
+source: ""http://arxiv.org/abs/2512.21075v1""
+pdf: ""https://arxiv.org/pdf/2512.21075v1""
+---",## Abstract,filtered_out
+0.9965460967869528,datasets\arxiv_md\paper_00028.md,"---
+title: ""Agentic Explainable Artificial Intelligence (Agentic XAI) Approach To Explore Better Explanation""
+authors: ""Tomoaki Yamaguchi, Yutong Zhou, Masahiro Ryo, Keisuke Katsura""
+categories: ""cs.AI, cs.HC""
+source: ""http://arxiv.org/abs/2512.21066v1""
+pdf: ""https://arxiv.org/pdf/2512.21066v1""
+---",## Abstract,filtered_out
+0.9961625655254592,datasets\arxiv_md\paper_00029.md,"---
+title: ""DexAvatar: 3D Sign Language Reconstruction with Hand and Body Pose Priors""
+authors: ""Kaustubh Kundu, Hrishav Bakul Barua, Lucy Robertson-Bell, Zhixi Cai, Kalin Stefanov""
+categories: ""cs.CV, cs.AI, cs.HC, cs.LG""
+source: ""http://arxiv.org/abs/2512.21054v1""
+pdf: ""https://arxiv.org/pdf/2512.21054v1""
+---",## Abstract,filtered_out
+0.9972685776625604,datasets\arxiv_md\paper_00030.md,"---
+title: ""Policy-Conditioned Policies for Multi-Agent Task Solving""
+authors: ""Yue Lin, Shuhui Zhu, Wenhao Li, Ang Li, Dan Qiao, Pascal Poupart, Hongyuan Zha, Baoxiang Wang""
+categories: ""cs.GT, cs.AI""
+source: ""http://arxiv.org/abs/2512.21024v1""
+pdf: ""https://arxiv.org/pdf/2512.21024v1""
+---",## Abstract,filtered_out
+0.9951505832189038,datasets\arxiv_md\paper_00031.md,"---
+title: ""Rethinking Supervised Fine-Tuning: Emphasizing Key Answer Tokens for Improved LLM Accuracy""
+authors: ""Xiaofeng Shi, Qian Kou, Yuduo Li, Hua Zhou""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.21017v1""
+pdf: ""https://arxiv.org/pdf/2512.21017v1""
+---",## Abstract,filtered_out
+0.998210015747104,datasets\arxiv_md\paper_00032.md,"---
+title: ""LLM Swiss Round: Aggregating Multi-Benchmark Performance via Competitive Swiss-System Dynamics""
+authors: ""Jiashuo Liu, Jiayun Wu, Chunjie Wu, Jingkai Liu, Zaiyuan Wang, Huan Zhou, Wenhao Huang, Hongseok Namkoong""
+categories: ""cs.LG, cs.AI, cs.PF""
+source: ""http://arxiv.org/abs/2512.21010v1""
+pdf: ""https://arxiv.org/pdf/2512.21010v1""
+---",## Abstract,filtered_out
+0.9982130060079709,datasets\arxiv_md\paper_00033.md,"---
+title: ""Distilling the Essence: Efficient Reasoning Distillation via Sequence Truncation""
+authors: ""Wei-Rui Chen, Vignesh Kothapalli, Ata Fatahibaarzi, Hejian Sang, Shao Tang, Qingquan Song, Zhipeng Wang, Muhammad Abdul-Mageed""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.21002v1""
+pdf: ""https://arxiv.org/pdf/2512.21002v1""
+---",## Abstract,filtered_out
+0.9967247663489416,datasets\arxiv_md\paper_00034.md,"---
+title: ""TrafficSimAgent: A Hierarchical Agent Framework for Autonomous Traffic Simulation with MCP Control""
+authors: ""Yuwei Du, Jun Zhang, Jie Feng, Zhicheng Liu, Jian Yuan, Yong Li""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20996v1""
+pdf: ""https://arxiv.org/pdf/2512.20996v1""
+---",## Abstract,filtered_out
+0.9977339202809886,datasets\arxiv_md\paper_00035.md,"---
+title: ""FinAgent: An Agentic AI Framework Integrating Personal Finance and Nutrition Planning""
+authors: ""Toqeer Ali Syed, Abdulaziz Alshahrani, Ali Ullah, Ali Akarma, Sohail Khan, Muhammad Nauman, Salman Jan""
+categories: ""cs.AI, cs.MA""
+source: ""http://arxiv.org/abs/2512.20991v1""
+pdf: ""https://arxiv.org/pdf/2512.20991v1""
+---",## Abstract,filtered_out
+0.9970569976172222,datasets\arxiv_md\paper_00036.md,"---
+title: ""A Blockchain-Monitored Agentic AI Architecture for Trusted Perception-Reasoning-Action Pipelines""
+authors: ""Salman Jan, Hassan Ali Razzaqi, Ali Akarma, Mohammad Riyaz Belgaum""
+categories: ""cs.AI, cs.MA""
+source: ""http://arxiv.org/abs/2512.20985v1""
+pdf: ""https://arxiv.org/pdf/2512.20985v1""
+---",## Abstract,filtered_out
+0.9959939442071718,datasets\arxiv_md\paper_00037.md,"---
+title: ""Automatic Replication of LLM Mistakes in Medical Conversations""
+authors: ""Oleksii Proniakin, Diego Fajardo, Ruslan Nazarenko, Razvan Marinescu""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20983v1""
+pdf: ""https://arxiv.org/pdf/2512.20983v1""
+---",## Abstract,filtered_out
+0.9970311768097619,datasets\arxiv_md\paper_00038.md,"---
+title: ""GenTSE: Enhancing Target Speaker Extraction via a Coarse-to-Fine Generative Language Model""
+authors: ""Haoyang Li, Xuyi Zhuang, Azmat Adnan, Ye Ni, Wei Rao, Shreyas Gopal, Eng Siong Chng""
+categories: ""eess.AS, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20978v1""
+pdf: ""https://arxiv.org/pdf/2512.20978v1""
+---",## Abstract,filtered_out
+0.9932667909524494,datasets\arxiv_md\paper_00039.md,"---
+title: ""Generalised Linear Models in Deep Bayesian RL with Learnable Basis Functions""
+authors: ""Jingyang You, Hanna Kurniawati""
+categories: ""cs.LG, cs.AI, cs.RO""
+source: ""http://arxiv.org/abs/2512.20974v1""
+pdf: ""https://arxiv.org/pdf/2512.20974v1""
+---",## Abstract,filtered_out
+0.9972884117349582,datasets\arxiv_md\paper_00040.md,"---
+title: ""Mesh-Attention: A New Communication-Efficient Distributed Attention with Improved Data Locality""
+authors: ""Sirui Chen, Jingji Chen, Siqi Zhu, Ziheng Jiang, Yanghua Peng, Xuehai Qian""
+categories: ""cs.DC, cs.AI""
+source: ""http://arxiv.org/abs/2512.20968v1""
+pdf: ""https://arxiv.org/pdf/2512.20968v1""
+---",## Abstract,filtered_out
+0.9993754571378618,datasets\arxiv_md\paper_00041.md,"---
+title: ""Can Agentic AI Match the Performance of Human Data Scientists?""
+authors: ""An Luo, Jin Du, Fangqiao Tian, Xun Xian, Robert Specht, Ganghua Wang, Xuan Bi, Charles Fleming, Jayanth Srinivasa, Ashish Kundu, Mingyi Hong, Jie Ding""
+categories: ""cs.LG, cs.AI, stat.ME""
+source: ""http://arxiv.org/abs/2512.20959v1""
+pdf: ""https://arxiv.org/pdf/2512.20959v1""
+---",## Abstract,filtered_out
+0.9944456862717863,datasets\arxiv_md\paper_00042.md,"---
+title: ""ReACT-Drug: Reaction-Template Guided Reinforcement Learning for de novo Drug Design""
+authors: ""R Yadunandan, Nimisha Ghosh""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20958v1""
+pdf: ""https://arxiv.org/pdf/2512.20958v1""
+---",## Abstract,filtered_out
+0.996453997091799,datasets\arxiv_md\paper_00043.md,"---
+title: ""One Tool Is Enough: Reinforcement Learning for Repository-Level LLM Agents""
+authors: ""Zhaoxi Zhang, Yitong Duan, Yanzhi Zhang, Yiming Xu, Jiyan He, Yunfang Wu""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.20957v1""
+pdf: ""https://arxiv.org/pdf/2512.20957v1""
+---",## Abstract,filtered_out
+0.998269491987953,datasets\arxiv_md\paper_00044.md,"---
+title: ""Reflection Pretraining Enables Token-Level Self-Correction in Biological Sequence Models""
+authors: ""Xiang Zhang, Jiaqi Wei, Yuejin Yang, Zijie Qiu, Yuhan Chen, Zhiqiang Gao, Muhammad Abdul-Mageed, Laks V. S. Lakshmanan, Wanli Ouyang, Chenyu You, Siqi Sun""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20954v1""
+pdf: ""https://arxiv.org/pdf/2512.20954v1""
+---",## Abstract,filtered_out
+0.9977838377933173,datasets\arxiv_md\paper_00045.md,"---
+title: ""MultiMind at SemEval-2025 Task 7: Crosslingual Fact-Checked Claim Retrieval via Multi-Source Alignment""
+authors: ""Mohammad Mahdi Abootorabi, Alireza Ghahramani Kure, Mohammadali Mohammadkhani, Sina Elahimanesh, Mohammad Ali Ali Panah""
+categories: ""cs.CL, cs.AI, cs.IR, cs.LG""
+source: ""http://arxiv.org/abs/2512.20950v1""
+pdf: ""https://arxiv.org/pdf/2512.20950v1""
+---",## Abstract,filtered_out
+0.9938939480647798,datasets\arxiv_md\paper_00046.md,"---
+title: ""Neural Probe-Based Hallucination Detection for Large Language Models""
+authors: ""Shize Liang, Hongzhi Wang""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20949v1""
+pdf: ""https://arxiv.org/pdf/2512.20949v1""
+---",## Abstract,filtered_out
+0.994112857852133,datasets\arxiv_md\paper_00047.md,"---
+title: ""A Multi-fidelity Double-Delta Wing Dataset and Empirical Scaling Laws for GNN-based Aerodynamic Field Surrogate""
+authors: ""Yiren Shen, Juan J. Alonso""
+categories: ""cs.LG, cs.AI, physics.flu-dyn""
+source: ""http://arxiv.org/abs/2512.20941v1""
+pdf: ""https://arxiv.org/pdf/2512.20941v1""
+---",## Abstract,filtered_out
+0.9965926841765531,datasets\arxiv_md\paper_00048.md,"---
+title: ""Transductive Visual Programming: Evolving Tool Libraries from Experience for Spatial Reasoning""
+authors: ""Shengguang Wu, Xiaohan Wang, Yuhui Zhang, Hao Zhu, Serena Yeung-Levy""
+categories: ""cs.CV, cs.AI, cs.CL, cs.MA""
+source: ""http://arxiv.org/abs/2512.20934v1""
+pdf: ""https://arxiv.org/pdf/2512.20934v1""
+---",## Abstract,filtered_out
+0.9943738890015078,datasets\arxiv_md\paper_00049.md,"---
+title: ""Guardrailed Elasticity Pricing: A Churn-Aware Forecasting Playbook for Subscription Strategy""
+authors: ""Deepit Sapru""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20932v1""
+pdf: ""https://arxiv.org/pdf/2512.20932v1""
+---",## Abstract,filtered_out
+0.9966362293749782,datasets\arxiv_md\paper_00050.md,"---
+title: ""RevFFN: Memory-Efficient Full-Parameter Fine-Tuning of Mixture-of-Experts LLMs with Reversible Blocks""
+authors: ""Ningyuan Liu, Jing Yang, Kaitong Cai, Keze Wang""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20920v1""
+pdf: ""https://arxiv.org/pdf/2512.20920v1""
+---",## Abstract,filtered_out
+0.9930356946002511,datasets\arxiv_md\paper_00051.md,"---
+title: ""DiEC: Diffusion Embedded Clustering""
+authors: ""Haidong Hu""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20905v1""
+pdf: ""https://arxiv.org/pdf/2512.20905v1""
+---",## Abstract,filtered_out
+0.9961928773068629,datasets\arxiv_md\paper_00052.md,"---
+title: ""Embodied AI-Enhanced IoMT Edge Computing: UAV Trajectory Optimization and Task Offloading with Mobility Prediction""
+authors: ""Siqi Mu, Shuo Wen, Yang Lu, Ruihong Jiang, Bo Ai""
+categories: ""cs.NI, cs.AI""
+source: ""http://arxiv.org/abs/2512.20902v1""
+pdf: ""https://arxiv.org/pdf/2512.20902v1""
+---",## Abstract,filtered_out
+0.9984137215616385,datasets\arxiv_md\paper_00053.md,"---
+title: ""DGSAN: Dual-Graph Spatiotemporal Attention Network for Pulmonary Nodule Malignancy Prediction""
+authors: ""Xiao Yu, Zhaojie Fang, Guanyu Zhou, Yin Shen, Huoling Luo, Ye Li, Ahmed Elazab, Xiang Wan, Ruiquan Ge, Changmiao Wang""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20898v1""
+pdf: ""https://arxiv.org/pdf/2512.20898v1""
+---",## Abstract,filtered_out
+0.9949268910267336,datasets\arxiv_md\paper_00054.md,"---
+title: ""The Silent Scholar Problem: A Probabilistic Framework for Breaking Epistemic Asymmetry in LLM Agents""
+authors: ""Zan-Kai Chong, Hiroyuki Ohsaki, Bryan Ng""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20884v1""
+pdf: ""https://arxiv.org/pdf/2512.20884v1""
+---",## Abstract,filtered_out
+0.997575715716587,datasets\arxiv_md\paper_00055.md,"---
+title: ""Lightweight framework for underground pipeline recognition and spatial localization based on multi-view 2D GPR images""
+authors: ""Haotian Lv, Chao Li, Jiangbo Dai, Yuhui Zhang, Zepeng Fan, Yiqiu Tan, Dawei Wang, Binglei Xie""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20866v1""
+pdf: ""https://arxiv.org/pdf/2512.20866v1""
+---",## Abstract,filtered_out
+0.9974217522302237,datasets\arxiv_md\paper_00056.md,"---
+title: ""Memory-Efficient Acceleration of Block Low-Rank Foundation Models on Resource Constrained GPUs""
+authors: ""Pierre Abillama, Changwoo Lee, Juechu Dong, David Blaauw, Dennis Sylvester, Hun-Seok Kim""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20861v1""
+pdf: ""https://arxiv.org/pdf/2512.20861v1""
+---",## Abstract,filtered_out
+0.9962229062200298,datasets\arxiv_md\paper_00059.md,"---
+title: ""MAR:Multi-Agent Reflexion Improves Reasoning Abilities in LLMs""
+authors: ""Onat Ozer, Grace Wu, Yuchen Wang, Daniel Dosti, Honghao Zhang, Vivi De La Rue""
+categories: ""cs.AI, cs.MA""
+source: ""http://arxiv.org/abs/2512.20845v1""
+pdf: ""https://arxiv.org/pdf/2512.20845v1""
+---",## Abstract,filtered_out
+0.9963462913817803,datasets\arxiv_md\paper_00060.md,"---
+title: ""Context-Sensitive Abstractions for Reinforcement Learning with Parameterized Actions""
+authors: ""Rashmeet Kaur Nayyar, Naman Shah, Siddharth Srivastava""
+categories: ""cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20831v1""
+pdf: ""https://arxiv.org/pdf/2512.20831v1""
+---",## Abstract,filtered_out
+0.9983309562952856,datasets\arxiv_md\paper_00061.md,"---
+title: ""NotSoTiny: A Large, Living Benchmark for RTL Code Generation""
+authors: ""Razine Moundir Ghorab, Emanuele Parisi, Cristian Gutierrez, Miquel Alberti-Binimelis, Miquel Moreto, Dario Garcia-Gasulla, Gokcen Kestor""
+categories: ""cs.AR, cs.AI""
+source: ""http://arxiv.org/abs/2512.20823v1""
+pdf: ""https://arxiv.org/pdf/2512.20823v1""
+---",## Abstract,filtered_out
+0.9945631285343359,datasets\arxiv_md\paper_00062.md,"---
+title: ""MediEval: A Unified Medical Benchmark for Patient-Contextual and Knowledge-Grounded Reasoning in LLMs""
+authors: ""Zhan Qu, Michael Färber""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20822v1""
+pdf: ""https://arxiv.org/pdf/2512.20822v1""
+---",## Abstract,filtered_out
+0.9972965024323402,datasets\arxiv_md\paper_00063.md,"---
+title: ""Safety Alignment of LMs via Non-cooperative Games""
+authors: ""Anselm Paulus, Ilia Kulikov, Brandon Amos, Rémi Munos, Ivan Evtimov, Kamalika Chaudhuri, Arman Zharmagambetov""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20806v1""
+pdf: ""https://arxiv.org/pdf/2512.20806v1""
+---",## Abstract,filtered_out
+0.9950154902690496,datasets\arxiv_md\paper_00064.md,"---
+title: ""A Benchmark for Evaluating Outcome-Driven Constraint Violations in Autonomous AI Agents""
+authors: ""Miles Q. Li, Benjamin C. M. Fung, Martin Weiss, Pulei Xiong, Khalil Al-Hussaeni, Claude Fachkha""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20798v1""
+pdf: ""https://arxiv.org/pdf/2512.20798v1""
+---",## Abstract,filtered_out
+0.9940043590310775,datasets\arxiv_md\paper_00065.md,"---
+title: ""X-GridAgent: An LLM-Powered Agentic AI System for Assisting Power Grid Analysis""
+authors: ""Yihan, Wen, Xin Chen""
+categories: ""eess.SY, cs.AI""
+source: ""http://arxiv.org/abs/2512.20789v1""
+pdf: ""https://arxiv.org/pdf/2512.20789v1""
+---",## Abstract,filtered_out
+0.995966044784482,datasets\arxiv_md\paper_00066.md,"---
+title: ""NULLBUS: Multimodal Mixed-Supervision for Breast Ultrasound Segmentation via Nullable Global-Local Prompts""
+authors: ""Raja Mallina, Bryar Shareef""
+categories: ""cs.CV, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20783v1""
+pdf: ""https://arxiv.org/pdf/2512.20783v1""
+---",## Abstract,filtered_out
+0.9958985929830974,datasets\arxiv_md\paper_00067.md,"---
+title: ""Towards Optimal Performance and Action Consistency Guarantees in Dec-POMDPs with Inconsistent Beliefs and Limited Communication""
+authors: ""Moshe Rafaeli Shimron, Vadim Indelman""
+categories: ""cs.MA, cs.AI, cs.RO""
+source: ""http://arxiv.org/abs/2512.20778v1""
+pdf: ""https://arxiv.org/pdf/2512.20778v1""
+---",## Abstract,filtered_out
+0.9964864345699402,datasets\arxiv_md\paper_00068.md,"---
+title: ""TS-Arena Technical Report -- A Pre-registered Live Forecasting Platform""
+authors: ""Marcel Meyer, Sascha Kaltenpoth, Kevin Zalipski, Henrik Albers, Oliver Müller""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20761v1""
+pdf: ""https://arxiv.org/pdf/2512.20761v1""
+---",## Abstract,filtered_out
+0.9950752593994093,datasets\arxiv_md\paper_00069.md,"---
+title: ""Generalization of RLVR Using Causal Reasoning as a Testbed""
+authors: ""Brian Lu, Hongyu Zhao, Shuo Sun, Hao Peng, Rui Ding, Hongyuan Mei""
+categories: ""cs.LG, cs.AI, cs.CL""
+source: ""http://arxiv.org/abs/2512.20760v1""
+pdf: ""https://arxiv.org/pdf/2512.20760v1""
+---",## Abstract,filtered_out
+0.9975217095610452,datasets\arxiv_md\paper_00070.md,"---
+title: ""Bridging Efficiency and Safety: Formal Verification of Neural Networks with Early Exits""
+authors: ""Yizhak Yisrael Elboher, Avraham Raviv, Amihay Elboher, Zhouxing Shi, Omri Azencot, Hillel Kugler, Guy Katz""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20755v1""
+pdf: ""https://arxiv.org/pdf/2512.20755v1""
+---",## Abstract,filtered_out
+0.9948545631650478,datasets\arxiv_md\paper_00071.md,"---
+title: ""Stabilizing Multimodal Autoencoders: A Theoretical and Empirical Analysis of Fusion Strategies""
+authors: ""Diyar Altinses, Andreas Schwung""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20749v1""
+pdf: ""https://arxiv.org/pdf/2512.20749v1""
+---",## Abstract,filtered_out
+0.9949010774726784,datasets\arxiv_md\paper_00072.md,"---
+title: ""A Physics Informed Neural Network For Deriving MHD State Vectors From Global Active Regions Observations""
+authors: ""Subhamoy Chatterjee, Mausumi Dikpati""
+categories: ""astro-ph.SR, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20747v1""
+pdf: ""https://arxiv.org/pdf/2512.20747v1""
+---",## Abstract,filtered_out
+0.9981227782751976,datasets\arxiv_md\paper_00073.md,"---
+title: ""AgentMath: Empowering Mathematical Reasoning for Large Language Models via Tool-Augmented Agent""
+authors: ""Haipeng Luo, Huawen Feng, Qingfeng Sun, Can Xu, Kai Zheng, Yufei Wang, Tao Yang, Han Hu, Yansong Tang, Di Wang""
+categories: ""cs.AI, cs.CL, cs.LG""
+source: ""http://arxiv.org/abs/2512.20745v1""
+pdf: ""https://arxiv.org/pdf/2512.20745v1""
+---",## Abstract,filtered_out
+0.997196410203433,datasets\arxiv_md\paper_00074.md,"---
+title: ""AI-Driven Green Cognitive Radio Networks for Sustainable 6G Communication""
+authors: ""Anshul Sharma, Shujaatali Badami, Biky Chouhan, Pushpanjali Pandey, Brijeena Rana, Navneet Kaur""
+categories: ""cs.NI, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20739v1""
+pdf: ""https://arxiv.org/pdf/2512.20739v1""
+---",## Abstract,filtered_out
+0.996480002962296,datasets\arxiv_md\paper_00075.md,"---
+title: ""FEM-Bench: A Structured Scientific Reasoning Benchmark for Evaluating Code-Generating LLMs""
+authors: ""Saeed Mohammadzadeh, Erfan Hamdi, Joel Shor, Emma Lejeune""
+categories: ""cs.LG, cs.AI, cs.SE""
+source: ""http://arxiv.org/abs/2512.20732v1""
+pdf: ""https://arxiv.org/pdf/2512.20732v1""
+---",## Abstract,filtered_out
+0.9965658420181597,datasets\arxiv_md\paper_00076.md,"---
+title: ""SA-DiffuSeq: Addressing Computational and Scalability Challenges in Long-Document Generation with Sparse Attention""
+authors: ""Alexandros Christoforos, Chadbourne Davis""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20724v1""
+pdf: ""https://arxiv.org/pdf/2512.20724v1""
+---",## Abstract,filtered_out
+0.9927784372362306,datasets\arxiv_md\paper_00077.md,"---
+title: ""From artificial to organic: Rethinking the roots of intelligence for digital health""
+authors: ""Prajwal Ghimire, Keyoumars Ashkan""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20723v1""
+pdf: ""https://arxiv.org/pdf/2512.20723v1""
+---",## Abstract,filtered_out
+0.9949458212216249,datasets\arxiv_md\paper_00078.md,"---
+title: ""From Pilots to Practices: A Scoping Review of GenAI-Enabled Personalization in Computer Science Education""
+authors: ""Iman Reihanian, Yunfei Hou, Qingquan Sun""
+categories: ""cs.AI, cs.CY, cs.HC""
+source: ""http://arxiv.org/abs/2512.20714v1""
+pdf: ""https://arxiv.org/pdf/2512.20714v1""
+---",## Abstract,filtered_out
+0.9967672270132629,datasets\arxiv_md\paper_00079.md,"---
+title: ""LongVideoAgent: Multi-Agent Reasoning with Long Videos""
+authors: ""Runtao Liu, Ziyi Liu, Jiaqi Tang, Yue Ma, Renjie Pi, Jipeng Zhang, Qifeng Chen""
+categories: ""cs.AI, cs.CV, cs.LG, cs.MA""
+source: ""http://arxiv.org/abs/2512.20618v1""
+pdf: ""https://arxiv.org/pdf/2512.20618v1""
+---",## Abstract,filtered_out
+0.9993894800942207,datasets\arxiv_md\paper_00080.md,"---
+title: ""Emergent temporal abstractions in autoregressive models enable hierarchical reinforcement learning""
+authors: ""Seijin Kobayashi, Yanick Schimpf, Maximilian Schlegel, Angelika Steger, Maciej Wolczyk, Johannes von Oswald, Nino Scherrer, Kaitlin Maile, Guillaume Lajoie, Blake A. Richards, Rif A. Saurous, James Manyika, Blaise Agüera y Arcas, Alexander Meulemans, João Sacramento""
+categories",## Abstract,filtered_out
+0.9921259420568419,datasets\arxiv_md\paper_00081.md,"---
+title: ""Cube Bench: A Benchmark for Spatial Visual Reasoning in MLLMs""
+authors: ""Dhruv Anand, Ehsan Shareghi""
+categories: ""cs.CL, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.20595v1""
+pdf: ""https://arxiv.org/pdf/2512.20595v1""
+---",## Abstract,filtered_out
+0.9961068697779076,datasets\arxiv_md\paper_00082.md,"---
+title: ""Leveraging High-Fidelity Digital Models and Reinforcement Learning for Mission Engineering: A Case Study of Aerial Firefighting Under Perfect Information""
+authors: ""İbrahim Oğuz Çetinkaya, Sajad Khodadadian, Taylan G. Topçu""
+categories: ""cs.CY, cs.AI, eess.SY, math.OC""
+source: ""http://arxiv.org/abs/2512.20589v1""
+pdf: ""https://arxiv.org/pdf/2512.20589v1""
+---",## Abstract,filtered_out
+0.9992674487053995,datasets\arxiv_md\paper_00083.md,"---
+title: ""Automated stereotactic radiosurgery planning using a human-in-the-loop reasoning large language model agent""
+authors: ""Humza Nusrat, Luke Francisco, Bing Luo, Hassan Bagher-Ebadian, Joshua Kim, Karen Chin-Snyder, Salim Siddiqui, Mira Shah, Eric Mellon, Mohammad Ghassemi, Anthony Doemer, Benjamin Movsas, Kundan Thind""
+categories: ""cs.AI, cs.CL, cs.HC""
+source: ""http://arxiv.org/abs/2512.",## Abstract,filtered_out
+0.9964420298375515,datasets\arxiv_md\paper_00084.md,"---
+title: ""Performative Policy Gradient: Optimality in Performative Reinforcement Learning""
+authors: ""Debabrota Basu, Udvas Das, Brahim Driss, Uddalak Mukherjee""
+categories: ""cs.LG, cs.AI, math.OC""
+source: ""http://arxiv.org/abs/2512.20576v1""
+pdf: ""https://arxiv.org/pdf/2512.20576v1""
+---",## Abstract,filtered_out
+0.9945663029349325,datasets\arxiv_md\paper_00085.md,"---
+title: ""Fail Fast, Win Big: Rethinking the Drafting Strategy in Speculative Decoding via Diffusion LLMs""
+authors: ""Rui Pan, Zhuofu Chen, Ravi Netravali""
+categories: ""cs.LG, cs.AI, cs.DC""
+source: ""http://arxiv.org/abs/2512.20573v1""
+pdf: ""https://arxiv.org/pdf/2512.20573v1""
+---",## Abstract,filtered_out
+0.9967620812405297,datasets\arxiv_md\paper_00086.md,"---
+title: ""Distilling to Hybrid Attention Models via KL-Guided Layer Selection""
+authors: ""Yanhong Li, Songlin Yang, Shawn Tan, Mayank Mishra, Rameswar Panda, Jiawei Zhou, Yoon Kim""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20569v1""
+pdf: ""https://arxiv.org/pdf/2512.20569v1""
+---",## Abstract,filtered_out
+0.9976211109918837,datasets\arxiv_md\paper_00087.md,"---
+title: ""LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving""
+authors: ""Long Nguyen, Micha Fauth, Bernhard Jaeger, Daniel Dauner, Maximilian Igl, Andreas Geiger, Kashyap Chitta""
+categories: ""cs.CV, cs.AI, cs.LG, cs.RO""
+source: ""http://arxiv.org/abs/2512.20563v1""
+pdf: ""https://arxiv.org/pdf/2512.20563v1""
+---",## Abstract,filtered_out
+0.9966263998585513,datasets\arxiv_md\paper_00088.md,"---
+title: ""Advancing Multimodal Teacher Sentiment Analysis:The Large-Scale T-MED Dataset & The Effective AAM-TSA Model""
+authors: ""Zhiyi Duan, Xiangren Wang, Hongyu Yuan, Qianli Xing""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20548v1""
+pdf: ""https://arxiv.org/pdf/2512.20548v1""
+---",## Abstract,filtered_out
+0.9975607798122152,datasets\arxiv_md\paper_00089.md,"---
+title: ""Benchmarking LLMs for Predictive Applications in the Intensive Care Units""
+authors: ""Chehak Malhotra, Mehak Gopal, Akshaya Devadiga, Pradeep Singh, Ridam Pal, Ritwik Kashyap, Tavpritesh Sethi""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20520v1""
+pdf: ""https://arxiv.org/pdf/2512.20520v1""
+---",## Abstract,filtered_out
+0.9986143020240911,datasets\arxiv_md\paper_00090.md,"---
+title: ""SweRank+: Multilingual, Multi-Turn Code Ranking for Software Issue Localization""
+authors: ""Revanth Gangi Reddy, Ye Liu, Wenting Zhao, JaeHyeok Doo, Tarun Suresh, Daniel Lee, Caiming Xiong, Yingbo Zhou, Semih Yavuz, Shafiq Joty""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.20482v1""
+pdf: ""https://arxiv.org/pdf/2512.20482v1""
+---",## Abstract,filtered_out
+0.9999996744883417,datasets\arxiv_md\paper_00091.md,"---
+title: ""Bohrium + SciMaster: Building the Infrastructure and Ecosystem for Agentic Science at Scale""
+authors: ""Linfeng Zhang, Siheng Chen, Yuzhu Cai, Jingyi Chai, Junhan Chang, Kun Chen, Zhi X. Chen, Zhaohan Ding, Yuwen Du, Yuanpeng Gao, Yuan Gao, Jing Gao, Zhifeng Gao, Qiangqiang Gu, Yanhui Hong, Yuan Huang, Xi Fang, Xiaohong Ji, Guolin Ke, Zixing Lei, Xinyu Li, Yongge Li, Ruoxue Liao, Hang L",## Abstract,filtered_out
+0.9978104926522072,datasets\arxiv_md\paper_00092.md,"---
+title: ""Dual-Encoder Transformer-Based Multimodal Learning for Ischemic Stroke Lesion Segmentation Using Diffusion MRI""
+authors: ""Muhammad Usman, Azka Rehman, Muhammad Mutti Ur Rehman, Abd Ur Rehman, Muhammad Umar Farooq""
+categories: ""eess.IV, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.20436v1""
+pdf: ""https://arxiv.org/pdf/2512.20436v1""
+---",## Abstract,filtered_out
+0.9950612108396016,datasets\arxiv_md\paper_00093.md,"---
+title: ""Evasion-Resilient Detection of DNS-over-HTTPS Data Exfiltration: A Practical Evaluation and Toolkit""
+authors: ""Adam Elaoumari""
+categories: ""cs.CR, cs.AI, cs.NI""
+source: ""http://arxiv.org/abs/2512.20423v1""
+pdf: ""https://arxiv.org/pdf/2512.20423v1""
+---",## Abstract,filtered_out
+0.9959999261337324,datasets\arxiv_md\paper_00094.md,"---
+title: ""Simplifying Multi-Task Architectures Through Task-Specific Normalization""
+authors: ""Mihai Suteu, Ovidiu Serban""
+categories: ""cs.LG, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.20420v1""
+pdf: ""https://arxiv.org/pdf/2512.20420v1""
+---",## Abstract,filtered_out
+0.9956163463508874,datasets\arxiv_md\paper_00095.md,"---
+title: ""DETACH : Decomposed Spatio-Temporal Alignment for Exocentric Video and Ambient Sensors with Staged Learning""
+authors: ""Junho Yoon, Jaemo Jung, Hyunju Kim, Dongman Lee""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20409v1""
+pdf: ""https://arxiv.org/pdf/2512.20409v1""
+---",## Abstract,filtered_out
+0.9964883286491228,datasets\arxiv_md\paper_00096.md,"---
+title: ""AUDRON: A Deep Learning Framework with Fused Acoustic Signatures for Drone Type Recognition""
+authors: ""Rajdeep Chatterjee, Sudip Chakrabarty, Trishaani Acharjee, Deepanjali Mishra""
+categories: ""cs.SD, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20407v1""
+pdf: ""https://arxiv.org/pdf/2512.20407v1""
+---",## Abstract,filtered_out
+0.9961324045595319,datasets\arxiv_md\paper_00097.md,"---
+title: ""Generative Digital Twins: Vision-Language Simulation Models for Executable Industrial Systems""
+authors: ""YuChe Hsu, AnJui Wang, TsaiChing Ni, YuanFu Yang""
+categories: ""cs.AI, cs.CL, cs.CV""
+source: ""http://arxiv.org/abs/2512.20387v1""
+pdf: ""https://arxiv.org/pdf/2512.20387v1""
+---",## Abstract,filtered_out
+0.9966482016421844,datasets\arxiv_md\paper_00098.md,"---
+title: ""Identifying Appropriately-Sized Services with Deep Reinforcement Learning""
+authors: ""Syeda Tasnim Fabiha, Saad Shafiq, Wesley Klewerton Guez Assunção, Nenad Medvidović""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.20381v1""
+pdf: ""https://arxiv.org/pdf/2512.20381v1""
+---",## Abstract,filtered_out
+0.998144935536797,datasets\arxiv_md\paper_00099.md,"---
+title: ""Clust-PSI-PFL: A Population Stability Index Approach for Clustered Non-IID Personalized Federated Learning""
+authors: ""Daniel M. Jimenez-Gutierrez, Mehrdad Hassanzadeh, Aris Anagnostopoulos, Ioannis Chatzigiannakis, Andrea Vitaletti""
+categories: ""cs.LG, cs.AI, cs.DC, stat.AP, stat.ML""
+source: ""http://arxiv.org/abs/2512.20363v1""
+pdf: ""https://arxiv.org/pdf/2512.20363v1""
+---",## Abstract,filtered_out
+0.9987314340234101,datasets\arxiv_md\paper_00100.md,"---
+title: ""Multi-LLM Thematic Analysis with Dual Reliability Metrics: Combining Cohen's Kappa and Semantic Similarity for Qualitative Research Validation""
+authors: ""Nilesh Jain, Seyi Adeyinka, Leor Roseman, Aza Allsop""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20352v1""
+pdf: ""https://arxiv.org/pdf/2512.20352v1""
+---",## Abstract,filtered_out
+0.9999203425771976,datasets\arxiv_md\paper_00101.md,"---
+title: ""A DeepSeek-Powered AI System for Automated Chest Radiograph Interpretation in Clinical Practice""
+authors: ""Yaowei Bai, Ruiheng Zhang, Yu Lei, Xuhua Duan, Jingfeng Yao, Shuguang Ju, Chaoyang Wang, Wei Yao, Yiwan Guo, Guilin Zhang, Chao Wan, Qian Yuan, Lei Chen, Wenjuan Tang, Biqiang Zhu, Xinggang Wang, Tao Sun, Wei Zhou, Dacheng Tao, Yongchao Xu, Chuansheng Zheng, Huangxuan Zhao, Bo Du""",## Abstract,filtered_out
+0.9944882848523272,datasets\arxiv_md\paper_00102.md,"---
+title: ""SynCraft: Guiding Large Language Models to Predict Edit Sequences for Molecular Synthesizability Optimization""
+authors: ""Junren Li, Luhua Lai""
+categories: ""cs.AI, q-bio.QM""
+source: ""http://arxiv.org/abs/2512.20333v1""
+pdf: ""https://arxiv.org/pdf/2512.20333v1""
+---",## Abstract,filtered_out
+0.9974275477099521,datasets\arxiv_md\paper_00103.md,"---
+title: ""Toward Explaining Large Language Models in Software Engineering Tasks""
+authors: ""Antonio Vitale, Khai-Nguyen Nguyen, Denys Poshyvanyk, Rocco Oliveto, Simone Scalabrino, Antonio Mastropaolo""
+categories: ""cs.SE, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20328v1""
+pdf: ""https://arxiv.org/pdf/2512.20328v1""
+---",## Abstract,filtered_out
+0.9964171438793661,datasets\arxiv_md\paper_00104.md,"---
+title: ""Deep Learning Classification of EEG Responses to Multi-Dimensional Transcranial Electrical Stimulation""
+authors: ""Alexis Pomares Pastor, Ines Ribeiro Violante, Gregory Scott""
+categories: ""q-bio.NC, cs.AI""
+source: ""http://arxiv.org/abs/2512.20319v1""
+pdf: ""https://arxiv.org/pdf/2512.20319v1""
+---",## Abstract,filtered_out
+0.999467748279865,datasets\arxiv_md\paper_00105.md,"---
+title: ""TableGPT-R1: Advancing Tabular Reasoning Through Reinforcement Learning""
+authors: ""Saisai Yang, Qingyi Huang, Jing Yuan, Liangyu Zha, Kai Tang, Yuhang Yang, Ning Wang, Yucheng Wei, Liyao Li, Wentao Ye, Hao Chen, Tao Zhang, Junlin Zhou, Haobo Wang, Gang Chen, Junbo Zhao""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20312v1""
+pdf: ""https://arxiv.org/pdf/2512.20312v1""
+---",## Abstract,filtered_out
+0.9960481895964387,datasets\arxiv_md\paper_00106.md,"---
+title: ""KnowVal: A Knowledge-Augmented and Value-Guided Autonomous Driving System""
+authors: ""Zhongyu Xia, Wenhao Chen, Yongtao Wang, Ming-Hsuan Yang""
+categories: ""cs.RO, cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.20299v1""
+pdf: ""https://arxiv.org/pdf/2512.20299v1""
+---",## Abstract,filtered_out
+0.9967484205136118,datasets\arxiv_md\paper_00107.md,"---
+title: ""Patterns vs. Patients: Evaluating LLMs against Mental Health Professionals on Personality Disorder Diagnosis through First-Person Narratives""
+authors: ""Karolina Drożdż, Kacper Dudzic, Anna Sterna, Marcin Moskalewicz""
+categories: ""cs.CL, cs.AI, cs.CY, cs.HC""
+source: ""http://arxiv.org/abs/2512.20298v1""
+pdf: ""https://arxiv.org/pdf/2512.20298v1""
+---",## Abstract,filtered_out
+0.9968962913727071,datasets\arxiv_md\paper_00108.md,"---
+title: ""TAVID: Text-Driven Audio-Visual Interactive Dialogue Generation""
+authors: ""Ji-Hoon Kim, Junseok Ahn, Doyeop Kwak, Joon Son Chung, Shinji Watanabe""
+categories: ""cs.CV, cs.AI, eess.AS, eess.IV""
+source: ""http://arxiv.org/abs/2512.20296v1""
+pdf: ""https://arxiv.org/pdf/2512.20296v1""
+---",## Abstract,filtered_out
+0.9957405604228151,datasets\arxiv_md\paper_00109.md,"---
+title: ""SlideTailor: Personalized Presentation Slide Generation for Scientific Papers""
+authors: ""Wenzheng Zeng, Mingyu Ouyang, Langyuan Cui, Hwee Tou Ng""
+categories: ""cs.CL, cs.AI, cs.MM""
+source: ""http://arxiv.org/abs/2512.20292v1""
+pdf: ""https://arxiv.org/pdf/2512.20292v1""
+---",## Abstract,filtered_out
+0.9956475431960207,datasets\arxiv_md\paper_00110.md,"---
+title: ""UbiQVision: Quantifying Uncertainty in XAI for Image Recognition""
+authors: ""Akshat Dubey, Aleksandar Anžel, Bahar İlgen, Georges Hattab""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20288v1""
+pdf: ""https://arxiv.org/pdf/2512.20288v1""
+---",## Abstract,filtered_out
+0.9963155297944037,datasets\arxiv_md\paper_00111.md,"---
+title: ""Synthesizing Procedural Memory: Challenges and Architectures in Automated Workflow Generation""
+authors: ""Nishant Gaurav, Adit Akarsh, Ankit Ranjan, Manoj Bajaj""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20278v1""
+pdf: ""https://arxiv.org/pdf/2512.20278v1""
+---",## Abstract,filtered_out
+0.9975776893694489,datasets\arxiv_md\paper_00112.md,"---
+title: ""ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge""
+authors: ""Yuntao Dai, Hang Gu, Teng Wang, Qianyu Cheng, Yifei Zheng, Zhiyong Qiu, Lei Gong, Wenqi Lou, Xuehai Zhou""
+categories: ""cs.AI, cs.RO""
+source: ""http://arxiv.org/abs/2512.20276v1""
+pdf: ""https://arxiv.org/pdf/2512.20276v1""
+---",## Abstract,filtered_out
+0.9950179125348394,datasets\arxiv_md\paper_00113.md,"---
+title: ""Graph-Symbolic Policy Enforcement and Control (G-SPEC): A Neuro-Symbolic Framework for Safe Agentic AI in 5G Autonomous Networks""
+authors: ""Divya Vijay, Vignesh Ethiraj""
+categories: ""cs.AI, cs.NI""
+source: ""http://arxiv.org/abs/2512.20275v1""
+pdf: ""https://arxiv.org/pdf/2512.20275v1""
+---",## Abstract,filtered_out
+0.9988197372981383,datasets\arxiv_md\paper_00114.md,"---
+title: ""${D}^{3}${ETOR}: ${D}$ebate-Enhanced Pseudo Labeling and Frequency-Aware Progressive ${D}$ebiasing for Weakly-Supervised Camouflaged Object ${D}$etection with Scribble Annotations""
+authors: ""Jiawei Ge, Jiuxin Cao, Xinyi Li, Xuelin Zhu, Chang Liu, Bo Liu, Chen Feng, Ioannis Patras""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20260v1""
+pdf: ""https://arxiv.org/pdf/2512.20",## Abstract,filtered_out
+0.9954688032865808,datasets\arxiv_md\paper_00115.md,"---
+title: ""Memory as Resonance: A Biomimetic Architecture for Infinite Context Memory on Ergodic Phonetic Manifolds""
+authors: ""Tarik Houichime, Abdelghani Souhar, Younes El Amrani""
+categories: ""cs.NE, cs.AI, cs.IR, cs.SC, cs.SE""
+source: ""http://arxiv.org/abs/2512.20245v1""
+pdf: ""https://arxiv.org/pdf/2512.20245v1""
+---",## Abstract,filtered_out
+0.9940389512492381,datasets\arxiv_md\paper_00116.md,"---
+title: ""MemR$^3$: Memory Retrieval via Reflective Reasoning for LLM Agents""
+authors: ""Xingbo Du, Loka Li, Duzhen Zhang, Le Song""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20237v1""
+pdf: ""https://arxiv.org/pdf/2512.20237v1""
+---",## Abstract,filtered_out
+0.9999576199601004,datasets\arxiv_md\paper_00117.md,"---
+title: ""TongSIM: A General Platform for Simulating Intelligent Machines""
+authors: ""Zhe Sun, Kunlun Wu, Chuanjian Fu, Zeming Song, Langyong Shi, Zihe Xue, Bohan Jing, Ying Yang, Xiaomeng Gao, Aijia Li, Tianyu Guo, Huiying Li, Xueyuan Yang, Rongkai Liu, Xinyi He, Yuxi Wang, Yue Li, Mingyuan Liu, Yujie Lu, Hongzhao Xie, Shiyun Zhao, Bo Dai, Wei Wang, Tao Yuan, Song-Chun Zhu, Yujia Peng, Zhenliang",## Abstract,filtered_out
+0.9963951414095296,datasets\arxiv_md\paper_00118.md,"---
+title: ""Corpus of Cross-lingual Dialogues with Minutes and Detection of Misunderstandings""
+authors: ""Marko Čechovič, Natália Komorníková, Dominik Macháček, Ondřej Bojar""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20204v1""
+pdf: ""https://arxiv.org/pdf/2512.20204v1""
+---",## Abstract,filtered_out
+0.9983850055072657,datasets\arxiv_md\paper_00119.md,"---
+title: ""Asynchronous Fast-Slow Vision-Language-Action Policies for Whole-Body Robotic Manipulation""
+authors: ""Teqiang Zou, Hongliang Zeng, Yuxuan Nong, Yifan Li, Kehui Liu, Haotian Yang, Xinyang Ling, Xin Li, Lianyang Ma""
+categories: ""cs.RO, cs.AI""
+source: ""http://arxiv.org/abs/2512.20188v1""
+pdf: ""https://arxiv.org/pdf/2512.20188v1""
+---",## Abstract,filtered_out
+0.998622779492857,datasets\arxiv_md\paper_00120.md,"---
+title: ""FaithLens: Detecting and Explaining Faithfulness Hallucination""
+authors: ""Shuzheng Si, Qingyi Wang, Haozhe Zhao, Yuzhuo Bai, Guanqiao Chen, Kangyang Luo, Gang Chen, Fanchao Qi, Minjia Zhang, Baobao Chang, Maosong Sun""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20182v1""
+pdf: ""https://arxiv.org/pdf/2512.20182v1""
+---",## Abstract,filtered_out
+0.9948867134902677,datasets\arxiv_md\paper_00121.md,"---
+title: ""Offline Safe Policy Optimization From Heterogeneous Feedback""
+authors: ""Ze Gong, Pradeep Varakantham, Akshat Kumar""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20173v1""
+pdf: ""https://arxiv.org/pdf/2512.20173v1""
+---",## Abstract,filtered_out
+0.9968611290977646,datasets\arxiv_md\paper_00122.md,"---
+title: ""Odysseus: Jailbreaking Commercial Multimodal LLM-integrated Systems via Dual Steganography""
+authors: ""Songze Li, Jiameng Cheng, Yiming Li, Xiaojun Jia, Dacheng Tao""
+categories: ""cs.CR, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20168v1""
+pdf: ""https://arxiv.org/pdf/2512.20168v1""
+---",## Abstract,filtered_out
+0.9976755980609923,datasets\arxiv_md\paper_00123.md,"---
+title: ""AI Security Beyond Core Domains: Resume Screening as a Case Study of Adversarial Vulnerabilities in Specialized LLM Applications""
+authors: ""Honglin Mu, Jinghao Liu, Kaiyang Wan, Rui Xing, Xiuying Chen, Timothy Baldwin, Wanxiang Che""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20164v1""
+pdf: ""https://arxiv.org/pdf/2512.20164v1""
+---",## Abstract,filtered_out
+0.9933033684352971,datasets\arxiv_md\paper_00124.md,"---
+title: ""Concept Generalization in Humans and Large Language Models: Insights from the Number Game""
+authors: ""Arghavan Bazigaran, Hansem Sohn""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20162v1""
+pdf: ""https://arxiv.org/pdf/2512.20162v1""
+---",## Abstract,filtered_out
+0.9947481974610062,datasets\arxiv_md\paper_00125.md,"---
+title: ""A Bidirectional Gated Recurrent Unit Model for PUE Prediction in Data Centers""
+authors: ""Dhivya Dharshini Kannan, Anupam Trivedi, Dipti Srinivasan""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20161v1""
+pdf: ""https://arxiv.org/pdf/2512.20161v1""
+---",## Abstract,filtered_out
+0.9973267619704176,datasets\arxiv_md\paper_00126.md,"---
+title: ""AXIOM: Benchmarking LLM-as-a-Judge for Code via Rule-Based Perturbation and Multisource Quality Calibration""
+authors: ""Ruiqi Wang, Xinchen Wang, Cuiyun Gao, Chun Yong Chong, Xin Xia, Qing Liao""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.20159v1""
+pdf: ""https://arxiv.org/pdf/2512.20159v1""
+---",## Abstract,filtered_out
+0.9985673793222068,datasets\arxiv_md\paper_00127.md,"---
+title: ""Fun-Audio-Chat Technical Report""
+authors: ""Qian Chen, Luyao Cheng, Chong Deng, Xiangang Li, Jiaqing Liu, Chao-Hong Tan, Wen Wang, Junhao Xu, Jieping Ye, Qinglin Zhang, Qiquan Zhang, Jingren Zhou""
+categories: ""cs.CL, cs.AI, cs.SD, eess.AS""
+source: ""http://arxiv.org/abs/2512.20156v1""
+pdf: ""https://arxiv.org/pdf/2512.20156v1""
+---",## Abstract,filtered_out
+0.9985484098130184,datasets\arxiv_md\paper_00128.md,"---
+title: ""Retrieval-augmented Prompt Learning for Pre-trained Foundation Models""
+authors: ""Xiang Chen, Yixin Ou, Quan Feng, Lei Li, Piji Li, Haibo Ye, Sheng-Jun Huang, Shuofei Qiao, Shumin Deng, Huajun Chen, Ningyu Zhang""
+categories: ""cs.CL, cs.AI, cs.CV, cs.IR, cs.LG""
+source: ""http://arxiv.org/abs/2512.20145v1""
+pdf: ""https://arxiv.org/pdf/2512.20145v1""
+---",## Abstract,filtered_out
+0.995002695461122,datasets\arxiv_md\paper_00129.md,"---
+title: ""Enhancing Zero-Shot Time Series Forecasting in Off-the-Shelf LLMs via Noise Injection""
+authors: ""Xingyou Yin, Ceyao Zhang, Min Hu, Kai Chen""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20140v1""
+pdf: ""https://arxiv.org/pdf/2512.20140v1""
+---",## Abstract,filtered_out
+0.9986295532033161,datasets\arxiv_md\paper_00130.md,"---
+title: ""M$^3$KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation""
+authors: ""Hyeongcheol Park, Jiyoung Seo, Jaewon Mun, Hogun Park, Wonmin Byeon, Sung June Kim, Hyeonsoo Im, JeungSub Lee, Sangpil Kim""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.20136v2""
+pdf: ""https://arxiv.org/pdf/2512.20136v2""
+---",## Abstract,filtered_out
+0.9983901077599728,datasets\arxiv_md\paper_00131.md,"---
+title: ""MolAct: An Agentic RL Framework for Molecular Editing and Property Optimization""
+authors: ""Zhuo Yang, Yeyun Chen, Jiaqing Xie, Ben Gao, Shuaike Shen, Wanhao Liu, Liujia Yang, Beilun Wang, Tianfan Fu, Yuqiang Li""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20135v2""
+pdf: ""https://arxiv.org/pdf/2512.20135v2""
+---",## Abstract,filtered_out
+0.9958419067024173,datasets\arxiv_md\paper_00132.md,"---
+title: ""Evolutionary Neural Architecture Search with Dual Contrastive Learning""
+authors: ""Xian-Rong Zhang, Yue-Jiao Gong, Wei-Neng Chen, Jun Zhang""
+categories: ""cs.NE, cs.AI""
+source: ""http://arxiv.org/abs/2512.20112v1""
+pdf: ""https://arxiv.org/pdf/2512.20112v1""
+---",## Abstract,filtered_out
+0.9960809340818557,datasets\arxiv_md\paper_00133.md,"---
+title: ""ABBEL: LLM Agents Acting through Belief Bottlenecks Expressed in Language""
+authors: ""Aly Lidayan, Jakob Bjorner, Satvik Golechha, Kartik Goyal, Alane Suhr""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20111v1""
+pdf: ""https://arxiv.org/pdf/2512.20111v1""
+---",## Abstract,filtered_out
+0.9960724784707442,datasets\arxiv_md\paper_00134.md,"---
+title: ""Item Region-based Style Classification Network (IRSN): A Fashion Style Classifier Based on Domain Knowledge of Fashion Experts""
+authors: ""Jinyoung Choi, Youngchae Kwon, Injung Kim""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20088v1""
+pdf: ""https://arxiv.org/pdf/2512.20088v1""
+---",## Abstract,filtered_out
+0.996522850138623,datasets\arxiv_md\paper_00135.md,"---
+title: ""Spatio-Temporal Graphs Beyond Grids: Benchmark for Maritime Anomaly Detection""
+authors: ""Jeehong Kim, Youngseok Hwang, Minchan Kim, Sungho Bae, Hyunwoo Park""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20086v1""
+pdf: ""https://arxiv.org/pdf/2512.20086v1""
+---",## Abstract,filtered_out
+0.9976387917955926,datasets\arxiv_md\paper_00136.md,"---
+title: ""QE-Catalytic: A Graph-Language Multimodal Base Model for Relaxed-Energy Prediction in Catalytic Adsorption""
+authors: ""Yanjie Li, Jian Xu, Xueqing Chen, Lina Yu, Shiming Xiang, Weijun Li, Cheng-lin Liu""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20084v1""
+pdf: ""https://arxiv.org/pdf/2512.20084v1""
+---",## Abstract,filtered_out
+0.9964109622796327,datasets\arxiv_md\paper_00137.md,"---
+title: ""Adaptive Financial Sentiment Analysis for NIFTY 50 via Instruction-Tuned LLMs , RAG and Reinforcement Learning Approaches""
+authors: ""Chaithra, Kamesh Kadimisetty, Biju R Mohan""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20082v2""
+pdf: ""https://arxiv.org/pdf/2512.20082v2""
+---",## Abstract,filtered_out
+0.9981351082806508,datasets\arxiv_md\paper_00138.md,"---
+title: ""CBA: Communication-Bound-Aware Cross-Domain Resource Assignment for Pipeline-Parallel Distributed LLM Training in Dynamic Multi-DC Optical Networks""
+authors: ""Dianxuan Fu, Xiaomin Liu, Yihao Zhang, Shikui Shen, Weisheng Hu, Qunbi Zhuge""
+categories: ""cs.NI, cs.AI, physics.optics""
+source: ""http://arxiv.org/abs/2512.20080v1""
+pdf: ""https://arxiv.org/pdf/2512.20080v1""
+---",## Abstract,filtered_out
+0.9963589229541938,datasets\arxiv_md\paper_00139.md,"---
+title: ""Reason2Decide: Rationale-Driven Multi-Task Learning""
+authors: ""H M Quamran Hasan, Housam Khalifa Bashier, Jiayi Dai, Mi-Young Kim, Randy Goebel""
+categories: ""cs.AI, cs.CL""
+source: ""http://arxiv.org/abs/2512.20074v1""
+pdf: ""https://arxiv.org/pdf/2512.20074v1""
+---",## Abstract,filtered_out
+0.9949581260447029,datasets\arxiv_md\paper_00140.md,"---
+title: ""On the Effectiveness of Instruction-Tuning Local LLMs for Identifying Software Vulnerabilities""
+authors: ""Sangryu Park, Gihyuk Ko, Homook Cho""
+categories: ""cs.CR, cs.AI""
+source: ""http://arxiv.org/abs/2512.20062v1""
+pdf: ""https://arxiv.org/pdf/2512.20062v1""
+---",## Abstract,filtered_out
+0.9997113591307797,datasets\arxiv_md\paper_00141.md,"---
+title: ""Scaling Reinforcement Learning for Content Moderation with Large Language Models""
+authors: ""Hamed Firooz, Rui Liu, Yuchen Lu, Zhenyu Hou, Fangzhou Xiong, Xiaoyang Zhang, Changshu Jian, Zhicheng Zhu, Jiayuan Ma, Jacob Tao, Chaitali Gupta, Xiaochang Peng, Shike Mei, Hang Cui, Yang Qin, Shuo Tang, Jason Gaedtke, Arpit Mittal""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20061v1""",## Abstract,filtered_out
+0.9980904522656311,datasets\arxiv_md\paper_00142.md,"---
+title: ""Towards Generative Location Awareness for Disaster Response: A Probabilistic Cross-view Geolocalization Approach""
+authors: ""Hao Li, Fabian Deuser, Wenping Yin, Steffen Knoblauch, Wufan Zhao, Filip Biljecki, Yong Xue, Wei Huang""
+categories: ""cs.AI, cs.CV""
+source: ""http://arxiv.org/abs/2512.20056v1""
+pdf: ""https://arxiv.org/pdf/2512.20056v1""
+---",## Abstract,filtered_out
+0.9911236501889421,datasets\arxiv_md\paper_00143.md,"---
+title: ""An Optimal Policy for Learning Controllable Dynamics by Exploration""
+authors: ""Peter N. Loxley""
+categories: ""cs.LG, cs.AI, eess.SY""
+source: ""http://arxiv.org/abs/2512.20053v1""
+pdf: ""https://arxiv.org/pdf/2512.20053v1""
+---",## Abstract,filtered_out
+0.9984732970660505,datasets\arxiv_md\paper_00144.md,"---
+title: ""Learning Skills from Action-Free Videos""
+authors: ""Hung-Chieh Fang, Kuo-Han Hung, Chu-Rong Chen, Po-Jung Chou, Chun-Kai Yang, Po-Chen Ko, Yu-Chiang Wang, Yueh-Hua Wu, Min-Hung Chen, Shao-Hua Sun""
+categories: ""cs.AI, cs.RO""
+source: ""http://arxiv.org/abs/2512.20052v1""
+pdf: ""https://arxiv.org/pdf/2512.20052v1""
+---",## Abstract,filtered_out
+0.9940033806112458,datasets\arxiv_md\paper_00145.md,"---
+title: ""Discovering Lie Groups with Flow Matching""
+authors: ""Jung Yeon Park, Yuxuan Chen, Floor Eijkelboom, Jan-Willem van de Meent, Lawson L. S. Wong, Robin Walters""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.20043v1""
+pdf: ""https://arxiv.org/pdf/2512.20043v1""
+---",## Abstract,filtered_out
+0.9968494348199519,datasets\arxiv_md\paper_00146.md,"---
+title: ""Beyond Vision: Contextually Enriched Image Captioning with Multi-Modal Retrieva""
+authors: ""Nguyen Lam Phu Quy, Pham Phu Hoa, Tran Chi Nguyen, Dao Sy Duy Minh, Nguyen Hoang Minh Ngoc, Huynh Trung Kiet""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.20042v1""
+pdf: ""https://arxiv.org/pdf/2512.20042v1""
+---",## Abstract,filtered_out
+0.9973849920091157,datasets\arxiv_md\paper_00147.md,"---
+title: ""DecoKAN: Interpretable Decomposition for Forecasting Cryptocurrency Market Dynamics""
+authors: ""Yuan Gao, Zhenguo Dong, Xuelong Wang, Zhiqiang Wang, Yong Zhang, Shaofan Wang""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.20028v1""
+pdf: ""https://arxiv.org/pdf/2512.20028v1""
+---",## Abstract,filtered_out
+0.9997940111081854,datasets\arxiv_md\paper_00148.md,"---
+title: ""Bring My Cup! Personalizing Vision-Language-Action Models with Visual Attentive Prompting""
+authors: ""Sangoh Lee, Sangwoo Mo, Wook-Shin Han""
+categories: ""cs.RO, cs.AI""
+source: ""http://arxiv.org/abs/2512.20014v1""
+pdf: ""https://arxiv.org/pdf/2512.20014v1""
+---",## Abstract,filtered_out
+0.995627991163399,datasets\arxiv_md\paper_00149.md,"---
+title: ""IoT-based Android Malware Detection Using Graph Neural Network With Adversarial Defense""
+authors: ""Rahul Yumlembam, Biju Issac, Seibu Mary Jacob, Longzhi Yang""
+categories: ""cs.CR, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.20004v1""
+pdf: ""https://arxiv.org/pdf/2512.20004v1""
+---",## Abstract,filtered_out
+0.9981856323573945,datasets\arxiv_md\paper_00150.md,"---
+title: ""Schoenfeld's Anatomy of Mathematical Reasoning by Language Models""
+authors: ""Ming Li, Chenrui Fan, Yize Cheng, Soheil Feizi, Tianyi Zhou""
+categories: ""cs.CL, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.19995v1""
+pdf: ""https://arxiv.org/pdf/2512.19995v1""
+---",## Abstract,filtered_out
+0.9946617772124227,datasets\arxiv_md\paper_00151.md,"---
+title: ""S$^3$IT: A Benchmark for Spatially Situated Social Intelligence Test""
+authors: ""Zhe Sun, Xueyuan Yang, Yujie Lu, Zhenliang Zhang""
+categories: ""cs.AI, cs.CY""
+source: ""http://arxiv.org/abs/2512.19992v1""
+pdf: ""https://arxiv.org/pdf/2512.19992v1""
+---",## Abstract,filtered_out
+0.997690085108354,datasets\arxiv_md\paper_00152.md,"---
+title: ""Neuron-Guided Interpretation of Code LLMs: Where, Why, and How?""
+authors: ""Zhe Yin, Xiaodong Gu, Beijun Shen""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.19980v1""
+pdf: ""https://arxiv.org/pdf/2512.19980v1""
+---",## Abstract,filtered_out
+0.9922863506399411,datasets\arxiv_md\paper_00153.md,"---
+title: ""Regression of Functions by Quantum Neural Networks Circuits""
+authors: ""Fernando M. de Paula Neto, Lucas dos Reis Silva, Paulo S. G. de Mattos Neto, Felipe F. Fanchini""
+categories: ""quant-ph, cs.AI""
+source: ""http://arxiv.org/abs/2512.19978v1""
+pdf: ""https://arxiv.org/pdf/2512.19978v1""
+---",## Abstract,filtered_out
+0.9960861863168772,datasets\arxiv_md\paper_00154.md,"---
+title: ""FGDCC: Fine-Grained Deep Cluster Categorization -- A Framework for Intra-Class Variability Problems in Plant Classification""
+authors: ""Luciano Araujo Dourado Filho, Rodrigo Tripodi Calumby""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19960v1""
+pdf: ""https://arxiv.org/pdf/2512.19960v1""
+---",## Abstract,filtered_out
+0.9974736951967239,datasets\arxiv_md\paper_00155.md,"---
+title: ""Zero-Shot Segmentation through Prototype-Guidance for Multi-Label Plant Species Identification""
+authors: ""Luciano Araujo Dourado Filho, Almir Moreira da Silva Neto, Rodrigo Pereira David, Rodrigo Tripodi Calumby""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19957v1""
+pdf: ""https://arxiv.org/pdf/2512.19957v1""
+---",## Abstract,filtered_out
+0.9964610518533086,datasets\arxiv_md\paper_00156.md,"---
+title: ""How Much 3D Do Video Foundation Models Encode?""
+authors: ""Zixuan Huang, Xiang Li, Zhaoyang Lv, James M. Rehg""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19949v1""
+pdf: ""https://arxiv.org/pdf/2512.19949v1""
+---",## Abstract,filtered_out
+0.9960350677440094,datasets\arxiv_md\paper_00157.md,"---
+title: ""Block-Recurrent Dynamics in Vision Transformers""
+authors: ""Mozes Jacobs, Thomas Fel, Richard Hakim, Alessandra Brondetta, Demba Ba, T. Andy Keller""
+categories: ""cs.CV, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.19941v1""
+pdf: ""https://arxiv.org/pdf/2512.19941v1""
+---",## Abstract,filtered_out
+0.9966060684004286,datasets\arxiv_md\paper_00158.md,"---
+title: ""Interpolative Decoding: Exploring the Spectrum of Personality Traits in LLMs""
+authors: ""Eric Yeh, John Cadigan, Ran Chen, Dick Crouch, Melinda Gervasio, Dayne Freitag""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19937v1""
+pdf: ""https://arxiv.org/pdf/2512.19937v1""
+---",## Abstract,filtered_out
+0.9946496715344663,datasets\arxiv_md\paper_00159.md,"---
+title: ""Conditional Adversarial Fragility in Financial Machine Learning under Macroeconomic Stress""
+authors: ""Samruddhi Baviskar""
+categories: ""cs.LG, cs.AI, cs.CR""
+source: ""http://arxiv.org/abs/2512.19935v1""
+pdf: ""https://arxiv.org/pdf/2512.19935v1""
+---",## Abstract,filtered_out
+0.9956938689860445,datasets\arxiv_md\paper_00160.md,"---
+title: ""Vehicle-centric Perception via Multimodal Structured Pre-training""
+authors: ""Wentao Wu, Xiao Wang, Chenglong Li, Jin Tang, Bin Luo""
+categories: ""cs.CV, cs.AI, cs.LG""
+source: ""http://arxiv.org/abs/2512.19934v1""
+pdf: ""https://arxiv.org/pdf/2512.19934v1""
+---",## Abstract,filtered_out
+0.9974164668282254,datasets\arxiv_md\paper_00161.md,"---
+title: ""Unified Brain Surface and Volume Registration""
+authors: ""S. Mazdak Abulnaga, Andrew Hoopes, Malte Hoffmann, Robin Magnet, Maks Ovsjanikov, Lilla Zöllei, John Guttag, Bruce Fischl, Adrian Dalca""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19928v1""
+pdf: ""https://arxiv.org/pdf/2512.19928v1""
+---",## Abstract,filtered_out
+0.9965686225265397,datasets\arxiv_md\paper_00162.md,"---
+title: ""Mitigating LLM Hallucination via Behaviorally Calibrated Reinforcement Learning""
+authors: ""Jiayun Wu, Jiashuo Liu, Zhiyuan Zeng, Tianyang Zhan, Wenhao Huang""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19920v1""
+pdf: ""https://arxiv.org/pdf/2512.19920v1""
+---",## Abstract,filtered_out
+0.995704111179156,datasets\arxiv_md\paper_00163.md,"---
+title: ""A Time-efficient Prioritised Scheduling Algorithm to Optimise Initial Flock Formation of Drones""
+authors: ""Sujan Warnakulasooriya, Andreas Willig, Xiaobing Wu""
+categories: ""cs.RO, cs.AI, eess.SY""
+source: ""http://arxiv.org/abs/2512.19914v1""
+pdf: ""https://arxiv.org/pdf/2512.19914v1""
+---",## Abstract,filtered_out
+0.9965855738680276,datasets\arxiv_md\paper_00164.md,"---
+title: ""Modeling Non-Ergodic Path Effects Using Conditional Generative Model for Fourier Amplitude Spectra""
+authors: ""Maxime Lacour, Pu Ren, Rie Nakata, Nori Nakata, Michael Mahoney""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19909v1""
+pdf: ""https://arxiv.org/pdf/2512.19909v1""
+---",## Abstract,filtered_out
+0.9958236707738305,datasets\arxiv_md\paper_00165.md,"---
+title: ""Mechanism-Based Intelligence (MBI): Differentiable Incentives for Rational Coordination and Guaranteed Alignment in Multi-Agent Systems""
+authors: ""Stefano Grassi""
+categories: ""cs.GT, cs.AI, cs.LG, cs.MA""
+source: ""http://arxiv.org/abs/2512.20688v1""
+pdf: ""https://arxiv.org/pdf/2512.20688v1""
+---",## Abstract,filtered_out
+0.9961679990928777,datasets\arxiv_md\paper_00166.md,"---
+title: ""Demystifying LLM-as-a-Judge: Analytically Tractable Model for Inference-Time Scaling""
+authors: ""Indranil Halder, Cengiz Pehlevan""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19905v1""
+pdf: ""https://arxiv.org/pdf/2512.19905v1""
+---",## Abstract,filtered_out
+0.9936202774105292,datasets\arxiv_md\paper_00167.md,"---
+title: ""A Branch-and-Price Algorithm for Fast and Equitable Last-Mile Relief Aid Distribution""
+authors: ""Mahdi Mostajabdaveh, F. Sibel Salman, Walter J. Gutjahr""
+categories: ""cs.AI, math.OC""
+source: ""http://arxiv.org/abs/2512.19882v1""
+pdf: ""https://arxiv.org/pdf/2512.19882v1""
+---",## Abstract,filtered_out
+0.996523090173174,datasets\arxiv_md\paper_00168.md,"---
+title: ""Fine-Tuned In-Context Learners for Efficient Adaptation""
+authors: ""Jorg Bornschein, Clare Lyle, Yazhe Li, Amal Rannen-Triki, Xu Owen He, Razvan Pascanu""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19879v1""
+pdf: ""https://arxiv.org/pdf/2512.19879v1""
+---",## Abstract,filtered_out
+0.9988062429487231,datasets\arxiv_md\paper_00169.md,"---
+title: ""HARMON-E: Hierarchical Agentic Reasoning for Multimodal Oncology Notes to Extract Structured Data""
+authors: ""Shashi Kant Gupta, Arijeet Pramanik, Jerrin John Thomas, Regina Schwind, Lauren Wiener, Avi Raju, Jeremy Kornbluth, Yanshan Wang, Zhaohui Su, Hrituraj Singh""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.19864v1""
+pdf: ""https://arxiv.org/pdf/2512.19864v1""
+---",## Abstract,filtered_out
+0.9982224827972369,datasets\arxiv_md\paper_00170.md,"---
+title: ""UCCL-EP: Portable Expert-Parallel Communication""
+authors: ""Ziming Mao, Yihan Zhang, Chihan Cui, Kaichao You, Zhongjie Chen, Zhiying Xu, Scott Shenker, Costin Raiciu, Yang Zhou, Ion Stoica""
+categories: ""cs.DC, cs.AI, cs.LG, cs.NI""
+source: ""http://arxiv.org/abs/2512.19849v1""
+pdf: ""https://arxiv.org/pdf/2512.19849v1""
+---",## Abstract,filtered_out
+0.9973555351543526,datasets\arxiv_md\paper_00171.md,"---
+title: ""PHOTON: Hierarchical Autoregressive Modeling for Lightspeed and Memory-Efficient Language Generation""
+authors: ""Yuma Ichikawa, Naoya Takagi, Takumi Nakagawa, Yuzi Kanazawa, Akira Sakai""
+categories: ""cs.LG, cs.AI, cs.CL, cs.DC""
+source: ""http://arxiv.org/abs/2512.20687v1""
+pdf: ""https://arxiv.org/pdf/2512.20687v1""
+---",## Abstract,filtered_out
+0.9998812723478571,datasets\arxiv_md\paper_00172.md,"---
+title: ""PhysMaster: Building an Autonomous AI Physicist for Theoretical and Computational Physics Research""
+authors: ""Tingjia Miao, Jiawen Dai, Jingkun Liu, Jinxin Tan, Muhua Zhang, Wenkai Jin, Yuwen Du, Tian Jin, Xianghe Pang, Zexi Liu, Tu Guo, Zhengliang Zhang, Yunjie Huang, Shuo Chen, Rui Ye, Yuzhi Zhang, Linfeng Zhang, Kun Chen, Wei Wang, Weinan E, Siheng Chen""
+categories: ""cs.AI""
+source: ",## Abstract,filtered_out
+0.9946286142366414,datasets\arxiv_md\paper_00173.md,"---
+title: ""Scalably Enhancing the Clinical Validity of a Task Benchmark with Physician Oversight""
+authors: ""Junze Ye, Daniel Tawfik, Alex J. Goodell, Nikhil V. Kotha, Mark K. Buyyounouski, Mohsen Bayati""
+categories: ""cs.AI, stat.AP""
+source: ""http://arxiv.org/abs/2512.19691v1""
+pdf: ""https://arxiv.org/pdf/2512.19691v1""
+---",## Abstract,filtered_out
+0.9953754392977396,datasets\arxiv_md\paper_00174.md,"---
+title: ""WorldWarp: Propagating 3D Geometry with Asynchronous Video Diffusion""
+authors: ""Hanyang Kong, Xingyi Yang, Xiaoxu Zheng, Xinchao Wang""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19678v1""
+pdf: ""https://arxiv.org/pdf/2512.19678v1""
+---",## Abstract,filtered_out
+0.9981958218201924,datasets\arxiv_md\paper_00175.md,"---
+title: ""Bottom-up Policy Optimization: Your Language Model Policy Secretly Contains Internal Policies""
+authors: ""Yuqiao Tan, Minzheng Wang, Shizhu He, Huanxuan Liao, Chengfeng Zhao, Qiunan Lu, Tian Liang, Jun Zhao, Kang Liu""
+categories: ""cs.LG, cs.AI, cs.CL""
+source: ""http://arxiv.org/abs/2512.19673v1""
+pdf: ""https://arxiv.org/pdf/2512.19673v1""
+---",## Abstract,filtered_out
+0.9975107231049761,datasets\arxiv_md\paper_00176.md,"---
+title: ""Beyond CLIP: Knowledge-Enhanced Multimodal Transformers for Cross-Modal Alignment in Diabetic Retinopathy Diagnosis""
+authors: ""Argha Kamal Samanta, Harshika Goyal, Vasudha Joshi, Tushar Mungle, Pabitra Mitra""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19663v1""
+pdf: ""https://arxiv.org/pdf/2512.19663v1""
+---",## Abstract,filtered_out
+0.9975552480698905,datasets\arxiv_md\paper_00177.md,"---
+title: ""Clustering with Label Consistency""
+authors: ""Diptarka Chakraborty, Hendrik Fichtenberger, Bernhard Haeupler, Silvio Lattanzi, Ashkan Norouzi-Fard, Ola Svensson""
+categories: ""cs.DS, cs.AI""
+source: ""http://arxiv.org/abs/2512.19654v1""
+pdf: ""https://arxiv.org/pdf/2512.19654v1""
+---",## Abstract,filtered_out
+0.9981762026712,datasets\arxiv_md\paper_00178.md,"---
+title: ""Exploring the features used for summary evaluation by Human and GPT""
+authors: ""Zahra Sadeghi, Evangelos Milios, Frank Rudzicz""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.19620v1""
+pdf: ""https://arxiv.org/pdf/2512.19620v1""
+---",## Abstract,filtered_out
+0.9961849332658113,datasets\arxiv_md\paper_00179.md,"---
+title: ""MapTrace: Scalable Data Generation for Route Tracing on Maps""
+authors: ""Artemis Panagopoulou, Aveek Purohit, Achin Kulshrestha, Soroosh Yazdani, Mohit Goyal""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19609v1""
+pdf: ""https://arxiv.org/pdf/2512.19609v1""
+---",## Abstract,filtered_out
+0.9965631035107594,datasets\arxiv_md\paper_00180.md,"---
+title: ""LeLaR: The First In-Orbit Demonstration of an AI-Based Satellite Attitude Controller""
+authors: ""Kirill Djebko, Tom Baumann, Erik Dilger, Frank Puppe, Sergio Montenegro""
+categories: ""cs.RO, cs.AI, cs.LG, eess.SY""
+source: ""http://arxiv.org/abs/2512.19576v2""
+pdf: ""https://arxiv.org/pdf/2512.19576v2""
+---",## Abstract,filtered_out
+0.9946896257601762,datasets\arxiv_md\paper_00181.md,"---
+title: ""The Epistemological Consequences of Large Language Models: Rethinking collective intelligence and institutional knowledge""
+authors: ""Angjelin Hila""
+categories: ""cs.HC, cs.AI""
+source: ""http://arxiv.org/abs/2512.19570v1""
+pdf: ""https://arxiv.org/pdf/2512.19570v1""
+---",## Abstract,filtered_out
+0.9986128142313365,datasets\arxiv_md\paper_00182.md,"---
+title: ""Owning the Intelligence: Global AI Patents Landscape and Europe's Quest for Technological Sovereignty""
+authors: ""Lapo Santarlasci, Armando Rungi, Loredana Fattorini, Nestor Maslej""
+categories: ""econ.GN, cs.AI""
+source: ""http://arxiv.org/abs/2512.19569v1""
+pdf: ""https://arxiv.org/pdf/2512.19569v1""
+---",## Abstract,filtered_out
+0.9977526820318846,datasets\arxiv_md\paper_00183.md,"---
+title: ""Results of the 2024 CommonRoad Motion Planning Competition for Autonomous Vehicles""
+authors: ""Yanliang Huang, Xia Yan, Peiran Yin, Zhenduo Zhang, Zeyan Shao, Youran Wang, Haoliang Huang, Matthias Althoff""
+categories: ""cs.RO, cs.AI""
+source: ""http://arxiv.org/abs/2512.19564v1""
+pdf: ""https://arxiv.org/pdf/2512.19564v1""
+---",## Abstract,filtered_out
+0.9981065440183416,datasets\arxiv_md\paper_00184.md,"---
+title: ""REALM: A Real-to-Sim Validated Benchmark for Generalization in Robotic Manipulation""
+authors: ""Martin Sedlacek, Pavlo Yefanov, Georgy Ponimatkin, Jai Bardhan, Simon Pilc, Mederic Fourmy, Evangelos Kazakos, Cees G. M. Snoek, Josef Sivic, Vladimir Petrik""
+categories: ""cs.RO, cs.AI""
+source: ""http://arxiv.org/abs/2512.19562v1""
+pdf: ""https://arxiv.org/pdf/2512.19562v1""
+---",## Abstract,filtered_out
+0.9948712288969098,datasets\arxiv_md\paper_00185.md,"---
+title: ""BabyFlow: 3D modeling of realistic and expressive infant faces""
+authors: ""Antonia Alomar, Mireia Masias, Marius George Linguraru, Federico M. Sukno, Gemma Piella""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19560v1""
+pdf: ""https://arxiv.org/pdf/2512.19560v1""
+---",## Abstract,filtered_out
+0.9954914162559736,datasets\arxiv_md\paper_00186.md,"---
+title: ""Augmenting Intelligence: A Hybrid Framework for Scalable and Stable Explanations""
+authors: ""Lawrence Krukrubo, Julius Odede, Olawande Olusegun""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19557v1""
+pdf: ""https://arxiv.org/pdf/2512.19557v1""
+---",## Abstract,filtered_out
+0.9978296883539912,datasets\arxiv_md\paper_00187.md,"---
+title: ""CARE What Fails: Contrastive Anchored-REflection for Verifiable Multimodal""
+authors: ""Yongxin Wang, Zhicheng Yang, Meng Cao, Mingfei Han, Haokun Lin, Yingying Zhu, Xiaojun Chang, Xiaodan Liang""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19554v1""
+pdf: ""https://arxiv.org/pdf/2512.19554v1""
+---",## Abstract,filtered_out
+0.9970213101091946,datasets\arxiv_md\paper_00188.md,"---
+title: ""Towards Closed-Loop Embodied Empathy Evolution: Probing LLM-Centric Lifelong Empathic Motion Generation in Unseen Scenarios""
+authors: ""Jiawen Wang, Jingjing Wang Tianyang Chen, Min Zhang, Guodong Zhou""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19551v1""
+pdf: ""https://arxiv.org/pdf/2512.19551v1""
+---",## Abstract,filtered_out
+0.9969744342991725,datasets\arxiv_md\paper_00189.md,"---
+title: ""CASA: Cross-Attention via Self-Attention for Efficient Vision-Language Fusion""
+authors: ""Moritz Böhle, Amélie Royer, Juliette Marrie, Edouard Grave, Patrick Pérez""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19535v1""
+pdf: ""https://arxiv.org/pdf/2512.19535v1""
+---",## Abstract,filtered_out
+0.9941572140092789,datasets\arxiv_md\paper_00190.md,"---
+title: ""Learning Continuous Solvent Effects from Transient Flow Data: A Graph Neural Network Benchmark on Catechol Rearrangement""
+authors: ""Hongsheng Xing, Qiuxin Si""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19530v1""
+pdf: ""https://arxiv.org/pdf/2512.19530v1""
+---",## Abstract,filtered_out
+0.998051942620365,datasets\arxiv_md\paper_00191.md,"---
+title: ""QuantiPhy: A Quantitative Benchmark Evaluating Physical Reasoning Abilities of Vision-Language Models""
+authors: ""Li Puyin, Tiange Xiang, Ella Mao, Shirley Wei, Xinye Chen, Adnan Masood, Li Fei-fei, Ehsan Adeli""
+categories: ""cs.AI""
+source: ""http://arxiv.org/abs/2512.19526v1""
+pdf: ""https://arxiv.org/pdf/2512.19526v1""
+---",## Abstract,filtered_out
+0.9941150822827709,datasets\arxiv_md\paper_00192.md,"---
+title: ""LacaDM: A Latent Causal Diffusion Model for Multiobjective Reinforcement Learning""
+authors: ""Xueming Yan, Bo Yin, Yaochu Jin""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19516v1""
+pdf: ""https://arxiv.org/pdf/2512.19516v1""
+---",## Abstract,filtered_out
+0.9980982582017877,datasets\arxiv_md\paper_00193.md,"---
+title: ""Anatomy-R1: Enhancing Anatomy Reasoning in Multimodal Large Language Models via Anatomical Similarity Curriculum and Group Diversity Augmentation""
+authors: ""Ziyang Song, Zelin Zang, Zuyao Chen, Xusheng Liang, Dong Yi, Jinlin Wu, Hongbin Liu, Jiebo Luo, Zhen. Lei""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19512v2""
+pdf: ""https://arxiv.org/pdf/2512.19512v2""
+---",## Abstract,filtered_out
+0.9972383627890786,datasets\arxiv_md\paper_00194.md,"---
+title: ""DK-STN: A Domain Knowledge Embedded Spatio-Temporal Network Model for MJO Forecast""
+authors: ""Hongliang Li, Nong Zhang, Zhewen Xu, Xiang Li, Changzheng Liu, Chongbo Zhao, Jie Wu""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19506v1""
+pdf: ""https://arxiv.org/pdf/2512.19506v1""
+---",## Abstract,filtered_out
+0.9948938857798134,datasets\arxiv_md\paper_00195.md,"---
+title: ""Kolmogorov-Arnold Graph Neural Networks Applied to Inorganic Nanomaterials Dataset""
+authors: ""Nikita Volzhin, Soowhan Yoon""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19494v1""
+pdf: ""https://arxiv.org/pdf/2512.19494v1""
+---",## Abstract,filtered_out
+0.9943001233994609,datasets\arxiv_md\paper_00196.md,"---
+title: ""A Dataset and Preliminary Study of Using GPT-5 for Code-change Impact Analysis""
+authors: ""Katharina Stengg, Christian Macho, Martin Pinzger""
+categories: ""cs.SE, cs.AI""
+source: ""http://arxiv.org/abs/2512.19481v1""
+pdf: ""https://arxiv.org/pdf/2512.19481v1""
+---",## Abstract,filtered_out
+0.998300797015147,datasets\arxiv_md\paper_00197.md,"---
+title: ""Multi-Layer Confidence Scoring for Detection of Out-of-Distribution Samples, Adversarial Attacks, and In-Distribution Misclassifications""
+authors: ""Lorenzo Capelli, Leandro de Souza Rosa, Gianluca Setti, Mauro Mangia, Riccardo Rovatti""
+categories: ""cs.LG, cs.AI""
+source: ""http://arxiv.org/abs/2512.19472v1""
+pdf: ""https://arxiv.org/pdf/2512.19472v1""
+---",## Abstract,filtered_out
+0.9986135397873391,datasets\arxiv_md\paper_00198.md,"---
+title: ""An Agentic Framework for Autonomous Materials Computation""
+authors: ""Zeyu Xia, Jinzhe Ma, Congjie Zheng, Shufei Zhang, Yuqiang Li, Hang Su, P. Hu, Changshui Zhang, Xingao Gong, Wanli Ouyang, Lei Bai, Dongzhan Zhou, Mao Su""
+categories: ""cs.AI, cond-mat.mtrl-sci""
+source: ""http://arxiv.org/abs/2512.19458v1""
+pdf: ""https://arxiv.org/pdf/2512.19458v1""
+---",## Abstract,filtered_out
+0.9949260799046082,datasets\arxiv_md\paper_00199.md,"---
+title: ""Learned Digital Codes for Over-the-Air Computation in Federated Edge Learning""
+authors: ""Antonio Tarizzo, Mohammad Kazemi, Deniz Gündüz""
+categories: ""cs.IT, cs.AI, cs.DC""
+source: ""http://arxiv.org/abs/2512.19777v1""
+pdf: ""https://arxiv.org/pdf/2512.19777v1""
+---",## Abstract,filtered_out
+0.9954612903284212,datasets\arxiv_md\paper_00200.md,"---
+title: ""Activations as Features: Probing LLMs for Generalizable Essay Scoring Representations""
+authors: ""Jinwei Chi, Ke Wang, Yu Chen, Xuanye Lin, Qiang Xu""
+categories: ""cs.CL, cs.AI""
+source: ""http://arxiv.org/abs/2512.19456v1""
+pdf: ""https://arxiv.org/pdf/2512.19456v1""
+---",## Abstract,filtered_out
+0.9974504434934246,datasets\arxiv_md\paper_00201.md,"---
+title: ""MT-Mark: Rethinking Image Watermarking via Mutual-Teacher Collaboration with Adaptive Feature Modulation""
+authors: ""Fei Ge, Ying Huang, Jie Liu, Guixuan Zhang, Zhi Zeng, Shuwu Zhang, Hu Guan""
+categories: ""cs.CV, cs.AI""
+source: ""http://arxiv.org/abs/2512.19438v1""
+pdf: ""https://arxiv.org/pdf/2512.19438v1""
+---",## Abstract,filtered_out
+0.9896574517166193,datasets\arxiv_md\paper_00202.md,"---
+title: ""Attention Is Not What You Need""
+authors: ""Zhang Chong""
+categories: ""cs.LG, cs.AI, math.AG""
+source: ""http://arxiv.org/abs/2512.19428v1""
+pdf: ""https://arxiv.org/pdf/2512.19428v1""
+---",## Abstract,filtered_out

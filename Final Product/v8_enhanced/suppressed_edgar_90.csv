@@ -1,0 +1,163 @@
+prob,source_file,text_before,text_after,reason
+1.0,datasets\edgar_md_test\AAPL_10-K_full-submission.md,"---
+title: ""AAPL 10-K""
+company: ""AAPL""
+filing: ""10-K""
+source: ""datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-25-000079\full-submission.txt""
+---","0000320193-25-000079.txt : 20251031
+0000320193-25-000079.hdr.sgml : 20251031
+20251031060126
+ACCESSION NUMBER: 0000320193-25-000079
+CONFORMED SUBMISSION TYPE: 10-K
+PUBLIC DOCUMENT COUNT: 91
+CONFORMED PERIOD OF REPORT: 20250927
+FILED AS OF DATE: 20251031
+DATE AS OF CHANGE: 20251031
+FILER:
+COMPANY DATA:
+COMPANY CONFORMED NAME: Apple Inc.
+CENTRAL INDEX KEY: 0000320193
+STANDARD INDUSTRIAL CLASSIFICATIO",filtered_out
+0.9932223038090753,datasets\edgar_md_test\AAPL_10-K_full-submission.md,xml version='1.0' encoding='ASCII'?,aapl-20250927,filtered_out
+1.0,datasets\edgar_md_test\AAPL_10-K_full-submission.md,aapl-20250927,false2025FY0000320193P1YP1YP1YP1Yhttp://fasb.org/us-gaap/2025#LongTermDebtNoncurrenthttp://fasb.org/us-gaap/2025#LongTermDebtNoncurrenthttp://fasb.org/us-gaap/2025#OtherAssetsNoncurrenthttp://fasb.org/us-gaap/2025#OtherAssetsNoncurrenthttp://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNethttp://fasb.org/us-gaap/2025#PropertyPlantAndEquipmentNethttp://fasb.org/us-gaap/2025#OtherLiabilitiesCurren,filtered_out
+0.9999999999009672,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-21-000105\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K
+<SEQUENCE>1
+<FILENAME>aapl-20210925.htm
+<DESCRIPTION>10-K
+<TEXT>
+<XBRL>
+<?xml version=""1.0"" ?><!--XBRL Document Created with Wdesk from Workiva--><!--Copyright 2021 Workiva--><!--r:7b216092-1c81-4571-bca3-f32618e90e9f,g:6eecb851-ba48-4acc-b31f-2711ba72682a,d:cffec2d5c553","<title>aapl-20210925</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""i55e5364a9af5491886caee077afe8d44_D20200927-20210925"" name=""dei:AmendmentFlag"" id=""id3VybDovL2RvY3MudjEvZG9jOmNmZmVjMmQ1YzU1MzQ5MjA4OWUxNzg0MDQ0ZTNjYzUzL3NlYzpjZmZlYzJkNWM1NTM0OTIwODllMTc4NDA0NGUzY2M1M180L2ZyYWc6ODJiOGIxMDE2OGJkNDNlYmE5ZDE2NDkwZWMzYzZjOWYvdGFibGU6YjMzYTA3MjQ2OTdhNGZm",filtered_out
+0.9999999998933871,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-22-000108\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K
+<SEQUENCE>1
+<FILENAME>aapl-20220924.htm
+<DESCRIPTION>10-K
+<TEXT>
+<XBRL>
+<?xml version=""1.0"" ?><!--XBRL Document Created with Wdesk from Workiva--><!--Copyright 2022 Workiva--><!--r:450df81a-444d-40d1-8d0d-4d3eebbf2d05,g:6e8f5117-d79e-4f9f-aa19-db53613cb07c,d:ef5efb7a728d","<title>aapl-20220924</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""i4a4fb50fc2db4070adb20304175890ef_D20210926-20220924"" name=""dei:AmendmentFlag"" id=""id3VybDovL2RvY3MudjEvZG9jOmVmNWVmYjdhNzI4ZDQyODViNmI0YWYxZTg4MDEwMWJjL3NlYzplZjVlZmI3YTcyOGQ0Mjg1YjZiNGFmMWU4ODAxMDFiY180L2ZyYWc6YjY0Y2EyYmI3YWMyNDBiZGE0ZjEyYjViMWYwNWQxYjEvdGFibGU6YzIzZGEzNjRiZmFjNDYx",filtered_out
+0.9999999961367978,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-23-000106\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K
+<SEQUENCE>1
+<FILENAME>aapl-20230930.htm
+<DESCRIPTION>10-K
+<TEXT>
+<XBRL>
+<?xml version=""1.0"" ?><!--XBRL Document Created with the Workiva Platform--><!--Copyright 2023 Workiva--><!--r:c68c2fd8-345e-4faa-8610-8b173d5da094,g:843081e3-ad04-4f75-a78c-e87ea3423788,d:1cb1ba018c","<title>aapl-20230930</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-59"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-60"">2023</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-61"">FY</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999998954081,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-24-000123\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K
+<SEQUENCE>1
+<FILENAME>aapl-20240928.htm
+<DESCRIPTION>10-K
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2024 Workiva-->
+<!--r:6516014a-223b-4792-964c-105c0fc62715,g:fb24cc6b-9929-486d-8f15-d4cad8","<title>aapl-20240928</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-56"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-57"">2024</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-58"">FY</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.999999999893618,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-K\0000320193-25-000079\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-K
+<SEQUENCE>1
+<FILENAME>aapl-20250927.htm
+<DESCRIPTION>10-K
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2025 Workiva-->
+<!--r:b93d322a-f6d3-4356-8a13-e3e1c42e12bd,g:44705cc3-5a3a-440a-975b-ed1d36","<title>aapl-20250927</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-53"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-54"">2025</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-55"">FY</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999997841178,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-Q\0000320193-24-000069\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-Q
+<SEQUENCE>1
+<FILENAME>aapl-20240330.htm
+<DESCRIPTION>10-Q
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2024 Workiva-->
+<!--r:b2e5332e-86ab-45f1-b140-c39fdc50c7a8,g:9491dfb8-4952-4229-9ffe-144b64","<title>aapl-20240330</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-49"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-50"">2024</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-51"">Q2</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999998414291,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-Q\0000320193-24-000081\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-Q
+<SEQUENCE>1
+<FILENAME>aapl-20240629.htm
+<DESCRIPTION>10-Q
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2024 Workiva-->
+<!--r:dd584f73-b05b-4bf5-8d3a-b2232486f0df,g:700dab9c-0184-45aa-8af6-2d4621","<title>aapl-20240629</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-49"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-50"">2024</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-51"">Q3</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999965469473,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-Q\0000320193-25-000008\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-Q
+<SEQUENCE>1
+<FILENAME>aapl-20241228.htm
+<DESCRIPTION>10-Q
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2025 Workiva-->
+<!--r:39460f39-9921-4f12-b401-8356131c530f,g:3679677e-a0f1-44f7-86f7-47cfe0","<title>aapl-20241228</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-49"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-50"">2025</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-51"">Q1</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999985385806,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-Q\0000320193-25-000057\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-Q
+<SEQUENCE>1
+<FILENAME>aapl-20250329.htm
+<DESCRIPTION>10-Q
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2025 Workiva-->
+<!--r:eb1546a0-d2c6-4af0-9743-9d5f26b91030,g:187d9e24-bb07-48a5-b20e-686e13","<title>aapl-20250329</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-49"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-50"">2025</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-51"">Q2</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out
+0.9999999987499681,datasets\edgar_md_test\edgar_downloads\sec-edgar-filings\AAPL\10-Q\0000320193-25-000073\full-submission.txt,"FORMER COMPANY:	
+		FORMER CONFORMED NAME:	APPLE COMPUTER INC
+		DATE OF NAME CHANGE:	19970808
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>10-Q
+<SEQUENCE>1
+<FILENAME>aapl-20250628.htm
+<DESCRIPTION>10-Q
+<TEXT>
+<XBRL>
+<?xml version='1.0' encoding='ASCII'?>
+<!--XBRL Document Created with the Workiva Platform-->
+<!--Copyright 2025 Workiva-->
+<!--r:3336274b-f5fa-4595-86ef-fb4d06e98692,g:3cc0a1f2-29ff-400f-8425-985d99","<title>aapl-20250628</title></head><body><div style=""display:none""><ix:header><ix:hidden><ix:nonNumeric contextRef=""c-1"" name=""dei:AmendmentFlag"" id=""f-46"">false</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalYearFocus"" id=""f-47"">2025</ix:nonNumeric><ix:nonNumeric contextRef=""c-1"" name=""dei:DocumentFiscalPeriodFocus"" id=""f-48"">Q3</ix:nonNumeric><ix:nonNumeric contextRef=""c-",filtered_out

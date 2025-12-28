@@ -1,0 +1,359 @@
+prob,source_file,text_before,text_after,reason
+0.9659431599739206,datasets\wiki_md_full\article_00009.md,"---
+title: ""Dean Nicolle""
+source: ""https://en.wikipedia.org/wiki/Dean_Nicolle""
+---","Australian botanist, arborist and ecologist",filtered_out
+0.9799378599551032,datasets\wiki_md_full\article_00009.md,"Australian botanist, arborist and ecologist","**Dean Nicolle** (born 1974), is an Australian [botanist](/wiki/Botanist ""Botanist""), [arborist](/wiki/Arboriculture ""Arboriculture""), and [ecologist](/wiki/Ecologist ""Ecologist""). He is widely recognised as the leading authority on the genus *[Eucalyptus](/wiki/Eucalyptus ""Eucalyptus"")*.",filtered_out
+0.9859157594591624,datasets\wiki_md_full\article_00009.md,"**Dean Nicolle** (born 1974), is an Australian [botanist](/wiki/Botanist ""Botanist""), [arborist](/wiki/Arboriculture ""Arboriculture""), and [ecologist](/wiki/Ecologist ""Ecologist""). He is widely recognised as the leading authority on the genus *[Eucalyptus](/wiki/Eucalyptus ""Eucalyptus"")*.",## Early life and education,filtered_out
+0.8006685308402034,datasets\wiki_md_full\article_00009.md,## Early life and education,"[[edit](/w/index.php?title=Dean_Nicolle&action=edit&section=1 ""Edit section: Early life and education"")]",filtered_out
+0.9998801862156281,datasets\wiki_md_full\article_00009.md,"He developed an interest in *Eucalyptus* trees as a young man.[[1]](#cite_note-ANH-1) After completing a Bachelor of Science at the [University of Adelaide](/wiki/University_of_Adelaide ""University of Adelaide""),[[2]](#cite_note-2) he went on to complete his [PhD](/wiki/PhD ""PhD"") in 2008 on [mallee trees](/wiki/Mallee_(habit) ""Mallee (habit)"") at [Flinders University](/wiki/Flinders_University ""F",## Career,filtered_out
+0.9976799583941435,datasets\wiki_md_full\article_00009.md,As of 2017[[update]](https://en.wikipedia.org/w/index.php?title=Dean_Nicolle&action=edit) he is the director and head of research at the arboretum. He has cultivated over 900 species and subspecies of *Eucalyptus*.[[4]](#cite_note-4),## Recognition,filtered_out
+0.6917277812642751,datasets\wiki_md_full\article_00009.md,## Recognition,"[[edit](/w/index.php?title=Dean_Nicolle&action=edit&section=3 ""Edit section: Recognition"")]",filtered_out
+0.9994639025101119,datasets\wiki_md_full\article_00009.md,"The standard [author abbreviation](/wiki/List_of_botanists_by_author_abbreviation_(A) ""List of botanists by author abbreviation (A)"") D.Nicolle is used to indicate this person as the author when [citing](/wiki/Author_citation_(botany) ""Author citation (botany)"") a [botanical name](/wiki/Botanical_name ""Botanical name"").[[8]](#cite_note-8)",## References,filtered_out
+0.6378878172989387,datasets\wiki_md_full\article_00009.md,## References,"[[edit](/w/index.php?title=Dean_Nicolle&action=edit&section=4 ""Edit section: References"")]",filtered_out
+0.999999999999982,datasets\wiki_md_full\article_00009.md,"[[edit](/w/index.php?title=Dean_Nicolle&action=edit&section=4 ""Edit section: References"")]","1. ^ [***a***](#cite_ref-ANH_1-0) [***b***](#cite_ref-ANH_1-1) [***c***](#cite_ref-ANH_1-2) [""Nicolle, Dean (1974 - )""](https://www.anbg.gov.au/biography/nicolle-dean.html). *Biographical Notes*. Australian National Herbarium. 2013. Retrieved 17 October 2017.
+2. **[^](#cite_ref-2)** Nicolle, Dean (1997), [*Geographical variation in the morphology of the Eucalyptus flocktoniae complex (Myrtaceae)*]",filtered_out
+0.977257898209797,datasets\wiki_md_full\article_00010.md,"---
+title: ""Harry Watts (jockey)""
+source: ""https://en.wikipedia.org/wiki/Harry_Watts_(jockey)""
+---",Canadian thoroughbred horse racing jockey,filtered_out
+0.9726279110565064,datasets\wiki_md_full\article_00010.md,Canadian thoroughbred horse racing jockey,"**Harry Watts** (1894 – December 3, 1940) was a Canadian [thoroughbred](/wiki/Thoroughbred ""Thoroughbred"") horse racing [jockey](/wiki/Jockey ""Jockey""). He won the 56th running of [Canada](/wiki/Canada ""Canada"")'s [King's Plate](/wiki/King%27s_Plate ""King's Plate"") race in 1915 on the horse Tartarean.[[1]](#cite_note-1)",filtered_out
+0.9997643942585099,datasets\wiki_md_full\article_00010.md,"**Harry Watts** (1894 – December 3, 1940) was a Canadian [thoroughbred](/wiki/Thoroughbred ""Thoroughbred"") horse racing [jockey](/wiki/Jockey ""Jockey""). He won the 56th running of [Canada](/wiki/Canada ""Canada"")'s [King's Plate](/wiki/King%27s_Plate ""King's Plate"") race in 1915 on the horse Tartarean.[[1]](#cite_note-1)",## Biography,filtered_out
+0.9983147448099543,datasets\wiki_md_full\article_00010.md,"Watts was born in 1894 in [Toronto](/wiki/Toronto ""Toronto""). On May 22, 1915, at [Woodbine Racetrack](/wiki/Woodbine_Racetrack ""Woodbine Racetrack""), Watts rode Tartarean to victory for the King's Plate, finishing in 2:09.20.[[2]](#cite_note-2) Watts' brother, Richard, was also a professional thoroughbred jockey. After a successful career as a jockey, Watts retired from the sport, and became a [b",## Tartarean,filtered_out
+0.999999999830983,datasets\wiki_md_full\article_00010.md,"Tartarean is described as following in Louis E. Cauz's ""The Plate, A Royal Tradition"":","> Tartarean was a bay colt by Stanhope II, a grandson of [St. Simon](/wiki/St._Simon_(horse) ""St. Simon (horse)""), from Tarletan by Uhlan. He was bred by the Pontiac Stud owned by [Lily A. Livingston](/w/index.php?title=Lily_A._Livingston&action=edit&redlink=1 ""Lily A. Livingston (page does not exist)""), owned by [Charles Millar](/wiki/Charles_Vance_Millar ""Charles Vance Millar""), trained by Jonn ",filtered_out
+0.9996796393230638,datasets\wiki_md_full\article_00010.md,"> Tartarean was a bay colt by Stanhope II, a grandson of [St. Simon](/wiki/St._Simon_(horse) ""St. Simon (horse)""), from Tarletan by Uhlan. He was bred by the Pontiac Stud owned by [Lily A. Livingston](/w/index.php?title=Lily_A._Livingston&action=edit&redlink=1 ""Lily A. Livingston (page does not exist)""), owned by [Charles Millar](/wiki/Charles_Vance_Millar ""Charles Vance Millar""), trained by Jonn ","## May 22, 1915: The King's Plate race",filtered_out
+0.9834113095039968,datasets\wiki_md_full\article_00010.md,"## May 22, 1915: The King's Plate race","[[edit](/w/index.php?title=Harry_Watts_(jockey)&action=edit&section=3 ""Edit section: May 22, 1915: The King's Plate race"")]",filtered_out
+0.7852617069915185,datasets\wiki_md_full\article_00010.md,"A special segment titled ""King's Plate For Toronto"" appearing in the [New York Times](/wiki/New_York_Times ""New York Times"") on May 22, 1915, described the ""classic event"", and surrounding excitement, as follows:","> The King's Plate of 1915, which will go down into Canadian turf history as one of the best contested events in many years, was a thorough Toronto victory. [...] Wagering on the plate was unusually heavy, the heaviest, in fact, for years if the crush and turmoil around the machines was any indication.[[6]](#cite_note-query.nytimes-6)",filtered_out
+0.9987068008146269,datasets\wiki_md_full\article_00010.md,Tartarean's performance during the King's cup race was described as following by Louis E. Cauz:,"> His time for the 10 furlongs on a good track was 2:09.1, five seconds off the track record. ""Tartarean followed the leaders until the far turn, then moved up steadily and, finishing fast, outstayed Fair Montague in a close finish."" He won by a neck with four lengths separating second and third positions.",filtered_out
+0.9796178597971608,datasets\wiki_md_full\article_00010.md,"> His time for the 10 furlongs on a good track was 2:09.1, five seconds off the track record. ""Tartarean followed the leaders until the far turn, then moved up steadily and, finishing fast, outstayed Fair Montague in a close finish."" He won by a neck with four lengths separating second and third positions.",## References,filtered_out
+0.6463712999567023,datasets\wiki_md_full\article_00010.md,## References,"[[edit](/w/index.php?title=Harry_Watts_(jockey)&action=edit&section=4 ""Edit section: References"")]",filtered_out
+0.9999999999310056,datasets\wiki_md_full\article_00010.md,"[[edit](/w/index.php?title=Harry_Watts_(jockey)&action=edit&section=4 ""Edit section: References"")]","1. **[^](#cite_ref-1)** [*Morning Telegraph's Racing Chart Book*](https://books.google.com/books?id=ciEPAAAAYAAJ). Vol. 34. 1915. p. 46. [OCLC](/wiki/OCLC_(identifier) ""OCLC (identifier)"") [669176445](https://search.worldcat.org/oclc/669176445).
+2. **[^](#cite_ref-2)** [""Chester Krum Good Thing in the Chase""](https://news.google.com/newspapers?nid=22&dat=19150526&id=eR8BAAAAIBAJ&sjid=bCgDAAAAIBAJ&",filtered_out
+0.9967272047376613,datasets\wiki_md_full\article_00014.md,"---
+title: ""Mantere cabinet""
+source: ""https://en.wikipedia.org/wiki/Mantere_cabinet""
+---","**Oskari Mantere's cabinet** was the 16th government of [Republic of Finland](/wiki/Republic_of_Finland ""Republic of Finland""). Cabinet's time period was from December 22, 1928 to August 16, 1929.[[1]](#cite_note-1) It was a [minority government](/wiki/Minority_government ""Minority government"").",filtered_out
+0.9949208983545828,datasets\wiki_md_full\article_00014.md,"**Oskari Mantere's cabinet** was the 16th government of [Republic of Finland](/wiki/Republic_of_Finland ""Republic of Finland""). Cabinet's time period was from December 22, 1928 to August 16, 1929.[[1]](#cite_note-1) It was a [minority government](/wiki/Minority_government ""Minority government"").",## References,filtered_out
+0.6377249549020395,datasets\wiki_md_full\article_00014.md,## References,"[[edit](/w/index.php?title=Mantere_cabinet&action=edit&section=1 ""Edit section: References"")]",filtered_out
+0.9999866465238673,datasets\wiki_md_full\article_00014.md,"[[edit](/w/index.php?title=Mantere_cabinet&action=edit&section=1 ""Edit section: References"")]","1. **[^](#cite_ref-1)** [""16. Mantere""](https://valtioneuvosto.fi/hallitukset-ja-ministerit/hallitukset/-/gov/mantere) (in Finnish). [Finnish Government](/wiki/Finnish_Government ""Finnish Government""). Retrieved 16 June 2025.",filtered_out
+0.992285269514549,datasets\wiki_md_full\article_00020.md,"---
+title: ""Jean-Paul Martin du Gard""
+source: ""https://en.wikipedia.org/wiki/Jean-Paul_Martin_du_Gard""
+---",French sprinter,filtered_out
+0.9998776248670128,datasets\wiki_md_full\article_00020.md,"**Jean-Paul Martin-du-Gard** (3 May 1927 – 26 February 2017) was a French runner who competed in the [1952 Summer Olympics](/wiki/1952_Summer_Olympics ""1952 Summer Olympics"") and in the [1956 Summer Olympics](/wiki/1956_Summer_Olympics ""1956 Summer Olympics"").[[1]](#cite_note-sref-1)[[2]](#cite_note-2)",## References,filtered_out
+0.6568474484369016,datasets\wiki_md_full\article_00020.md,## References,"[[edit](/w/index.php?title=Jean-Paul_Martin_du_Gard&action=edit&section=1 ""Edit section: References"")]",filtered_out
+0.9999999996461062,datasets\wiki_md_full\article_00020.md,"[[edit](/w/index.php?title=Jean-Paul_Martin_du_Gard&action=edit&section=1 ""Edit section: References"")]","1. **[^](#cite_ref-sref_1-0)** Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; [Mallon, Bill](/wiki/Bill_Mallon ""Bill Mallon""); et al. [""Jean-Paul Martin du Gard""](https://web.archive.org/web/20120616121315/http://www.sports-reference.com/olympics/athletes/ma/jean-paul-martin-du-gard-1.html). *Olympics at Sports-Reference.com*. [Sports Reference LLC](/wiki/Sports_Reference ""Sports Reference""). Arc",filtered_out
+0.9976347372658618,datasets\wiki_md_full\article_00020.md,"1. **[^](#cite_ref-sref_1-0)** Evans, Hilary; Gjerde, Arild; Heijmans, Jeroen; [Mallon, Bill](/wiki/Bill_Mallon ""Bill Mallon""); et al. [""Jean-Paul Martin du Gard""](https://web.archive.org/web/20120616121315/http://www.sports-reference.com/olympics/athletes/ma/jean-paul-martin-du-gard-1.html). *Olympics at Sports-Reference.com*. [Sports Reference LLC](/wiki/Sports_Reference ""Sports Reference""). Arc","* [v](/wiki/Template:France-sprint-bio-stub ""Template:France-sprint-bio-stub"")
+* [t](/wiki/Template_talk:France-sprint-bio-stub ""Template talk:France-sprint-bio-stub"")
+* [e](/wiki/Special:EditPage/Template:France-sprint-bio-stub ""Special:EditPage/Template:France-sprint-bio-stub"")",filtered_out
+0.9694832686073374,datasets\wiki_md_full\article_00021.md,"---
+title: ""Coding House""
+source: ""https://en.wikipedia.org/wiki/Coding_House""
+---",Private school in the United States,filtered_out
+0.9999997939599996,datasets\wiki_md_full\article_00021.md,Private school in the United States,"**Coding House** was a [coding bootcamp](/wiki/Coding_bootcamp ""Coding bootcamp"") in [Silicon Valley](/wiki/Silicon_Valley ""Silicon Valley""), [California](/wiki/California ""California""). The 14-week-long bootcamp taught students [JavaScript](/wiki/JavaScript ""JavaScript"") and other technologies. Founded in 2014 by Nicholas James, it was ordered shut down in November 2016 by the regulatory agency [",filtered_out
+0.9996135196027764,datasets\wiki_md_full\article_00021.md,"**Coding House** was a [coding bootcamp](/wiki/Coding_bootcamp ""Coding bootcamp"") in [Silicon Valley](/wiki/Silicon_Valley ""Silicon Valley""), [California](/wiki/California ""California""). The 14-week-long bootcamp taught students [JavaScript](/wiki/JavaScript ""JavaScript"") and other technologies. Founded in 2014 by Nicholas James, it was ordered shut down in November 2016 by the regulatory agency [",## History,filtered_out
+0.9998930256713289,datasets\wiki_md_full\article_00021.md,"[[edit](/w/index.php?title=Coding_House&action=edit&section=1 ""Edit section: History"")]",### Foundation,filtered_out
+0.6909346303726277,datasets\wiki_md_full\article_00021.md,### Foundation,"[[edit](/w/index.php?title=Coding_House&action=edit&section=2 ""Edit section: Foundation"")]",filtered_out
+0.9996622352395851,datasets\wiki_md_full\article_00021.md,"In September 2016, Coding House mandated that students sign non-disparagement contracts disallowing them from either publicly or privately criticizing the school. If Coding House determined that students had originated damaging information about it, Coding House vowed to take action against the students.[[1]](#cite_note-McBride2016-12-06-1)",### Shutdown,filtered_out
+0.9781986192580076,datasets\wiki_md_full\article_00022.md,"---
+title: ""Iztok Utroša""
+source: ""https://en.wikipedia.org/wiki/Iztok_Utro%C5%A1a""
+---",Slovenian badminton player (born 1988),filtered_out
+0.9416162218448636,datasets\wiki_md_full\article_00022.md,Slovenian badminton player (born 1988),"**Iztok Utroša** (born 1 March 1988) is a Slovenian [badminton](/wiki/Badminton ""Badminton"") player.[[1]](#cite_note-1) He competed at the [2015 European Games](/wiki/Badminton_at_the_2015_European_Games ""Badminton at the 2015 European Games"")[[2]](#cite_note-2)",filtered_out
+0.997580223374207,datasets\wiki_md_full\article_00022.md,"**Iztok Utroša** (born 1 March 1988) is a Slovenian [badminton](/wiki/Badminton ""Badminton"") player.[[1]](#cite_note-1) He competed at the [2015 European Games](/wiki/Badminton_at_the_2015_European_Games ""Badminton at the 2015 European Games"")[[2]](#cite_note-2)",## Achievements,filtered_out
+0.7497271109937282,datasets\wiki_md_full\article_00022.md,## Achievements,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=1 ""Edit section: Achievements"")]",filtered_out
+0.9999305761268729,datasets\wiki_md_full\article_00022.md,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=1 ""Edit section: Achievements"")]",### BWF International Challenge/Series,filtered_out
+0.975402454351845,datasets\wiki_md_full\article_00022.md,### BWF International Challenge/Series,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=2 ""Edit section: BWF International Challenge/Series"")]",filtered_out
+0.9998293439795203,datasets\wiki_md_full\article_00022.md,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=2 ""Edit section: BWF International Challenge/Series"")]",*Men's singles*,filtered_out
+0.9682721669820189,datasets\wiki_md_full\article_00022.md,*Men's singles*,":   [BWF International Challenge](/wiki/BWF_International_Challenge ""BWF International Challenge"") tournament
+:   [BWF International Series](/wiki/BWF_International_Series ""BWF International Series"") tournament
+:   [BWF Future Series](/wiki/BWF_Future_Series ""BWF Future Series"") tournament",filtered_out
+0.9999591612497722,datasets\wiki_md_full\article_00022.md,":   [BWF International Challenge](/wiki/BWF_International_Challenge ""BWF International Challenge"") tournament
+:   [BWF International Series](/wiki/BWF_International_Series ""BWF International Series"") tournament
+:   [BWF Future Series](/wiki/BWF_Future_Series ""BWF Future Series"") tournament",## References,filtered_out
+0.6490221061470013,datasets\wiki_md_full\article_00022.md,## References,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=3 ""Edit section: References"")]",filtered_out
+0.9999997883081619,datasets\wiki_md_full\article_00022.md,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=3 ""Edit section: References"")]","1. **[^](#cite_ref-1)** [""Players: Iztok Utrosa""](http://bwfbadminton.com/player/53872/iztok-utrosa). *[Badminton World Federation](/wiki/Badminton_World_Federation ""Badminton World Federation"")*. Retrieved 9 October 2016.
+2. **[^](#cite_ref-2)** [""Athletes:Iztok Utrosa""](https://web.archive.org/web/20150619103639/http://www.baku2015.com/athletes/athlete=utrosa-iztok-1017569/index.html?intcmp=athl",filtered_out
+0.9992562105378409,datasets\wiki_md_full\article_00022.md,"1. **[^](#cite_ref-1)** [""Players: Iztok Utrosa""](http://bwfbadminton.com/player/53872/iztok-utrosa). *[Badminton World Federation](/wiki/Badminton_World_Federation ""Badminton World Federation"")*. Retrieved 9 October 2016.
+2. **[^](#cite_ref-2)** [""Athletes:Iztok Utrosa""](https://web.archive.org/web/20150619103639/http://www.baku2015.com/athletes/athlete=utrosa-iztok-1017569/index.html?intcmp=athl",## External links,filtered_out
+0.6447516593991743,datasets\wiki_md_full\article_00022.md,## External links,"[[edit](/w/index.php?title=Iztok_Utro%C5%A1a&action=edit&section=4 ""Edit section: External links"")]",filtered_out
+0.9909537015471241,datasets\wiki_md_full\article_00022.md,"Wikimedia Commons has media related to [Iztok Utroša](https://commons.wikimedia.org/wiki/Category:Iztok_Utro%C5%A1a ""commons:Category:Iztok Utroša"").","* [Iztok Utroša](https://web.archive.org/web/1/https://bwf.tournamentsoftware.com/player-profile/B72357FC-35D1-4C31-A855-D5FE08813CA4) at [BWF](/wiki/Badminton_World_Federation ""Badminton World Federation"").TournamentSoftware.com (archived)",filtered_out
+0.9999999606924646,datasets\wiki_md_full\article_00023.md,"---
+title: ""Ribble and Alt Estuaries""
+source: ""https://en.wikipedia.org/wiki/Ribble_and_Alt_Estuaries""
+---","The estuaries of the [River Ribble](/wiki/River_Ribble ""River Ribble"") and [River Alt](/wiki/River_Alt ""River Alt"") lie on the [Irish Sea](/wiki/Irish_Sea ""Irish Sea"") coasts of [Lancashire](/wiki/Lancashire ""Lancashire"") and [Merseyside](/wiki/Merseyside ""Merseyside"") in [North West England](/wiki/North_West_England ""North West England""). Together they, and the area of salt marsh, mudflats, and s",filtered_out
+0.9998170679244279,datasets\wiki_md_full\article_00023.md,"The estuaries of the [River Ribble](/wiki/River_Ribble ""River Ribble"") and [River Alt](/wiki/River_Alt ""River Alt"") lie on the [Irish Sea](/wiki/Irish_Sea ""Irish Sea"") coasts of [Lancashire](/wiki/Lancashire ""Lancashire"") and [Merseyside](/wiki/Merseyside ""Merseyside"") in [North West England](/wiki/North_West_England ""North West England""). Together they, and the area of salt marsh, mudflats, and s",## Protected area,filtered_out
+0.6448075571969998,datasets\wiki_md_full\article_00023.md,## Protected area,"[[edit](/w/index.php?title=Ribble_and_Alt_Estuaries&action=edit&section=1 ""Edit section: Protected area"")]",filtered_out
+0.9999940296795796,datasets\wiki_md_full\article_00023.md,"A large number of different species of waders and wildfowl, listed below, use the estuaries as feeding and over-wintering areas. This wide variety of bird species has led to the estuaries being officially designated as a [Special Protection Area](/wiki/Special_Protection_Area ""Special Protection Area"") and as a [Ramsar site](/wiki/Ramsar_site ""Ramsar site"").[[1]](#cite_note-Ramsar-1) The Ribble Es",## The site,filtered_out
+0.9999867971790464,datasets\wiki_md_full\article_00023.md,"The [Ribble Marshes National Nature Reserve](/w/index.php?title=Ribble_Marshes_National_Nature_Reserve&action=edit&redlink=1 ""Ribble Marshes National Nature Reserve (page does not exist)"") is 2,302 ha (5,688 acres) in extent and it is located in the middle of the [SSSI](/wiki/SSSI ""SSSI"") which extends to 9,226 ha (22,798 acres). There are extensive areas of intertidal sand and silt flats, and exp",## Species,filtered_out
+0.99503675598746,datasets\wiki_md_full\article_00024.md,"---
+title: ""Democratic Republic of the Congo at the African Games""
+source: ""https://en.wikipedia.org/wiki/Democratic_Republic_of_the_Congo_at_the_African_Games""
+---",Sporting event delegation,filtered_out
+0.9999560866983688,datasets\wiki_md_full\article_00024.md,"The **[Democratic Republic of the Congo](/wiki/Democratic_Republic_of_the_Congo ""Democratic Republic of the Congo"")** has participated in every edition of the [African Games](/wiki/African_Games ""African Games"") since they were first established in [1965](/wiki/1965_All-Africa_Games ""1965 All-Africa Games""),[[1]](#cite_note-1) and the nation appeared as **[Zaire](/wiki/Zaire ""Zaire"")** during the ",## Medal record,filtered_out
+0.9999897086571234,datasets\wiki_md_full\article_00024.md,"[[edit](/w/index.php?title=Democratic_Republic_of_the_Congo_at_the_African_Games&action=edit&section=1 ""Edit section: Medal record"")]",## References,filtered_out
+0.7011171006198149,datasets\wiki_md_full\article_00024.md,## References,"[[edit](/w/index.php?title=Democratic_Republic_of_the_Congo_at_the_African_Games&action=edit&section=2 ""Edit section: References"")]",filtered_out
+0.999999865301982,datasets\wiki_md_full\article_00024.md,"[[edit](/w/index.php?title=Democratic_Republic_of_the_Congo_at_the_African_Games&action=edit&section=2 ""Edit section: References"")]",1. **[^](#cite_ref-1)** [African Games](https://bestsports.com.br/db/cmppag.php?cmp=79&lang=2) Bestsports.com,filtered_out
+0.9976648834755011,datasets\wiki_md_full\article_00024.md,1. **[^](#cite_ref-1)** [African Games](https://bestsports.com.br/db/cmppag.php?cmp=79&lang=2) Bestsports.com,"* [v](/wiki/Template:DRCongo-sport-stub ""Template:DRCongo-sport-stub"")
+* [t](/wiki/Template_talk:DRCongo-sport-stub ""Template talk:DRCongo-sport-stub"")
+* [e](/wiki/Special:EditPage/Template:DRCongo-sport-stub ""Special:EditPage/Template:DRCongo-sport-stub"")",filtered_out
+0.9938466838044822,datasets\wiki_md_full\article_00025.md,"---
+title: ""Carpodetus serratus""
+source: ""https://en.wikipedia.org/wiki/Carpodetus_serratus""
+---",Species of tree,filtered_out
+0.9999999991820332,datasets\wiki_md_full\article_00025.md,Species of tree,"***Carpodetus serratus*** is an [evergreen](/wiki/Evergreen ""Evergreen"") [tree](/wiki/Tree ""Tree"") with small ovate or round, mottled leaves with a toothy margin, and young twigs grow zig-zag, and fragrant white flowers in 5 cm panicles and later black chewy berries.[[2]](#cite_note-2) It is an endemic of [New Zealand](/wiki/New_Zealand ""New Zealand""). Its most common name is **putaputāwētā**, whi",filtered_out
+0.9999809109880232,datasets\wiki_md_full\article_00025.md,"***Carpodetus serratus*** is an [evergreen](/wiki/Evergreen ""Evergreen"") [tree](/wiki/Tree ""Tree"") with small ovate or round, mottled leaves with a toothy margin, and young twigs grow zig-zag, and fragrant white flowers in 5 cm panicles and later black chewy berries.[[2]](#cite_note-2) It is an endemic of [New Zealand](/wiki/New_Zealand ""New Zealand""). Its most common name is **putaputāwētā**, whi",## Description,filtered_out
+0.6953987023675288,datasets\wiki_md_full\article_00025.md,## Description,"[[edit](/w/index.php?title=Carpodetus_serratus&action=edit&section=1 ""Edit section: Description"")]",filtered_out
+0.9999969798615912,datasets\wiki_md_full\article_00025.md,"Putaputāwētā is small tree of up to 10 m in height. It develops a slender trunk of up to 30 cm in diameter, which is covered by rough and corky bark, has a mottled grey-white colouring and is often knobbly due to boring by insects. Juvenile branches have an obvious zig-zag orientation, which becomes less distinctive when older. There are clearly visible [lenticels](/wiki/Lenticel ""Lenticel""). The ",## Taxonomy,filtered_out
+0.9999999968848801,datasets\wiki_md_full\article_00025.md,"[[edit](/w/index.php?title=Carpodetus_serratus&action=edit&section=2 ""Edit section: Taxonomy"")]","*Carpodetus* and its [type species](/wiki/Type_species ""Type species"") *C. serratus* were first described by father and son Forster in 1773 and placed in the [Saxifragaceae](/wiki/Saxifragaceae ""Saxifragaceae""). In 1934 it was assigned to the newly created [Escalloniaceae](/wiki/Escalloniaceae ""Escalloniaceae"") by [Hutchinson](/wiki/John_Hutchinson_(botanist) ""John Hutchinson (botanist)"") in his m",filtered_out
+0.9973507884673137,datasets\wiki_md_full\article_00025.md,"*Carpodetus* and its [type species](/wiki/Type_species ""Type species"") *C. serratus* were first described by father and son Forster in 1773 and placed in the [Saxifragaceae](/wiki/Saxifragaceae ""Saxifragaceae""). In 1934 it was assigned to the newly created [Escalloniaceae](/wiki/Escalloniaceae ""Escalloniaceae"") by [Hutchinson](/wiki/John_Hutchinson_(botanist) ""John Hutchinson (botanist)"") in his m",### Etymology,filtered_out
+0.6410670721929088,datasets\wiki_md_full\article_00025.md,### Etymology,"[[edit](/w/index.php?title=Carpodetus_serratus&action=edit&section=3 ""Edit section: Etymology"")]",filtered_out
+0.9999971871228708,datasets\wiki_md_full\article_00025.md,"[[edit](/w/index.php?title=Carpodetus_serratus&action=edit&section=3 ""Edit section: Etymology"")]","*Carpodetus* is derived from the [Greek](/wiki/Ancient_Greek ""Ancient Greek"") words καρπός (karpos) 'fruit' and detus (bound together), a reference that the seeds are bound together in clusters in the berry. The species [epithet](/wiki/Epithet ""Epithet"") *serratus* is [Latin](/wiki/Latin ""Latin"") and means shaped like a saw, from serra (saw).[[11]](#cite_note-11)
+The [Māori](/wiki/M%C4%81ori_langu",filtered_out
+0.9933645714656182,datasets\wiki_md_full\article_00026.md,"---
+title: ""Australia at the 2004 Summer Paralympics""
+source: ""https://en.wikipedia.org/wiki/Australia_at_the_2004_Summer_Paralympics""
+---",Sporting event delegation,filtered_out
+1.0,datasets\wiki_md_full\article_00026.md,Sporting event delegation,"**[Australia](/wiki/Australia ""Australia"")** competed at the **[2004 Summer Paralympics](/wiki/2004_Summer_Paralympics ""2004 Summer Paralympics"")** in [Athens](/wiki/Athens ""Athens""), [Greece](/wiki/Greece ""Greece""). It was Australia's 12th year of participation at the Paralympics. The team included 151 athletes (91 men and 60 women).[[1]](#cite_note-1) Australian competitors won 101 medals (26 go",filtered_out
+0.9997678147925945,datasets\wiki_md_full\article_00026.md,"**[Australia](/wiki/Australia ""Australia"")** competed at the **[2004 Summer Paralympics](/wiki/2004_Summer_Paralympics ""2004 Summer Paralympics"")** in [Athens](/wiki/Athens ""Athens""), [Greece](/wiki/Greece ""Greece""). It was Australia's 12th year of participation at the Paralympics. The team included 151 athletes (91 men and 60 women).[[1]](#cite_note-1) Australian competitors won 101 medals (26 go",## Outstanding performers,filtered_out
+0.8806613755322137,datasets\wiki_md_full\article_00026.md,## Outstanding performers,"[[edit](/w/index.php?title=Australia_at_the_2004_Summer_Paralympics&action=edit&section=1 ""Edit section: Outstanding performers"")]",filtered_out
+1.0,datasets\wiki_md_full\article_00026.md,"[[edit](/w/index.php?title=Australia_at_the_2004_Summer_Paralympics&action=edit&section=1 ""Edit section: Outstanding performers"")]","* Swimmer [Matthew Cowdrey](/wiki/Matthew_Cowdrey#2004 ""Matthew Cowdrey"") at age 15, was the youngest member of the Australian Paralympic Team, and at his first Paralympic Games he won three gold, two silver and two bronze medals, and finished the meet with two World & Paralympic Record times. His amazing achievements were recognised and he received the [Medal of the Order of Australia](/wiki/Orde",filtered_out
+0.9642706661985042,datasets\wiki_md_full\article_00027.md,"---
+title: ""Frank Bridge""
+source: ""https://en.wikipedia.org/wiki/Frank_Bridge""
+---",English composer and violist (1879–1941),filtered_out
+0.8546045783718984,datasets\wiki_md_full\article_00027.md,Musical artist,"**Frank Bridge** (26 February 1879 – 10 January 1941) was an English composer, [violist](/wiki/Violist ""Violist"") and conductor.",filtered_out
+0.9396277941310295,datasets\wiki_md_full\article_00027.md,"**Frank Bridge** (26 February 1879 – 10 January 1941) was an English composer, [violist](/wiki/Violist ""Violist"") and conductor.",## Life,filtered_out
+0.9999783570823885,datasets\wiki_md_full\article_00027.md,"Bridge privately taught Benjamin Britten, who later championed his teacher's music and paid homage to him in the *[Variations on a Theme of Frank Bridge](/wiki/Variations_on_a_Theme_of_Frank_Bridge ""Variations on a Theme of Frank Bridge"")* (1937), based on a theme from the second of Bridge's *Three Idylls for String Quartet* (1906). However, Bridge was not widely active as a teacher of composition",## Music,filtered_out
+0.9720219146235551,datasets\wiki_md_full\article_00028.md,"---
+title: ""Tidewater Region""
+source: ""https://en.wikipedia.org/wiki/Tidewater_Region""
+---",Reference to the north Atlantic coastal plain region,filtered_out
+0.9999999969389164,datasets\wiki_md_full\article_00028.md,Reference to the north Atlantic coastal plain region,"**Tidewater** is a region in the [Atlantic Plains](/wiki/Atlantic_Plain ""Atlantic Plain"") of the United States located east of the [Atlantic Seaboard fall line](/wiki/Atlantic_Seaboard_Fall_Line ""Atlantic Seaboard Fall Line"") (the natural border where the tidewater meets with the Piedmont region) and north of the [Deep South](/wiki/Deep_South ""Deep South""). The term ""tidewater"" can be applied to a",filtered_out
+0.9999822264784134,datasets\wiki_md_full\article_00028.md,"The cultural Tidewater region got its name from the effects of changing ocean [tides](/wiki/Tides ""Tides"") on local [rivers](/wiki/River ""River""), [sounds](/wiki/Sound_(geography) ""Sound (geography)""), and shorelines.[[1]](#cite_note-:18-1) The area has a centuries-old cultural heritage that sets itself apart from the adjacent inland parts of the United States, especially concerning its distinctiv",## History,filtered_out
+0.9998799739182965,datasets\wiki_md_full\article_00028.md,"[[edit](/w/index.php?title=Tidewater_Region&action=edit&section=1 ""Edit section: History"")]",### Indigenous populations,filtered_out
+0.8924829417155116,datasets\wiki_md_full\article_00028.md,### Indigenous populations,"[[edit](/w/index.php?title=Tidewater_Region&action=edit&section=2 ""Edit section: Indigenous populations"")]",filtered_out
+0.9987611861263347,datasets\wiki_md_full\article_00029.md,"---
+title: ""Swimming at the 1967 Pan American Games – Women's 200 metre backstroke""
+source: ""https://en.wikipedia.org/wiki/Swimming_at_the_1967_Pan_American_Games_%E2%80%93_Women%27s_200_metre_backstroke""
+---",International sporting event,filtered_out
+0.9964580096905583,datasets\wiki_md_full\article_00029.md,"This race consisted of four lengths of the pool, all in [backstroke](/wiki/Backstroke ""Backstroke"").[[9]](#cite_note-manual-9)",## Results,filtered_out
+0.6037901479335189,datasets\wiki_md_full\article_00029.md,## Results,"[[edit](/w/index.php?title=Swimming_at_the_1967_Pan_American_Games_%E2%80%93_Women%27s_200_metre_backstroke&action=edit&section=1 ""Edit section: Results"")]",filtered_out
+0.6708680568680803,datasets\wiki_md_full\article_00029.md,All times are in minutes and seconds.,### Heats,filtered_out
+0.9999999350167728,datasets\wiki_md_full\article_00029.md,"[[edit](/w/index.php?title=Swimming_at_the_1967_Pan_American_Games_%E2%80%93_Women%27s_200_metre_backstroke&action=edit&section=2 ""Edit section: Heats"")]",### Final,filtered_out
+0.9434636995028042,datasets\wiki_md_full\article_00029.md,The final was held on July 26.[[1]](#cite_note-div-1),## References,filtered_out
+0.7475688566339406,datasets\wiki_md_full\article_00029.md,## References,"[[edit](/w/index.php?title=Swimming_at_the_1967_Pan_American_Games_%E2%80%93_Women%27s_200_metre_backstroke&action=edit&section=4 ""Edit section: References"")]",filtered_out
+0.9999999999999998,datasets\wiki_md_full\article_00029.md,"[[edit](/w/index.php?title=Swimming_at_the_1967_Pan_American_Games_%E2%80%93_Women%27s_200_metre_backstroke&action=edit&section=4 ""Edit section: References"")]","1. ^ [***a***](#cite_ref-div_1-0) [***b***](#cite_ref-div_1-1) [""O GLOBO News Archive - July 27, 1967, Morning, General, page 16""](http://duyt0k3aayxim.cloudfront.net/PDFs_XMLs_paginas/o_globo/1967/07/27/01-primeira_secao/ge270767016PRM1-1234_g.jpg). O GLOBO. Retrieved 1 September 2013.
+2. **[^](#cite_ref-2)** [O GLOBO News Archive](http://acervo.oglobo.globo.com/)
+3. **[^](#cite_ref-3)** [Hickoks",filtered_out
+0.9924397195926654,datasets\wiki_md_full\article_00030.md,"---
+title: ""Pseudopterosin A""
+source: ""https://en.wikipedia.org/wiki/Pseudopterosin_A""
+---",Chemical compound,filtered_out
+0.9999976184022684,datasets\wiki_md_full\article_00030.md,Chemical compound,"**Pseudopterosin A** is a [diterpene](/wiki/Diterpene ""Diterpene"") [glycoside](/wiki/Glycoside ""Glycoside"") isolated from the gorgonian sea whip *[Antillogorgia elisabethae](/wiki/Pseudopterogorgia_elisabethae ""Pseudopterogorgia elisabethae"")*, found in the Bahamas and Florida Keys.[[1]](#cite_note-Kohl2003-1) Pseudopterosins A-D, which differ in the degree of acetylation at the sugar ring, were f",filtered_out
+0.9999159214489481,datasets\wiki_md_full\article_00030.md,"**Pseudopterosin A** is a [diterpene](/wiki/Diterpene ""Diterpene"") [glycoside](/wiki/Glycoside ""Glycoside"") isolated from the gorgonian sea whip *[Antillogorgia elisabethae](/wiki/Pseudopterogorgia_elisabethae ""Pseudopterogorgia elisabethae"")*, found in the Bahamas and Florida Keys.[[1]](#cite_note-Kohl2003-1) Pseudopterosins A-D, which differ in the degree of acetylation at the sugar ring, were f",## Uses,filtered_out
+0.9995569573861577,datasets\wiki_md_full\article_00030.md,"Pseudopterosins have anti-inflammatory and analgesic activity, with a mechanism of action different from the common non-steroidal anti-inflammatory drugs, [NSAIDs](/wiki/NSAIDs ""NSAIDs"").[[4]](#cite_note-4) Commercially, pseudopterosins are found in skin creams as topical anti-inflammatory agents.[[5]](#cite_note-5)",## Biosynthesis,filtered_out
+0.7440279395719329,datasets\wiki_md_full\article_00030.md,## Biosynthesis,"[[edit](/w/index.php?title=Pseudopterosin_A&action=edit&section=2 ""Edit section: Biosynthesis"")]",filtered_out
+0.9988490668408764,datasets\wiki_md_full\article_00030.md,The proposed synthesis of artificial anti-inflammatory metabolites is modeled after pseudopterosins and is based on the bicyclic *seco*-pseudopterosin structure **6**.[[1]](#cite_note-Kohl2003-1),## References,filtered_out
+0.6418907604613815,datasets\wiki_md_full\article_00030.md,## References,"[[edit](/w/index.php?title=Pseudopterosin_A&action=edit&section=3 ""Edit section: References"")]",filtered_out
+0.99999999999972,datasets\wiki_md_full\article_00030.md,"[[edit](/w/index.php?title=Pseudopterosin_A&action=edit&section=3 ""Edit section: References"")]","1. ^ [***a***](#cite_ref-Kohl2003_1-0) [***b***](#cite_ref-Kohl2003_1-1) [***c***](#cite_ref-Kohl2003_1-2) [***d***](#cite_ref-Kohl2003_1-3) [***e***](#cite_ref-Kohl2003_1-4) A. Kohl, A. Ata, R. Kerr. *J. Ind Microbiol Biotechnol* (2003) 30: 495-499.
+2. **[^](#cite_ref-2)** S. Look, W. Fenical, G. Matsumoto and J. Clardy. *J. Org. Chem.* (1986) 51: 5140-5145
+3. **[^](#cite_ref-3)** A. Kohl and R. ",filtered_out
+0.9945726856483171,datasets\wiki_md_full\article_00031.md,"---
+title: ""Jumping the Creek""
+source: ""https://en.wikipedia.org/wiki/Jumping_the_Creek""
+---",2005 studio album by Charles Lloyd,filtered_out
+0.9359097638584861,datasets\wiki_md_full\article_00031.md,2005 studio album by Charles Lloyd,"***Jumping the Creek*** is an album by [jazz](/wiki/Jazz ""Jazz"") saxophonist [Charles Lloyd](/wiki/Charles_Lloyd_(jazz_musician) ""Charles Lloyd (jazz musician)"") recorded in January 2004 and released on [ECM](/wiki/ECM_Records ""ECM Records"") April the following year. The quartet features rhythm section [Geri Allen](/wiki/Geri_Allen ""Geri Allen""), [Robert Hurst](/wiki/Robert_Hurst_(musician) ""Rober",filtered_out
+0.9999219579073121,datasets\wiki_md_full\article_00031.md,"***Jumping the Creek*** is an album by [jazz](/wiki/Jazz ""Jazz"") saxophonist [Charles Lloyd](/wiki/Charles_Lloyd_(jazz_musician) ""Charles Lloyd (jazz musician)"") recorded in January 2004 and released on [ECM](/wiki/ECM_Records ""ECM Records"") April the following year. The quartet features rhythm section [Geri Allen](/wiki/Geri_Allen ""Geri Allen""), [Robert Hurst](/wiki/Robert_Hurst_(musician) ""Rober",## Reception,filtered_out
+0.9991579729935423,datasets\wiki_md_full\article_00031.md,"The [All About Jazz](/wiki/All_About_Jazz ""All About Jazz"") review by John Kelman states ""*Jumping the Creek* represents a clear highlight in a career filled with memorable milestones.""[[3]](#cite_note-3)",## Track listing,filtered_out
+0.9989677896231598,datasets\wiki_md_full\article_00031.md,"[[edit](/w/index.php?title=Jumping_the_Creek&action=edit&section=2 ""Edit section: Track listing"")]",:   *All compositions by Charles Lloyd except as indicated*,filtered_out
+0.9999999886499195,datasets\wiki_md_full\article_00031.md,:   *All compositions by Charles Lloyd except as indicated*,"1. ""[Ne me quitte pas (If You Go Away)](/wiki/Ne_me_quitte_pas ""Ne me quitte pas"")"" ([Jacques Brel](/wiki/Jacques_Brel ""Jacques Brel"")) – 13:29
+2. ""Ken katta ma om (Bright Sun Upon You)"" – 5:45
+3. ""Angel Oak Revisited"" – 3:34
+4. ""Canon Perdido"" – 3:01
+5. ""Jumping the Creek"" – 5:57
+6. ""The Sufi's Tears"" – 3:06
+7. ""Georgia Bright Suite: Pythagoras at Jeckyll Island/Sweet Georgia Bright"" – 13:34
+8. """,filtered_out
+0.9968196967879961,datasets\wiki_md_full\article_00031.md,"1. ""[Ne me quitte pas (If You Go Away)](/wiki/Ne_me_quitte_pas ""Ne me quitte pas"")"" ([Jacques Brel](/wiki/Jacques_Brel ""Jacques Brel"")) – 13:29
+2. ""Ken katta ma om (Bright Sun Upon You)"" – 5:45
+3. ""Angel Oak Revisited"" – 3:34
+4. ""Canon Perdido"" – 3:01
+5. ""Jumping the Creek"" – 5:57
+6. ""The Sufi's Tears"" – 3:06
+7. ""Georgia Bright Suite: Pythagoras at Jeckyll Island/Sweet Georgia Bright"" – 13:34
+8. """,## Personnel,filtered_out
+0.9998645600626164,datasets\wiki_md_full\article_00031.md,"[[edit](/w/index.php?title=Jumping_the_Creek&action=edit&section=3 ""Edit section: Personnel"")]","* [Charles Lloyd](/wiki/Charles_Lloyd_(jazz_musician) ""Charles Lloyd (jazz musician)"") – [tenor saxophone](/wiki/Tenor_saxophone ""Tenor saxophone""), alto saxophone, [tarogato](/wiki/Tarogato ""Tarogato"")
+* [Geri Allen](/wiki/Geri_Allen ""Geri Allen"") – piano
+* [Robert Hurst](/wiki/Robert_Hurst_(musician) ""Robert Hurst (musician)"") – [double bass](/wiki/Double_bass ""Double bass"")
+* [Eric Harland](/wi",filtered_out
+0.9999891470795521,datasets\wiki_md_full\article_00031.md,"* [Charles Lloyd](/wiki/Charles_Lloyd_(jazz_musician) ""Charles Lloyd (jazz musician)"") – [tenor saxophone](/wiki/Tenor_saxophone ""Tenor saxophone""), alto saxophone, [tarogato](/wiki/Tarogato ""Tarogato"")
+* [Geri Allen](/wiki/Geri_Allen ""Geri Allen"") – piano
+* [Robert Hurst](/wiki/Robert_Hurst_(musician) ""Robert Hurst (musician)"") – [double bass](/wiki/Double_bass ""Double bass"")
+* [Eric Harland](/wi",## References,filtered_out
+0.6429686081395343,datasets\wiki_md_full\article_00031.md,## References,"[[edit](/w/index.php?title=Jumping_the_Creek&action=edit&section=4 ""Edit section: References"")]",filtered_out
+0.9999999999714617,datasets\wiki_md_full\article_00031.md,"[[edit](/w/index.php?title=Jumping_the_Creek&action=edit&section=4 ""Edit section: References"")]","1. **[^](#cite_ref-1)** [ECM Records catalogue](http://www.ecmrecords.com/Catalogue/ECM/1900/1911.php) accessed January 25, 2010.
+2. ^ [***a***](#cite_ref-Allmusic_2-0) [***b***](#cite_ref-Allmusic_2-1) Jurek, T. [Allmusic Review](https://www.allmusic.com/album/r729473) accessed January 25, 2010.
+3. **[^](#cite_ref-3)** Kelman, J. [Jumping the Creek review](http://www.allaboutjazz.com/php/article.",filtered_out
+0.9960966002710003,datasets\wiki_md_full\article_00032.md,"---
+title: ""Johnny Horton (disambiguation)""
+source: ""https://en.wikipedia.org/wiki/Johnny_Horton_(disambiguation)""
+---",**Johnny Horton** may refer to:,filtered_out
+0.9991882539608983,datasets\wiki_md_full\article_00032.md,**Johnny Horton** may refer to:,"* [Johnny Horton](/wiki/Johnny_Horton ""Johnny Horton"") (1925–1960), an American country music and rockabilly singer
+* [Johnny Horton (foosball)](/wiki/Johnny_Horton_(foosball) ""Johnny Horton (foosball)""), an American veteran professional Table football player (debuted 1975)
+* [Griffin (Marvel Comics)](/wiki/Griffin_(Marvel_Comics) ""Griffin (Marvel Comics)"") (Johnny Horton), a Marvel Comics supervi",filtered_out
+0.9767863687664875,datasets\wiki_md_full\article_00033.md,"---
+title: ""Jennifer Aaker""
+source: ""https://en.wikipedia.org/wiki/Jennifer_Aaker""
+---","American psychologist, author, and professor",filtered_out
+0.9999994992744303,datasets\wiki_md_full\article_00033.md,"American psychologist, author, and professor","**Jennifer Aaker** (born January 15, 1967) is an American [behavioural scientist](/wiki/Behavioural_scientist ""Behavioural scientist"") and General Atlantic Professor and Coulter Family Fellow at the [Stanford Graduate School of Business](/wiki/Stanford_Graduate_School_of_Business ""Stanford Graduate School of Business""). She is known for her research on time, money, and happiness.[[1]](#cite_note-1",filtered_out
+0.9999757203746326,datasets\wiki_md_full\article_00033.md,"**Jennifer Aaker** (born January 15, 1967) is an American [behavioural scientist](/wiki/Behavioural_scientist ""Behavioural scientist"") and General Atlantic Professor and Coulter Family Fellow at the [Stanford Graduate School of Business](/wiki/Stanford_Graduate_School_of_Business ""Stanford Graduate School of Business""). She is known for her research on time, money, and happiness.[[1]](#cite_note-1",## Early life and education,filtered_out
+0.7997419260778189,datasets\wiki_md_full\article_00033.md,## Early life and education,"[[edit](/w/index.php?title=Jennifer_Aaker&action=edit&section=1 ""Edit section: Early life and education"")]",filtered_out
+0.9999781800569112,datasets\wiki_md_full\article_00033.md,"Aaker was born in [Palo Alto, California](/wiki/Palo_Alto,_California ""Palo Alto, California"") to Kay Aaker[[5]](#cite_note-5) and [David Aaker](/wiki/David_Aaker ""David Aaker""), a professor and brand consultant.[[6]](#cite_note-6) Aaker attended the [University of California, Berkeley](/wiki/University_of_California,_Berkeley ""University of California, Berkeley""), where she studied under social p",## Career,filtered_out
+0.9979512258559025,datasets\wiki_md_full\article_00033.md,"In 2021, Aaker published *Humor, Seriously: Why Humor Is A Secret Weapon in Business and Life* with co-author Naomi Bagdonas.[[13]](#cite_note-13)",## Books,filtered_out
+0.9999960136659162,datasets\wiki_md_full\article_00033.md,"[[edit](/w/index.php?title=Jennifer_Aaker&action=edit&section=3 ""Edit section: Books"")]","* Aaker, Jennifer Lynn; Bagdonas, Naomi (February 2, 2021). *Humor, Seriously: Why Humor is a Secret Weapon in Business and Life and How Anyone Can Harness It Even You* (first ed.). New York: Penguin Random Hous",filtered_out
+0.9976044922653498,datasets\wiki_md_full\article_00034.md,"---
+title: ""Ruby Gentry""
+source: ""https://en.wikipedia.org/wiki/Ruby_Gentry""
+---",1952 film,filtered_out
+0.9966454219730682,datasets\wiki_md_full\article_00034.md,1952 film,"***Ruby Gentry*** is a 1952 film directed by [King Vidor](/wiki/King_Vidor ""King Vidor""), and starring [Jennifer Jones](/wiki/Jennifer_Jones ""Jennifer Jones""), [Charlton Heston](/wiki/Charlton_Heston ""Charlton Heston""), and [Karl Malden](/wiki/Karl_Malden ""Karl Malden""). In February 2020, the film was shown at the [70th Berlin International Film Festival](/wiki/70th_Berlin_International_Film_Festi",filtered_out
+0.9990544122516535,datasets\wiki_md_full\article_00034.md,"In 1960, the movie and the title character were the inspiration for Roberta Lee Streeter to sing under the name [Bobbie Gentry](/wiki/Bobbie_Gentry ""Bobbie Gentry"").[[3]](#cite_note-3)",## Plot,filtered_out
+0.8702346997122216,datasets\wiki_md_full\article_00034.md,"Ruby later becomes the skipper of a fishing boat, forever looked down upon by the townspeople.",## Cast,filtered_out
+0.9999999998814253,datasets\wiki_md_full\article_00034.md,"[[edit](/w/index.php?title=Ruby_Gentry&action=edit&section=2 ""Edit section: Cast"")]","* [Jennifer Jones](/wiki/Jennifer_Jones ""Jennifer Jones"") as Ruby Corey Gentry
+* [Charlton Heston](/wiki/Charlton_Heston ""Charlton Heston"") as Boake Tackman
+* [Karl Malden](/wiki/Karl_Malden ""Karl Malden"") as Jim Gentry
+* [Tom Tully](/wiki/Tom_Tully ""Tom Tully"") as Jud Corey
+* [Barney Phillips](/wiki/Barney_Phillips ""Barney Phillips"") as Dr. Saul Manfred / Narrator
+* [James Anderson](/wiki/James_K",filtered_out
+0.9995083136878631,datasets\wiki_md_full\article_00034.md,"* [Jennifer Jones](/wiki/Jennifer_Jones ""Jennifer Jones"") as Ruby Corey Gentry
+* [Charlton Heston](/wiki/Charlton_Heston ""Charlton Heston"") as Boake Tackman
+* [Karl Malden](/wiki/Karl_Malden ""Karl Malden"") as Jim Gentry
+* [Tom Tully](/wiki/Tom_Tully ""Tom Tully"") as Jud Corey
+* [Barney Phillips](/wiki/Barney_Phillips ""Barney Phillips"") as Dr. Saul Manfred / Narrator
+* [James Anderson](/wiki/James_K",## Theme song,filtered_out
+0.9982301052894367,datasets\wiki_md_full\article_00035.md,"---
+title: ""Southern Astrophysical Research Telescope""
+source: ""https://en.wikipedia.org/wiki/Southern_Astrophysical_Research_Telescope""
+---",Observatory in Chile,filtered_out
+0.9871839044865423,datasets\wiki_md_full\article_00035.md,"The telescope uses [active optics](/wiki/Active_optics ""Active optics"") on its primary and secondary mirrors to attain median image quality 0.7 arcsec at a wavelength of 500 nm. Multiple instruments are available on standby, mounted at unusually high weight-capacity [Nasmyth](/wiki/Nasmyth_telescope ""Nasmyth telescope"") foci and two lower capacity bent-[Cassegrain](/wiki/Cassegrain_reflector ""Cass",## Overview,filtered_out
+0.9973254791993622,datasets\wiki_md_full\article_00035.md,Its optical specifications are:,"* M1 total diameter 4300mm
+* Entrance Pupil Diameter 4100mm
+* Pupil central Obstruction 980mm
+* M1 [working f/#](/wiki/F-number#Working_f-number ""F-number"") 1.6855 (no prime focus is available)
+* [Focal plane working f/#](/wiki/F-number#Working_f-number ""F-number"") 16.625
+* [Effective Focal Length](/wiki/Focal_length#General_optical_systems ""Focal length"") 68176.3mm
+* Gamma ratio (dZ(foc)/dZ(M2)) ",filtered_out
+0.9987469025530586,datasets\wiki_md_full\article_00035.md,"* M1 total diameter 4300mm
+* Entrance Pupil Diameter 4100mm
+* Pupil central Obstruction 980mm
+* M1 [working f/#](/wiki/F-number#Working_f-number ""F-number"") 1.6855 (no prime focus is available)
+* [Focal plane working f/#](/wiki/F-number#Working_f-number ""F-number"") 16.625
+* [Effective Focal Length](/wiki/Focal_length#General_optical_systems ""Focal length"") 68176.3mm
+* Gamma ratio (dZ(foc)/dZ(M2)) ",## Instruments,filtered_out
+0.7290940459924538,datasets\wiki_md_full\article_00035.md,## Instruments,"[[edit](/w/index.php?title=Southern_Astrophysical_Research_Telescope&action=edit&section=2 ""Edit section: Instruments"")]",filtered_out
+0.9999334743202735,datasets\wiki_md_full\article_00035.md,Current (5/2014) instruments are:,"* UV–optical 16-million pixel imager (SOI, CTIO)
+* near-infrared (1–2.4 μm wavelength) 1-million pixel [HgCdTe](/wiki/HgCdTe ""HgCdTe"") imager and spectrograph (OSIRIS, Ohio State University/CTIO)
+* UV–optical 16-million pixel imager and spectrograph (Goodman Spectrograph, UNC)
+* near-infrared (1–2.4 μm wavelength) 16-million pixel HgCdTe imager (SPARTAN, MSU)
+* adaptive optics module (SAM, CTIO)",filtered_out
+0.9311369522913536,datasets\wiki_md_full\article_00035.md,Additional facility instruments are being commissioned:,"* UV–optical 16-million pixel integral-field spectrograph (SIFS, Brazil)",filtered_out
+0.9955542431753887,datasets\wiki_md_full\article_00035.md,"The SOAR telescope dome is a $2 million, 66-foot-diameter (20 m), weatherproof structure weighing over 70 tons.[[2]](#cite_note-2)",## Gallery,filtered_out
+0.9999838286231795,datasets\wiki_md_full\article_00035.md,"[[edit](/w/index.php?title=Southern_Astrophysical_Research_Telescope&action=edit&section=3 ""Edit section: Gallery"")]","* SOAR Below the [Milky Way](/wiki/Milky_Way ""Milky Way"")
+* This image shows stars appearing to ""trail"" around the south celestial pole (at the center of the circles) above the Southern Astrophysical Research Telescope",filtered_out
+0.9988954511148476,datasets\wiki_md_full\article_00035.md,"* SOAR Below the [Milky Way](/wiki/Milky_Way ""Milky Way"")
+* This image shows stars appearing to ""trail"" around the south celestial pole (at the center of the circles) above the Southern Astrophysical Research Telescope",## See also,filtered_out
+0.999075444045228,datasets\wiki_md_full\article_00035.md,"[[edit](/w/index.php?title=Southern_Astrophysical_Research_Telescope&action=edit&section=4 ""Edit section: See also"")]","* [List of largest optical reflecting telescopes](/wiki/List_of_largest_optical_reflecting_telescopes ""List of largest optical reflecting telescopes"")
+* [List of observatories](/wiki/List_of_observatories ""List of observatories"")",filtered_out
+0.9998115679121682,datasets\wiki_md_full\article_00035.md,"* [List of largest optical reflecting telescopes](/wiki/List_of_largest_optical_reflecting_telescopes ""List of largest optical reflecting telescopes"")
+* [List of observatories](/wiki/List_of_observatories ""List of observatories"")",## References,filtered_out
+0.6802129941113719,datasets\wiki_md_full\article_00035.md,## References,"[[edit](/w/index.php?title=Southern_Astrophysical_Research_Telescope&action=edit&section=5 ""Edit section: References"")]",filtered_out
+0.9999994201685753,datasets\wiki_md_full\article_00035.md,"[[edit](/w/index.php?title=Southern_Astrophysical_Research_Telescope&action=edit&section=5 ""Edit section: References"")]","1. **[^](#cite_ref-1)** [*SOAR Telescope Official Site*](https://noirlab.edu/science/programs/ctio/telescopes/soar-telescope)
+2. **[^](#cite_ref-2)** [""FEA Roundup: Design, Simulation and Analysis Converge""](https://web.archive.org/web/20081123054924/http://www.compositesworld.com/articles/fea-roundup-design-simulation-and-analysis-co",filtered_out
+0.972349230641247,datasets\wiki_md_full\article_00036.md,"---
+title: ""Jade Vilallon discography""
+source: ""https://en.wikipedia.org/wiki/Jade_Vilallon_discography""
+---","In 2007, [Jade Villalon](/wiki/Jade_Villalon ""Jade Villalon""), along with her music partner, Geo, left the [Sweetbox](/wiki/Sweetbox ""Sweetbox"") project behind, because of ownership issues, to start work on Villalon's new music project, titled under her own name, ""Jade Valerie"".",filtered_out
+0.9430185786003993,datasets\wiki_md_full\article_00036.md,"Villalon released a recording of the Christmas carol ""Oh Holy Night"" in Korea near the end of 2008, for the holiday season. She also released information in a video on her official website, that two new albums were to be expected in 2009, and that the Cheetah Girls had used a song on their recent album that Villalon had written in 2003.",## Albums,filtered_out
+0.9999636907755696,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=1 ""Edit section: Albums"")]",## Studio albums,filtered_out
+0.6026825406565105,datasets\wiki_md_full\article_00036.md,## Studio albums,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=2 ""Edit section: Studio albums"")]",filtered_out
+0.9998200885247667,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=2 ""Edit section: Studio albums"")]",### Out of the Box,filtered_out
+0.6224938030750339,datasets\wiki_md_full\article_00036.md,### Out of the Box,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=3 ""Edit section: Out of the Box"")]",filtered_out
+0.8386131243281006,datasets\wiki_md_full\article_00036.md,"All tracks are written by Geoman and [Jade Villalon](/wiki/Jade_Villalon ""Jade Villalon""), except ""We Can Run"" by Hase also.",### Bittersweet Symphony,filtered_out
+0.8765035367881252,datasets\wiki_md_full\article_00036.md,### Bittersweet Symphony,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=4 ""Edit section: Bittersweet Symphony"")]",filtered_out
+0.9301873702170952,datasets\wiki_md_full\article_00036.md,"All tracks are written by Geoman and [Jade Villalon](/wiki/Jade_Villalon ""Jade Villalon""), except ""We Can Run"" by Hase also.",### Eternity,filtered_out
+0.9223115943732622,datasets\wiki_md_full\article_00036.md,"All tracks are written by Geoman and [Jade Villalon](/wiki/Jade_Villalon ""Jade Villalon""), except ""My Style"" by [Kim Eana](/wiki/Kim_Eana ""Kim Eana"").",### Saint Vox,filtered_out
+0.9430090634556991,datasets\wiki_md_full\article_00036.md,"All tracks are written by Geoman and [Jade Villalon](/wiki/Jade_Villalon ""Jade Villalon"").",## Singles,filtered_out
+0.9999651613513749,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=7 ""Edit section: Singles"")]",### Just Another Day,filtered_out
+0.7446059160442579,datasets\wiki_md_full\article_00036.md,### Just Another Day,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=8 ""Edit section: Just Another Day"")]",filtered_out
+0.999824569248946,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=8 ""Edit section: Just Another Day"")]","""Just Another Day"" was the first single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan. Toby Breitenbach featured on backing vocals. A promotional video was made for this single.",filtered_out
+0.981352023883563,datasets\wiki_md_full\article_00036.md,"""Just Another Day"" was the first single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan. Toby Breitenbach featured on backing vocals. A promotional video was made for this single.",### You Don't Know Me,filtered_out
+0.9526511486856465,datasets\wiki_md_full\article_00036.md,### You Don't Know Me,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=9 ""Edit section: You Don't Know Me"")]",filtered_out
+0.9999897055522833,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=9 ""Edit section: You Don't Know Me"")]","""You Don't Know Me"" was the second single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan, and features Kim Dong Wan. The music is also featured in Kim Dong Wan's album, *The Secret; Between Us*.",filtered_out
+0.9876669288814921,datasets\wiki_md_full\article_00036.md,"""You Don't Know Me"" was the second single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan, and features Kim Dong Wan. The music is also featured in Kim Dong Wan's album, *The Secret; Between Us*.",### Razorman,filtered_out
+0.9999993927807483,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=10 ""Edit section: Razorman"")]","""Razorman"" was the third and final single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan. The music was first featured in *Bittersweet Symphony*, and was only included on the Korean edition of *Out of the Box*.",filtered_out
+0.9681937135894025,datasets\wiki_md_full\article_00036.md,"""Razorman"" was the third and final single released by Villalon in her solo career for the *Out of the Box* album. It was written by herself and Roberto Geo Rosan. The music was first featured in *Bittersweet Symphony*, and was only included on the Korean edition of *Out of the Box*.",### Unbreakable,filtered_out
+0.7520556509489839,datasets\wiki_md_full\article_00036.md,### Unbreakable,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=11 ""Edit section: Unbreakable"")]",filtered_out
+0.9999957070046928,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=11 ""Edit section: Unbreakable"")]","""Unbreakable"" was the first and only single released by Villalon for the *Bittersweet Symphony* album. It was written by herself and Roberto Geo Rosan. It was based on ""Moonlight Sonata"". A promotional video was made for this single.",filtered_out
+0.9637162919593639,datasets\wiki_md_full\article_00036.md,"""Unbreakable"" was the first and only single released by Villalon for the *Bittersweet Symphony* album. It was written by herself and Roberto Geo Rosan. It was based on ""Moonlight Sonata"". A promotional video was made for this single.",### Oh Holy Night,filtered_out
+0.6845106050923484,datasets\wiki_md_full\article_00036.md,### Oh Holy Night,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=12 ""Edit section: Oh Holy Night"")]",filtered_out
+0.9999537890958395,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=12 ""Edit section: Oh Holy Night"")]","""Oh Holy Night"" is a single released by Villalon in her solo career. It was not featured on any album released by her. It was released in 2008 for the Christmas season in Korea, available via digital download.",filtered_out
+0.9056738526678901,datasets\wiki_md_full\article_00036.md,"""Oh Holy Night"" is a single released by Villalon in her solo career. It was not featured on any album released by her. It was released in 2008 for the Christmas season in Korea, available via digital download.",### Wonderful World,filtered_out
+0.759541009826089,datasets\wiki_md_full\article_00036.md,### Wonderful World,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=13 ""Edit section: Wonderful World"")]",filtered_out
+0.9999502209837382,datasets\wiki_md_full\article_00036.md,"[[edit](/w/index.php?title=Jade_Vilallon_discography&action=edit&section=13 ""Edit section: Wonderful World"")]","""Wonderful World"" is the first single released by Villalon in her Eternity side project for the eponymous *Eternity* album. It was written by herself and Roberto Geo Rosan. The music samples ""Canon in D Major"" by Johann Pachelbel. Another version",filtered_out
+0.9468435405021018,datasets\wiki_md_full\article_00037.md,"---
+title: ""Economic Information Daily""
+source: ""https://en.wikipedia.org/wiki/Economic_Information_Daily""
+---","The ***Economic Information Daily*** ([simplified Chinese](/wiki/Simplified_Chinese_characters ""Simplified Chinese characters""): 经济参考报; [traditional Chinese](/wiki/Traditional_Chinese_characters ""Traditional Chinese characters""): 經濟參考報; [pinyin](/wiki/Pinyin ""Pinyin""): *Jīngjì Cānkǎo Bào*[[3]](#cite_note-Ng2018-3)), also translated into English as ***Economic Reference Paper***[[4]](#cite_note-Ye2",filtered_out
+0.999983673446016,datasets\wiki_md_full\article_00037.md,"On July 17, 2013, [Wang Wenzhi](/w/index.php?title=Wang_Wenzhi&action=edit&redlink=1 ""Wang Wenzhi (page does not exist)"") (王文志), the principal reporter of the *Economic Information Daily*, reported in his [Sina Weibo](/wiki/Sina_Weibo ""Sina Weibo"") that the chairman of [China Resources Group](/wiki/China_Resources_Group ""China Resources Group""), [Song Lin](/wiki/Song_Lin ""Song Lin""), was suspected",## References,filtered_out
+0.6565886277389144,datasets\wiki_md_full\article_00037.md,## References,"[[edit](/w/index.php?title=Economic_Information_Daily&action=edit&section=1 ""Edit section: References"")]",filtered_out
+1.0,datasets\wiki_md_full\article_00037.md,"[[edit](/w/index.php?title=Economic_Information_Daily&action=edit&section=1 ""Edit section: References"")]","1. **[^](#cite_ref-1)** Chris Buckley.[""Scandal Downs Chairman of a Top Chinese State Company""](https://web.archive.org/web/20140427163733/http://cn.nytimes.com/china/20140421/c21corruption/en-us/). *[The New York Times](/wiki/The_New_York_Times ""The New York Times"")*. April 18, 2014. Archived from [the original](https://cn.nytimes.com/china/20140421/c21corruption/en-us/) on April 27, 2014. Retrie",filtered_out
+0.9975600940768589,datasets\wiki_md_full\article_00038.md,"---
+title: ""Ancylolomia lentifascialis""
+source: ""https://en.wikipedia.org/wiki/Ancylolomia_lentifascialis""
+---",Species of moth,filtered_out
+0.981029445261176,datasets\wiki_md_full\article_00038.md,Species of moth,"***Ancylolomia lentifascialis*** is a [moth](/wiki/Moth ""Moth"") in the family [Crambidae](/wiki/Crambidae ""Crambidae""). It was described by [George Hampson](/wiki/George_Hampson ""George Hampson"") in 1919.[[1]](#cite_note-1) It is found in [South Africa](/wiki/South_Africa ""South Africa""), where it has been recorded from the province of [Gauteng](/wiki/Gauteng ""Gauteng"").[[2]](#cite_note-2)",filtered_out
+0.9993991761390382,datasets\wiki_md_full\article_00038.md,"***Ancylolomia lentifascialis*** is a [moth](/wiki/Moth ""Moth"") in the family [Crambidae](/wiki/Crambidae ""Crambidae""). It was described by [George Hampson](/wiki/George_Hampson ""George Hampson"") in 1919.[[1]](#cite_note-1) It is found in [South Africa](/wiki/South_Africa ""South Africa""), where it has been recorded from the province of [Gauteng](/wiki/Gauteng ""Gauteng"").[[2]](#cite_note-2)",## References,filtered_out
+0.6511159399356128,datasets\wiki_md_full\article_00038.md,## References,"[[edit](/w/index.php?title=Ancylolomia_lentifascialis&action=edit&section=1 ""Edit section: References"")]",filtered_out
+0.9999999591754393,datasets\wiki_md_full\article_00038.md,"[[edit](/w/index.php?title=Ancylolomia_lentifascialis&action=edit&section=1 ""Edit section: References"")]","1. **[^](#cite_ref-1)** Nuss, M.; et al. (2003–2014). [""GlobIZ search""](http://globiz.pyraloidea.org/Pages/Reports/TaxonReport.aspx). *Global Information System on Pyraloidea*. Retrieved July 15, 2014.
+2. **[^](#cite_ref-2)** De Prins, J. & De Prins, W. (2018). [""*Ancylolomia lentifascialis* Hampson, 1919""](https://www.afromoths.net/species_by_code/ANCYLENT). *Afromoths*. Retrieved October 20, 201",filtered_out
+0.9612519716518604,datasets\wiki_md_full\article_00038.md,"1. **[^](#cite_ref-1)** Nuss, M.; et al. (2003–2014). [""GlobIZ search""](http://globiz.pyraloidea.org/Pages/Reports/TaxonReport.aspx). *Global Information System on Pyraloidea*. Retrieved July 15, 2014.
+2. **[^](#cite_ref-2)** De Prins, J. & De Prins, W. (2018). [""*Ancylolomia lentifascialis* Hampson, 1919""](https://www.afromoths.net/species_by_code/ANCYLENT). *Afromoths*. Retrieved October 20, 201","* [v](/wiki/Template:Ancylolomia-stub ""Template:Ancylolomia-stub"")
+* [t](/wiki/Template_talk:Ancylolomia-stub ""Template talk:Ancylolomia-stub"")
+* [e](/wiki/Special:EditPage/Template:Ancylolomia-stub ""Special:EditPage/Template:Ancylolomia-stub"")",filtered_out
+0.9677683213395484,datasets\wiki_md_full\article_00039.md,"---
+title: ""Carol Biazin""
+source: ""https://en.wikipedia.org/wiki/Carol_Biazin""
+---",Brazilian singer-songwriter (born 1997),filtered_out
+0.9590988508503585,datasets\wiki_md_full\article_00039.md,Brazilian singer-songwriter (born 1997),**Caroline dos Reis Biazin** (born 22 April 1997) is a Brazilian singer-songwriter and actress.,filtered_out
+0.8050128444183637,datasets\wiki_md_full\article_00039.md,**Caroline dos Reis Biazin** (born 22 April 1997) is a Brazilian singer-songwriter and actress.,## Early life,filtered_out
+0.9999086643762035,datasets\wiki_md_full\article_00039.md,"Born in [Campo Mourão](/wiki/Campo_Mour%C3%A3o ""Campo Mourão""), Biazin grew up between Campo Mourão, [São João do Ivaí](/wiki/S%C3%A3o_Jo%C3%A3o_do_Iva%C3%AD ""São João do Ivaí"") and [Curitiba](/wiki/Curitiba ""Curitiba"").[[1]](#cite_note-G1-1) The daughter of two shopkeepers, she has two older siblings.[[2]](#cite_note-gl-2) At young age she got guitar lessons, and her first guitar was a [Giannini]",## Career,filtered_out
+0.9999550208734483,datasets\wiki_md_full\article_00039.md,"Biazin is also active as a songwriter for other artists, including [Luísa Sonza](/wiki/Lu%C3%ADsa_Sonza ""Luísa Sonza""), [Anitta](/wiki/Anitta_(singer) ""Anitta (singer)""), [Rouge](/wiki/Rouge_(group) ""Rouge (group)""), [Claudia Leitte](/wiki/Claudia_Leitte ""Claudia Leitte""), [Juliette](/wiki/Juliette_(Brazilian_singer) ""Juliette (Brazilian singer)"") and [Vitão](/w/index.php?title=Vit%C3%A3o_(singer)",## Discography,filtered_out
+0.6917277812642751,datasets\wiki_md_full\article_00039.md,## Discography,"[[edit](/w/index.php?title=Carol_Biazin&action=edit&section=3 ""Edit section: Discography"")]",filtered_out
+0.992840472600436,datasets\wiki_md_full\article_00039.md,Albums,"* *S* (EP, 2019)
+* *Sem filtro* (EP, 2020)
+* *Beijo de Judas* (2021)
+* *Reversa* (2023)
+* *No Escuro,* (2024)
+* *No Escuro, Quem É Você?* (2025)",filtered_out
+0.9985078719504269,datasets\wiki_md_full\article_00039.md,"* *S* (EP, 2019)
+* *Sem filtro* (EP, 2020)
+* *Beijo de Judas* (2021)
+* *Reversa* (2023)
+* *No Escuro,* (2024)
+* *No Escuro, Quem É Você?* (2025)",## Awards and nominations,filtered_out
+0.7911921689132501,datasets\wiki_md_full\article_00039.md,## Awards and nominations,"[[edit](/w/index.php?title=Carol_Biazin&action=edit&section=4 ""Edit section: Awards and nominations"")]",filtered_out
+0.9992707310381301,datasets\wiki_md_full\article_00039.md,"[[edit](/w/index.php?title=Carol_Biazin&action=edit&section=4 ""Edit section: Awards and nominations"")]",## References,filtered_out
+0.6378878172989387,datasets\wiki_md_full\article_00039.md,## References,"[[edit](/w/index.php?title=Carol_Biazin&action=edit&section=5 ""Edit section: References"")]",filtered_out
+0.9999999999999982,datasets\wiki_md_full\article_00039.md,"[[edit](/w/index.php?title=Carol_Biazin&action=edit&section=5 ""Edit section: References"")]","1. ^ [***a***](#cite_ref-G1_1-0) [***b***](#cite_ref-G1_1-1) [***c***](#cite_ref-G1_1-2) [***d***](#cite_ref-G1_1-3) [***e***](#cite_ref-G1_1-4) Lorentz, Braulio (25 March 2023). [""Carol Biazin, a cantora pop 'do contra': ex-'The Voice' relembra caminho até chegar ao Lolla""](https://g1.globo.com/pop-arte/musica/lollapalooza/2023/noticia/2023/03/25/carol-biazin-a-cantora-pop-do-contra-ex-the-voice-",filtered_out
+0.9976048866079976,datasets\wiki_md_full\article_00040.md,"---
+title: ""Rosario, Mayagüez, Puerto Rico""
+source: ""https://en.wikipedia.org/wiki/Rosario,_Mayag%C3%BCez,_Puerto_Rico""
+---",Barrio of Puerto Rico,filtered_out
+0.7162839233654004,datasets\wiki_md_full\article_00040.md,"Barrio in Mayagüez, Puerto Rico","**Rosario** is a [barrio](/wiki/Barrios_of_Puerto_Rico ""Barrios of Puerto Rico"") located between the municipalities of [San Germán, Puerto Rico](/wiki/San_Germ%C3%A1n,_Puerto_Rico ""San Germán, Puerto Rico"") and [Mayagüez, Puerto Rico](/wiki/Mayag%C3%BCez,_Puerto_Rico ""Mayagüez, Puerto Rico""). Its population in 2020 United States Census was 1,289.[[3]](#cite_note-Pico_1969-3)[[4]](#cite_note-Law201",filtered_out
+0.9999506461996074,datasets\wiki_md_full\article_00040.md,"**Rosario** is a [barrio](/wiki/Barrios_of_Puerto_Rico ""Barrios of Puerto Rico"") located between the municipalities of [San Germán, Puerto Rico](/wiki/San_Germ%C3%A1n,_Puerto_Rico ""San Germán, Puerto Rico"") and [Mayagüez, Puerto Rico](/wiki/Mayag%C3%BCez,_Puerto_Rico ""Mayagüez, Puerto Rico""). Its population in 2020 United States Census was 1,289.[[3]](#cite_note-Pico_1969-3)[[4]](#cite_note-Law201",## History,filtered_out
+0.9999989882655378,datasets\wiki_md_full\article_00040.md,"Rosario was in Spain's [gazetteers](/wiki/Gazetteer ""Gazetteer"")[[6]](#cite_note-6) until Puerto Rico was ceded by [Spain](/wiki/Spain ""Spain"") in the aftermath of the [Spanish–American War](/wiki/Spanish%E2%80%93American_War ""Spanish–American War"") under the terms of the [Treaty of Paris of 1898](/wiki/Treaty_of_Paris_of_1898 ""Treaty of Paris of 1898"") and became an [unincorporated territory of t",## Geography,filtered_out
+0.6798412928374977,datasets\wiki_md_full\article_00040.md,## Geography,"[[edit](/w/index.php?title=Rosario,_Mayag%C3%BCez,_Puerto_Rico&action=edit&section=2 ""Edit section: Geography"")]",filtered_out
+0.9997136761166715,datasets\wiki_md_full\article_00040.md,"Rosario covers an area of approximately 7,672 acres of land, which is equivalent to 11.64 square miles. It is mainly a mountainous region, with rugged topography accounting for 75% of its surface. Another 17% of its surface is classified as moderate, while the remaining 8% is classified as flat terrain. The northern border of el Rosario is formed by the Rosario River, which originates in the mount",## Sectors,filtered_out
+0.9795691029490345,datasets\wiki_md_full\article_00040.md,"Rosario is divided into three main sectors: Rosario Alto in [Mayagüez](/wiki/Mayag%C3%BCez ""Mayagüez""), [Rosario Bajo](/wiki/Rosario_Bajo ""Rosario Bajo""), and [Rosario Peñón](/wiki/Rosario_Pe%C3%B1%C3%B3n ""Rosario Peñón"") in [San Germán](/wiki/San_Germ%C3%A1n ""San Germán"").",## See also,filtered_out
+0.9997879721350913,datasets\wiki_md_full\article_00040.md,"[[edit](/w/index.php?title=Rosario,_Mayag%C3%BCez,_Puerto_Rico&action=edit&section=4 ""Edit section: See also"")]","* [Puerto Rico portal](/wiki/Portal:Puerto_Rico ""Portal:Puerto Rico"")",filtered_out
+0.9826504483613536,datasets\wiki_md_full\article_00040.md,"* [Puerto Rico portal](/wiki/Portal:Puerto_Rico ""Portal:Puerto Rico"")","* [List of communities in Puerto Rico](/wiki/List_of_communities_in_Puerto_Rico ""List of communities in Puerto Rico"")",filtered_out
